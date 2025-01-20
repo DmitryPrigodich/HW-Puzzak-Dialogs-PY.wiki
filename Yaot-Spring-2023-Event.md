@@ -1,71 +1,71 @@
 # Event: Yaot Spring 2023
 
 ## Day 1 Quest
-**GOALS:**
+**Goals:**
  * Task 1: 750 Mined
 
 ## Day 2 Quest
-**GOALS:**
+**Goals:**
  * Task 1: Complete 3 side missions
 
 ## Day 3 Quest
-**GOALS:**
+**Goals:**
  * Task 1: Craft
 
 ## Day 4 Quest
-**GOALS:**
+**Goals:**
  * Task 1: Gain Item
 
 ## Day 5 Quest
-**GOALS:**
+**Goals:**
  * Task 1: Upgrade Officer
 
 ## Day 6 Quest
-**GOALS:**
+**Goals:**
  * Task 1: Complete 3 side missions
 
 ## Day 7 Quest
-**GOALS:**
+**Goals:**
  * Task 1: 750 Mined
 
 ## Day 8 Quest
-**GOALS:**
+**Goals:**
  * Task 1: Gain Item
 
 ## Day 9 Quest
-**GOALS:**
+**Goals:**
  * Task 1: Craft
 
 ## Day 10 Quest
-**GOALS:**
+**Goals:**
  * Task 1: Complete 3 side missions
 
 ## Day 11 Quest
-**GOALS:**
+**Goals:**
  * Task 1: 750 Mined
 
 ## Day 12 Quest
-**GOALS:**
+**Goals:**
  * Task 1: Gain Item
 
 ## Day 13 Quest
-**GOALS:**
+**Goals:**
  * Task 1: Upgrade Officer
 
 ## Day 14 Quest
-**GOALS:**
+**Goals:**
  * Task 1: Complete mission 'Tanochet (Event)'
 
 #### MISSION: TANOCHET
 **Description:**
 * We have received a personal invitation to the Tanoch homeworld from their Emperor.
 
-**LOCATION:**
+**Location:**
 * TANOCHETLAN system, Tanoch territory
 
-**FACTIONS INVOLVED:**
- * Tanoch
- * Yaot
+**Factions Involved:**
+ * Tanoch Empire
+ * Yaot Federation
 
 
 `Story-03-01_start_dialog`
@@ -123,6 +123,3 @@
 
 **Tepin Papan**
 > Starship, we appreciate your assistance, but our emperor has more urgent matters to attend to now. Your visit will have to wait.
-
-
-
