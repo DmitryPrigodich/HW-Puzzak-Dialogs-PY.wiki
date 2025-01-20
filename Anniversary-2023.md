@@ -230,7 +230,6 @@ We want to make contact with Tepin Papan, commander of the Tanoch Empire. To fin
 > Greeting, Commander. It has been too long. The information you seek is rather difficult to obtain, but for a few favors, I might be able to take the risk on your behalf.
 
 
-## Day 5
 ### Quest 5B: See the Universe
 **Description:**
 
@@ -248,7 +247,6 @@ Tepin Papan has offered to provide information on Gideon's last component if we 
 > We appreciate the help, Commander. We stand ready to assist you.
 
 
-## Day 5
 ### Quest 5C: Enlist Today
 **Description:**
 
@@ -471,7 +469,8 @@ We are instructed to perform one final operations readiness test. All forces mus
 > Excellent. You have done well, Commander. Very soon we will embark on the most important operation of our careers. All our efforts will pay off, I promise!
 
 
-## Day 10 Quest: The Special Operation
+## Day 10
+### Quest: The Special Operation
 **Description:**
 
 Gideon has finally revealed his plan. From the Progenitor components we collected he constructed a communication device to retake control of Wiracoda Gate. We are trying to go home.
