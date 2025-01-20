@@ -1,71 +1,72 @@
 # Event: Yaot Spring 2023
 
-### Day 1 Quest
-###### GOALS:
+## Day 1 Quest
+**GOALS:**
  * Task 1: 750 Mined
 
-### Day 2 Quest
-###### GOALS:
+## Day 2 Quest
+**GOALS:**
  * Task 1: Complete 3 side missions
 
-### Day 3 Quest
-###### GOALS:
+## Day 3 Quest
+**GOALS:**
  * Task 1: Craft
 
-### Day 4 Quest
-###### GOALS:
+## Day 4 Quest
+**GOALS:**
  * Task 1: Gain Item
 
-### Day 5 Quest
-###### GOALS:
+## Day 5 Quest
+**GOALS:**
  * Task 1: Upgrade Officer
 
-### Day 6 Quest
-###### GOALS:
+## Day 6 Quest
+**GOALS:**
  * Task 1: Complete 3 side missions
 
-### Day 7 Quest
-###### GOALS:
+## Day 7 Quest
+**GOALS:**
  * Task 1: 750 Mined
 
-### Day 8 Quest
-###### GOALS:
- * Task 1: GainItem
-
-### Day 9 Quest
-###### GOALS:
- * Task 1: Craft
-
-### Day 10 Quest
-###### GOALS:
- * Task 1: Complete 3 side missions
-
-### Day 11 Quest
-###### GOALS:
- * Task 1: 750 Mined
-
-### Day 12 Quest
-###### GOALS:
+## Day 8 Quest
+**GOALS:**
  * Task 1: Gain Item
 
-### Day 13 Quest
-###### GOALS:
- * Task 1: UpgradeOfficer
+## Day 9 Quest
+**GOALS:**
+ * Task 1: Craft
 
-### Day 14 Quest
-###### GOALS:
+## Day 10 Quest
+**GOALS:**
+ * Task 1: Complete 3 side missions
+
+## Day 11 Quest
+**GOALS:**
+ * Task 1: 750 Mined
+
+## Day 12 Quest
+**GOALS:**
+ * Task 1: Gain Item
+
+## Day 13 Quest
+**GOALS:**
+ * Task 1: Upgrade Officer
+
+## Day 14 Quest
+**GOALS:**
  * Task 1: Complete mission 'Tanochet (Event)'
 
 #### MISSION: TANOCHET
-###### DESCRIPTION:
- We have received a personal invitation to the Tanoch homeworld from their Emperor.
+**Description:**
+* We have received a personal invitation to the Tanoch homeworld from their Emperor.
 
-###### LOCATION:
- TANOCHETLAN system, Tanoch territory
+**LOCATION:**
+* TANOCHETLAN system, Tanoch territory
 
-###### FACTIONS INVOLVED:
+**FACTIONS INVOLVED:**
  * Tanoch
  * Yaot
+
 
 `Story-03-01_start_dialog`
 
