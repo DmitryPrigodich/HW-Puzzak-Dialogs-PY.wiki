@@ -1,28 +1,31 @@
 # Event: Iyatequa Fall 2023
 
 ## Day 1 Quest
-###### GOALS:
+**Goals:**
  * Task 1: 5 Faction_T4up
 
-#### END-OF-DAY-DIALOG:
+**End-of-day-dialog:**
+
 **Joanna**
 > We have information the Palantine Light was often traveling with an Iyatequa ship, the Checkered Mule. We’re still gathering information.
 
 
 ## Day 2 Quest
-###### GOALS:
+**Goals:**
  * Task 1: Gain Item
 
-#### END-OF-DAY-DIALOG:
+**End-of-day-dialog:**
+
 **Joanna**
 > Some of these containers match the Palantine Light manifest, but they were likely sold. We’re trying to back-track sales history with the Iyatequa now.
 
 
 ## Day 3 Quest
-###### GOALS:
+**Goals:**
  * Task 1: Craft
 
-#### END-OF-DAY-DIALOG:
+**End-of-day-dialog:**
+
 **Crew Member**
 > What are we going to do with all of these items? Sell them?
 
@@ -31,33 +34,37 @@
 
 
 ## Day 4 Quest
-###### GOALS:
+**Goals:**
  * Task 1: Complete 3 side missions
 
-#### END-OF-DAY-DIALOG:
+**End-of-day-dialog:**
+
 **Joanna**
 > Commander, we found a log buoy from the Palatine Light. Only one message was found, I’ve sent it to your inbox so you can look at it privately.
 
-### MAIL: CAPTAIN’S LOG, MAHEL MANAAN
+#### Mail: Captain’s Log, Mahel Manaan
 ```
 Day 547
 When I was a boy, my father would tell me stories of the Trader’s Bargain. Long gone now, I can picture that lone standing stone at the edge of the Shiiaro Mountains. The Manaan remember it as a promise of the joy to come. Now, I think of how solitary it was standing above the sands alone.
 ```
 
+
 ## Day 5 Quest
-###### GOALS:
+**Goals:**
  * Task 1: Complete 3 side missions
 
-#### END-OF-DAY-DIALOG:
+**End-of-day-dialog:**
+
 **Joanna**
 > Mahel rarely talked about Kharakid history to outsiders or the Iyatequa. Whatever he meant, I’d guess it’s a message only other Hiigarans would know.
 
 
 ## Day 6 Quest
-###### GOALS:
+**Goals:**
  * Task 1: Gain Item
 
-#### END-OF-DAY-DIALOG:
+**End-of-day-dialog:**
+
 **Crew Member**
 > We have to be the most decorated unit in the fleet by now.
 
@@ -66,99 +73,109 @@ When I was a boy, my father would tell me stories of the Trader’s Bargain. Lon
 
 
 ## Day 7 Quest
-###### GOALS:
+**Goals:**
  * Task 1: Upgrade Officer
 
-#### END-OF-DAY-DIALOG:
+**End-of-day-dialog:**
+
 **Joanna**
 > We’re running out of postings for senior officers. Somehow we’ll need either more ships, or bigger ones.
 
 
 ## Day 8 Quest
-###### GOALS:
+**Goals:**
  * Task 1: Gain Item
 
-#### END-OF-DAY-DIALOG:
+**End-of-day-dialog:**
+
 **Joanna**
 > Commander, one of these Progenitor artifacts has a message on it encoded in old Kushan. I’ve passed it to your inbox.
 
-
-### MAIL: CAPTAIN’S LOG, MAHEL MANAAN
+#### Mail: Captain’s Log, Mahel Manaan
 ```
 Day 562
 Today I’m reminded of an old saying among us Manaani. Fourteen days, fourteen turns, and fourteen hundred lost to that day on the dancing sands. Such a joyous day that changed our people so dramatically and without warning.
 ```
 
+
 ## Day 9 Quest
-###### GOALS:
+**Goals:**
  * Task 1: 5 Faction_T4up
 
-#### END-OF-DAY-DIALOG:
+**End-of-day-dialog:**
+
 **Joanna**
 > Mahel’s logs both make reference to the Ferin Sha, a festival on old Kharak. A massacre occurred there in ancient times… Mahel is trying to tell us something.
 
 
 ## Day 10 Quest
-###### GOALS:
+**Goals:**
  * Task 1: Gain Item
 
-##### END-OF-DAY-DIALOG:
+**End-of-day-dialog:**
+
 **Joanna**
 > One of the containers had an anomalous data disk, also encoded in old Kushan. We’re decoding it now.
 
 
 ## Day 11 Quest
-###### GOALS:
+**Goals:**
  * Task 1: Gain Item
 
-#### END-OF-DAY-DIALOG:
+**End-of-day-dialog:**
+
 **Joanna**
 > We’ve decoded what looks like navigational data. It’s encoded in an odd format, cryptography is looking into it.
 
 
 ## Day 12 Quest
-###### GOALS:
+**Goals:**
  * Task 1: Complete side mission
 
-#### END-OF-DAY-DIALOG:
+**End-of-day-dialog:**
+
 **Joanna**
 > Commander, the navigational data needs to be decoded with a Progenitor transponder. There was also a message included, it’s in your inbox now.
 
-### MAIL: CAPTAIN’S LOG, MAHEL MANAAN
+#### Mail: Captain’s Log, Mahel Manaan
 ```
 Day 577
 It is said the Kaalel have no true friends, but every one is a true friend to the Manaan. I can’t think of a better way to describe my time among these Iyatequa: The lone Manaan against these secret-keepers. But the old Manaan adage is still true: the slight of hand is more powerful than anything any coin could ever buy. Now is a war between magicians.
 ```
 
-## Day 13 Quest
-###### GOALS:
- * Task 1: 225 RepTr1
 
-#### END-OF-DAY-DIALOG:
+## Day 13 Quest
+**Goals:**
+ * Task 1: 225 Iyatequa Reputation
+
+**End-of-day-dialog:**
+
 **Joanna**
 > We asked around for the component we need, but for some reason the Iyatequa aren’t selling any. The absence is too coincidental to be a coincidence.
 
 
 ## Day 14 Quest
-###### GOALS:
+**Goals:**
  * Task 1: Gain Item
 
-#### END-OF-DAY-DIALOG:
+**End-of-day-dialog:**
+
 **Joanna**
 > One of the relics we recovered is the Progenitor transponder we need. Using it to align the map we’ve located Mahel’s location!
 
 
 ## Day 15 Quest
-###### GOALS:
- * Task 1: Complete mission 'Trader's Bargain T4'
+**Goals:**
+ * Task 1: Complete mission 'Trader's Bargain'
 
-### MISSION: TRADER'S BARGAIN T4
-###### DESCRIPTION:
-The missing captain has been located at an unnamed asteroid. Retrieve him at all costs.
+#### Mission: Trader's Bargain
+**Description:**
+* The missing captain has been located at an unnamed asteroid. Retrieve him at all costs.
 
-###### LOCATION:
-MITORAI system, Hiigaran Medea territory
+**Location:**
+* MITORAI system, Hiigaran Medea territory
 
+**Dialogs:**
 
 `e_iyaFall2023_escort_dialog_intro`
 
@@ -247,60 +264,61 @@ MITORAI system, Hiigaran Medea territory
 > Mahel's ship is destroyed! Abort mission!
 
 
-#### END-OF-DAY-DIALOG:
+**End-of-day-dialog:**
+
 **Joanna**
 > Captain Mahel is in our fleet now to protect him and use his skills. Although the traders have given up, we have a bigger problem now. Command will get back to us once we know more.
-
 
 ***
 
 
-# Iyatequa Fall 2023 Epilog
+# Event: Iyatequa Fall 2023 Epilog
 
 ## Episode 1 Quest
-###### GOALS:
+**Goals:**
  * Task 1: Gain Item
 
-#### END-OF-DAY-DIALOG:
+**End-of-day-dialog:**
+
 **Joanna**
 > The resources gathered here could be useful for buying information. We need to confirm if the command codes are out.
 
 
 ## Episode 2 Quest
-###### GOALS:
- * Task 1: 10 ShipsDestroyedProgenitorT4
+**Goals:**
+ * Task 1: 10 Progenitor Ships Destroyed
 
-#### END-OF-DAY-DIALOG:
+**End-of-day-dialog:**
+
 **Joanna**
 > If the other powers get the Progenitor codes working, we could be facing these in droves.
 
 
 ## Episode 3 Quest
-###### GOALS:
- * Task 1: GainItem
+**Goals:**
+ * Task 1: Gain Item
 
-#### END-OF-DAY-DIALOG:
+**End-of-day-dialog:**
+
 **Joanna**
 > We’ll need every experienced officer we can get for what’s to come. The Progenitors are an enemy on an entirely different level.
 
 
-### Episode 4 Quest
-###### GOALS:
- * Task 1: UpgradeOfficer
+## Episode 4 Quest
+**Goals:**
+ * Task 1: Upgrade Officer
 
-#### END-OF-DAY-DIALOG:
-`qe_iyaFal_2023_epi04_t4_end`
+**End-of-day-dialog:**
 
 **Joanna**
 > Our newer officers didn’t serve in the war against the Vaygr. This refresher course showed them what we’ll be facing.
 
 
 ## Episode 5 Quest
-###### GOALS:
+**Goals:**
  * Task 1: Complete 5 side missions
 
-#### END-OF-DAY-DIALOG:
-`qe_iyaFal_2023_epi05_t4_end`
+**End-of-day-dialog:**
 
 **Joanna**
 > We’re going to need to mass our firepower for larger operations. Progenitor ships are the hardest adversary we’ve ever faced… we will need to be prepared for the worst to come.
