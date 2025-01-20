@@ -1,6 +1,7 @@
 # Event: Anniversary 2023
 
-## Day 1 Quest A: Research Directive
+## Day 1 
+### Quest 1A: Research Directive
 **Description:**
 
 We received priority communication from Hiigaran Command of Lazarus Base concerning Gideon S'jet. We need to decrypt it in our laboratory first before we can read it.
@@ -17,7 +18,7 @@ We received priority communication from Hiigaran Command of Lazarus Base concern
 > The transmission has a priority directive attached to it, making these our official new orders. Let us begin immediately.
 
 
-## Day 1 Quest B: Seek and Find
+### Quest 1B: Seek and Find
 **Description:**
 
 The list given to us by Gideon includes many components found only in Progenitor ships. The easiest way to collect them is to harvest them from downed Progenitor units.
@@ -33,7 +34,7 @@ The list given to us by Gideon includes many components found only in Progenitor
 **Joanna**
 > Commander, Gideon's secrecy can only mean he's working on something important. I wonder where his research will lead us.
 
-## Day 1 Quest C: The Capstone
+### Quest 1C: The Capstone
 
 **Description:**
 
@@ -51,7 +52,8 @@ Progenitor Cognition Nodes are a fragile component often found floating in free 
 > Commander, reading the list Gideon left us, I do not recognize any of these items. Maybe Ekekko, our liaison with the Iyatequa, can help us find them.
 
 
-## Day 2 Quest A: Cash Money
+## Day 2
+### Quest 2A: Cash Money
 **Description:**
 
 Ekekko can bring us in contact with traders specialized in Progenitor technology. But knowing the Iyatequa, everything has a price. We should mine minerals to recuperate the losses we'll have to pay.
@@ -68,7 +70,7 @@ Ekekko can bring us in contact with traders specialized in Progenitor technology
 > I have an uneasy feeling about Ekekko's contacts. I hope we can make the right impression.
 
 
-## Day 2 Quest B: Songs and Tales
+### Quest 2B: Songs and Tales
 **Description:**
 
 To impress the Iyatequa traders and procure the Progenitor components for Gideon, we will have to work on our reputation among a certain clientele.
@@ -85,7 +87,7 @@ To impress the Iyatequa traders and procure the Progenitor components for Gideon
 > Thank you Ekekko. I'm sure we can find something in our cargo hold to exchange for credits.
 
 
-## Day 2 Quest C: Merchant Supreme
+### Quest 2C: Merchant Supreme
 **Description:**
 
 In order to raise funds to acquire the needed Progenitor components for Gideon, we must sell some of our stored items on the local market.
@@ -102,7 +104,8 @@ In order to raise funds to acquire the needed Progenitor components for Gideon, 
 > I was able to haggle additional information. One of the parts you're seeking has cultural significance to the Yaot. A fleet under the command of Zaque Guahai is looking for it now. Good luck!
 
 
-## Day 3 Quest A: Stop Scouting
+## Day 3
+### Quest 3A: Stop Scouting
 **Description:**
 
 We need to search for recent communications data in this sector to pick up a lead on Guahai's Yaot fleet. We should find what we are looking for on recently destroyed ships.
@@ -122,7 +125,7 @@ We need to search for recent communications data in this sector to pick up a lea
 > Interesting. Reconnaissance disks are usually part of a ship's integral data box. If we collect salvage from hostiles in the area, we might be able to find this item first.
 
 
-## Day 3 Quest B: Sifting for Gold
+### Quest 3B: Sifting for Gold
 **Description:**
 
 We are in search of the missing data disk Guahai mentioned in his transmission. We might be able to find it in salvage crates from local outlaws.
@@ -136,7 +139,7 @@ We are in search of the missing data disk Guahai mentioned in his transmission. 
 > We're in luck, we've recovered the reconnaissance disk Guahai is seeking. Navigation has the location of this Stambha. Hopefully it's the part Gideon is looking for...
 
 
-## Day 3 Quest C: Concluding Battle
+### Quest 3C: Concluding Battle
 **Description:**
 
 The reconnaissance disk gave us a lead on the Progenitor component the Yaot call the Stambha. Enemy activity is high in the target location.
@@ -156,7 +159,8 @@ The reconnaissance disk gave us a lead on the Progenitor component the Yaot call
 > It seems odd that the Yaot attach so much significance to a deep-space antenna. But then, our own people believed Sajuuk was a deity before finding the ship bearing the name.
 
 
-## Day 4 Quest A: Lost and Found
+## Day 4
+### Quest 4A: Lost and Found
 **Description:**
 
 Gideon has emerged from his laboratory. He talks of the possibility to build a device that could change the fortunes of Hiigarans in Nimbus. However, we must search for a final component.
@@ -173,7 +177,7 @@ Gideon has emerged from his laboratory. He talks of the possibility to build a d
 > Commander, in order to use the antenna we must find a specific piece of Progenitor equipment to match it as a receiver. An adapter also must be build to connect them.
 
 
-## Day 4 Quest B: Raw Materials
+### Quest 4B: Raw Materials
 **Description:**
 
 Gideon is in need of raw materials to construct a secret device. We should look for a jovian planet to collect some gas.
@@ -190,7 +194,7 @@ Gideon is in need of raw materials to construct a secret device. We should look 
 > Well and met, friend. I have heard vague rumors that an object of the given description is in possession of a powerful outlaw. I suggest stirring up the local underworld.
 
 
-## Day 4 Quest C: Patrol Conclusion
+### Quest 4C: Patrol Conclusion
 **Description:**
 
 According to Ekekko, the last component on Gideon's list might be in the hands of a powerful enemy. The search for additional information is sending us into the most dangerous areas of this sector.
@@ -208,7 +212,8 @@ According to Ekekko, the last component on Gideon's list might be in the hands o
 > The Tanoch? I'm afraid I don't have many contacts with the Empire. But didn't you make friends with one of their commanders?
 
 
-## Day 5 Quest A: Help Wanted
+## Day 5
+### Quest 5A: Help Wanted
 **Description:**
 
 We want to make contact with Tepin Papan, commander of the Tanoch Empire. To find a communication channel, we should do some hired work for the local authorities.
@@ -225,7 +230,8 @@ We want to make contact with Tepin Papan, commander of the Tanoch Empire. To fin
 > Greeting, Commander. It has been too long. The information you seek is rather difficult to obtain, but for a few favors, I might be able to take the risk on your behalf.
 
 
-## Day 5 Quest B: See the Universe
+## Day 5
+### Quest 5B: See the Universe
 **Description:**
 
 Tepin Papan has offered to provide information on Gideon's last component if we help him with a security issue he currently faces.
@@ -242,7 +248,8 @@ Tepin Papan has offered to provide information on Gideon's last component if we 
 > We appreciate the help, Commander. We stand ready to assist you.
 
 
-## Day 5 Quest C: Enlist Today
+## Day 5
+### Quest 5C: Enlist Today
 **Description:**
 
 According to Tepin Papan, some of the Tanoch sectors require assistance. We should seek out their liaison offices and complete assignments.
@@ -259,7 +266,8 @@ According to Tepin Papan, some of the Tanoch sectors require assistance. We shou
 > Thank you, Commander. We will pass on the reports to Lazarus Base to be processed.
 
 
-## Day 6 Quest A: Training Day
+## Day 6
+### Quest 6A: Training Day
 **Description:**
 
 While Lazarus Base is processing the reports on the stolen Progenitor component, Gideon wants us to train a crew to handle the device he's constructing.
@@ -273,7 +281,7 @@ While Lazarus Base is processing the reports on the stolen Progenitor component,
 > Commander, I formulated a new training program for the crew that will man the device once it's constructed. We should begin practice immediately.
 
 
-## Day 6 Quest B: Technical Proficiency
+### Quest 6B: Technical Proficiency
 **Description:**
 
 With Gideon's new program, we should start training the crew that will man his enigmatic device.
@@ -290,7 +298,7 @@ With Gideon's new program, we should start training the crew that will man his e
 > Commander, the training program teaches the crew to operate a hyperspace gate. Are we... trying to go home?
 
 
-## Day 6 Quest C: Crash Course
+### Quest 6C: Crash Course
 **Description:**
 
 It is time to put our newly trained crew to the test. We received a task from Lazarus Base to engage a hostile fleet nearby.
@@ -307,7 +315,8 @@ It is time to put our newly trained crew to the test. We received a task from La
 > Your theft of the Stambha remains inexcusable, Hiigarans. However, I am willing to pardon this offense if you follow my orders
 
 
-## Day 7 Quest A: Simple Collection
+## Day 7
+### Quest 7A: Simple Collection
 **Description:**
 
 Guhai is a high ranking Yaot official and Lazarus Base has advised us to follow his instructions for now. His first transmitted task needs us to mine resources.
@@ -324,7 +333,7 @@ Guhai is a high ranking Yaot official and Lazarus Base has advised us to follow 
 > Commander, Guahai plays all tough, but he seems worried. He must need us to reinforce his fleet out here.
 
 
-## Day 7 Quest B: Smelting Task
+### Quest 7B: Smelting Task
 **Description:**
 
 We continue to follow Guahai’s orders. His next task for us is to produce refined material.
@@ -341,7 +350,7 @@ We continue to follow Guahai’s orders. His next task for us is to produce refi
 > Guahai's fleet must be in dire need of repairs, Commander. We might get off the hook easily this time.
 
 
-## Day 7 Quest C: Custom Craftsmanship
+### Quest 7C: Custom Craftsmanship
 **Description:**
 
 Guahai requires us to build specific items for his fleet, as repayment for stealing their cultural item.
@@ -358,7 +367,8 @@ Guahai requires us to build specific items for his fleet, as repayment for steal
 > Our altercation with the Yaot is resolved for now. We should resume our quest to locate the last component for Gideon's device.
 
 
-## Day 8 Quest A: Cangacian Patrol
+## Day 8
+### Quest 8A: Cangacian Patrol
 **Description:**
 
 Lazarus Base has informed us that the Tanoch reports on the stolen Progenitor component point towards an infamous pirate group called The Fleet of Rams. We should hunt down Cangacian vessels for more information.
@@ -375,7 +385,7 @@ Lazarus Base has informed us that the Tanoch reports on the stolen Progenitor co
 > Outstanding. Commander, please retrieve the component as soon as possible. I can't wait to finalize the construction of the Progenitor Negotiator.
 
 
-## Day 8 Quest B: Postal Investigation
+### Quest 8B: Postal Investigation
 **Description:**
 
 The last item Gideon needs to build his device is in the possession of Catequil, Lieutenant of the Fleet of Rams. We have to find communications data from hostile ships to locate his position.
@@ -392,7 +402,7 @@ The last item Gideon needs to build his device is in the possession of Catequil,
 > I know what you are trying to do, Hiigarans. Obtaining this treasure has gained me great fame among my people. I will not hand it over to you willingly!
 
 
-## Day 8 Quest C: Black Flag
+### Quest 8C: Black Flag
 **Description:**
 
 Our engineers were able to triangulate Catequil's transmission. We must chase him down to attain the last Progenitor component for Gideon.
@@ -409,7 +419,8 @@ Our engineers were able to triangulate Catequil's transmission. We must chase hi
 > Finally! This receiver perfectly matches the antenna. I will see to the completion of the Progenitor Negotiator at once. This device will shake the history of Nimbus.
 
 
-## Day 9 Quest A: Special Instructions
+## Day 9
+### Quest 9A: Special Instructions
 **Description:**
 
 While Gideon is finalizing the construction of the Progenitor Negotiator, we should increase our fleet's power to protect it in action.
@@ -426,7 +437,7 @@ While Gideon is finalizing the construction of the Progenitor Negotiator, we sho
 > Commander, chatter among the crew indicates Gideon's device will communicate to a hyperspace gate. I just hope we won't have another gate disaster like when we entered Nimbus.
 
 
-## Day 9 Quest B: The Chariot
+### Quest 9B: The Chariot
 **Description:**
 
 Before we embark on Gideon's special operation, we should further increase our fleet's power to ensure we are ready for any eventuality.
@@ -443,7 +454,7 @@ Before we embark on Gideon's special operation, we should further increase our f
 > If this special operation is what I think it is, I can't help but think of how we got into all of this in the first place. Admiral Enoch's final command of returning home always felt impossible to complete.
 
 
-## Day 9 Quest C: Trial Runs
+### Quest 9C: Trial Runs
 **Description:**
 
 We are instructed to perform one final operations readiness test. All forces must be fully prepared for whatever Gideon is planning.
