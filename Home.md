@@ -1,6 +1,6 @@
 Welcome to the HW-Puzzak-Dialogs-PY wiki!
 
-* CAMPAIGN
+* [HWM CAMPAIGN](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/Homeworld-Mobile-Campaign)
 * EVENTS
   * [Yaot Spring 2023](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/Yaot-Spring-2023-Event)
   * [Iyatequa Fall 2023](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/Iyatequa-Fall-2023-Event)
