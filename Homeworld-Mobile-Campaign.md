@@ -1,6 +1,7 @@
 # Chapter: 0. Arrival
 
 ## Quest: Landing
+
 **Description:**
 
 Our arrival in this galaxy was met with tragedy.
@@ -12,17 +13,26 @@ Our arrival in this galaxy was met with tragedy.
 	* Task 2: Complete mission 'Wiracoda Gate'
 	* Task 3: Complete mission 'Gulf Taln'
 
+
 ### CINEMATIC: INTRO #1
 > It is fifteen years into the age of S’jet
+
 > Fifteen years since the warlord Makaan met his end at Balcora...
+
 > ...and the Hiigarans claimed the mantle of wisdom left by the ancients.
+
 > In this time of peace and rebuilding, the Hiigarans embraced the gifts of the Progenitors.
 Guided by Sajuuk, new doors of understanding opened to them.
+
 > However, as those with no Kiith gained power on Hiigara, the ancient clans turned their ambitions outward.
+
 > In spite of the pleas by Karan S’jet, each Kiith set out from Hiigara to forge their own destinies.
+
 > Each Kiith and Clan began to construct their own fleets once again. Though the Hiigaran people were unified by destiny,
 new ambitions began seeking different paths. All of the kiith were going their own way.
+
 > All of them were chasing the lost dream of the Progenitors.
+
 
 #### Mission: Duzumi Gate
 
@@ -36,7 +46,9 @@ Become familiar with your ship and prepare for the expedition to the new galaxy.
 LAZARUS system, Hiigaran Medea territory
 
 **Factions Involved:**
-* Hiigaran Medea
+
+Hiigaran Medea
+
 
 `s_duzumiTut_intro`
 
@@ -5991,6 +6003,7 @@ Cangacian, Yaot
 
 **Joanna**
 > You are always welcome among us, Chocoan. The warmth you showed your people could be a great asset to us as an envoy to the Yaot in the future.
+
 
 
 `e_yaoSpr2024_Conjunction_fail`
