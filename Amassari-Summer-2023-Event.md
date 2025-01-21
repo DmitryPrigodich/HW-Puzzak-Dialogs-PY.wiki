@@ -1,4 +1,4 @@
-# Event: event_amasum_2023_t4
+# Event: Amassari Summer 2023
 
 ## Day 1 Quest: Provide Parts
 **Description:**
