@@ -19,11 +19,6 @@ Hraal, Jaraci, Kaalel, Magann, Manaan, Naabal, Paktu, Sagald, S'jet, Soban, Somt
 LiirHra, Matara, Sasan
 
 
-# **IYATEQUA**
-
-## **Names:**
-Ekekko
-
 # **TANOCH**
 
 ## **Female Names:**
@@ -54,15 +49,6 @@ Jothru, Kotlan
 Sadosar, Nacarid, Shasau, Thant, Ohau, Vareng, Omassi, Alut, Talot, Lyad
 
 
-# **VAYGR**
-
-## **Male Names:**
-Jochik
-
-## **Family Names:**
-Kaan
-
-
 # **CANGACI**
 
 ## **Male Names:**
@@ -70,3 +56,15 @@ Supay, Catequil
 
 ## **Female Names:**
 Saqra
+
+
+# **VAYGR**
+
+## **Names:**
+Jochik Kaan
+
+
+# **IYATEQUA**
+
+## **Names:**
+Ekekko
