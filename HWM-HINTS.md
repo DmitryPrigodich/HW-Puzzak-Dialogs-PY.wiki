@@ -1,21 +1,4 @@
-# HWM HINTS:
-
-## Tanoch
-* The current Tanoch Empire has existed for over eight thousand years.
-* The Tanoch believe Star Totek, the Holy Star, contains the dead spirit of one of their ancient gods.
-* The Tanoch are a deeply religious people, bound by faith to the Priest class and the Emperor who is descended from the gods.
-* There are three sub-cultures within the Tanoch Empire: The ruling Tanoch, the liberal Chicuat, and the downtrodden Tecuban.
-* The Temple forces within the Tanoch Empire answer only to Itaca Taot, High Priest of the Empire.
-* In the Tanoch sky, Star Totek is part of a constellation known as the Eye of Xajaak- a creator deity whose hand is said to shape what is.
-
-## Cangaci
-* Many of the Cangacian pirates have ancestry tracing back to the refugees from the ancient Tanoch wars of conquest.
-* The Fleet of Rams is the personal fleet of Supay, Cangacian warlord. His ambition is to unite the fringe and invade the Tanoch Empire.
-
-## Yaot
-* The Yaot Federation is a Gerontocracy, ruled by a council of the eldest from every major house. No member is younger than 60.
-* The centuries-long conflict between the Yaot and the Tanoch is centered on a group of Progenitor relics known as the Five Pillars.
-* **Requirements:** QuestCompleted:qm_t2_templeTonaati
+# HWM HINTS
 
 ## Iyatequa
 * The Iyatequa traders are not native to this area. They maintain outposts and trading stations but do not have planetary possessions.
@@ -27,7 +10,22 @@
 * Nobody knows how the Iyatequa can see through their masks.
 * The Iyatequa masks contain highly complex rank ornamentation, based on merit of the trader and accomplishments over their career.
 * It is rumored that Iyatequa rank-ornamentation displays debts others owe to that particular trader.
-* **Requirements:** QuestCompleted:qm_t0_pickName
+
+## Cangaci
+* Many of the Cangacian pirates have ancestry tracing back to the refugees from the ancient Tanoch wars of conquest.
+* The Fleet of Rams is the personal fleet of Supay, Cangacian warlord. His ambition is to unite the fringe and invade the Tanoch Empire.
+
+## Tanoch
+* The current Tanoch Empire has existed for over eight thousand years.
+* The Tanoch believe Star Totek, the Holy Star, contains the dead spirit of one of their ancient gods.
+* The Tanoch are a deeply religious people, bound by faith to the Priest class and the Emperor who is descended from the gods.
+* There are three sub-cultures within the Tanoch Empire: The ruling Tanoch, the liberal Chicuat, and the downtrodden Tecuban.
+* The Temple forces within the Tanoch Empire answer only to Itaca Taot, High Priest of the Empire.
+* In the Tanoch sky, Star Totek is part of a constellation known as the Eye of Xajaak- a creator deity whose hand is said to shape what is.
+
+## Yaot
+* The Yaot Federation is a Gerontocracy, ruled by a council of the eldest from every major house. No member is younger than 60.
+* The centuries-long conflict between the Yaot and the Tanoch is centered on a group of Progenitor relics known as the Five Pillars.
 
 ## Progenitors
 * There are too many conflicting theories behind the fall of the Progenitor empire to ever conclusively establish what destroyed them.
@@ -50,8 +48,7 @@
 * To this day nobody is certain where the Vaygr acquired the planet killers they used against Hiigara in the final days of the war.
 * Vashti Soban left Kiith S’jet because she disagreed with her Kiith’s disposition after the war. She believes Karan should have done more to unite their people.
 
-## Technical
-* You can build additional escort ships for your fleet in a trading station. These capital-type ships can be a strong addition to your fleet.
+## Gameplay
 * Plasma Bombers are perfect for tearing through your enemy's armor.
 * Beam-based weapons have a slow firing rate, but very long range.
 * Strike craft are versatile and fast, perfectly suited for hit and run tactics.
@@ -68,7 +65,8 @@
 * Once your enemies' armor is destroyed, Torpedo Frigates can do a lot of hull damage to finish them off.
 * Torpedo and Ion Cannon Frigates do not have a lot of hull and armor, so be careful when using them in your fleet.
 
-## Hints
+## Technical
+* You can build additional escort ships for your fleet in a trading station. These capital-type ships can be a strong addition to your fleet.
 * Do you feel like a specific mission is too hard? Try some easier signal missions to earn some resources and improve your fleet before attempting the mission again.
 * You can change your FPS limit and various other graphical options in the settings section of the player profile.
 * Don’t forget to level up your officers and upgrade your Flagship modules to increase your fleet’s power.
