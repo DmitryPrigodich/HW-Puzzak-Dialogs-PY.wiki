@@ -16,7 +16,7 @@ Our arrival in this galaxy was met with tragedy.
  * Task 3: Complete mission 'Gulf Taln'
 
 
-### CINEMATIC: INTRO #1
+#### CINEMATIC: INTRO #1
 > It is fifteen years into the age of S’jet
 
 > Fifteen years since the warlord Makaan met his end at Balcora...
@@ -237,7 +237,7 @@ Become familiar with your ship and prepare for the expedition to the new galaxy.
 > Course locked. Destination: Nimbus Galaxy!
 
 
-### CINEMATIC: INTRO #2
+#### CINEMATIC: INTRO #2
 > Hiigara. Our Home.
 
 > Cast out of their world, the old Kiith clans departed. Some would never return.
@@ -404,7 +404,7 @@ We have made it to the other side. Now we need to gather what we came here for a
 > We need to go before the Keepers activate their gravity well. Initiate emergency hyperspace jump!
 
 
-### CINEMATIC: NIMBUS
+#### CINEMATIC: NIMBUS
 > This is my final order to you, Commander.
 
 > Do not allow our people to die in this place.
@@ -421,21 +421,18 @@ No Hiigaran signal traffic of any kind is detected.
 > We are alone.
 
 
-
 ### Mission: Gulf Taln
 
 **Description:**
 
 After our narrow escape from the keeper, we need to plan our next steps.
 
-
 **Location:**
-
-LAZARUS system, Hiigaran Medea territory
+* LAZARUS system, Hiigaran Medea territory
 
 **Factions Involved:**
-
-Cangacian, Iyatequa
+* Cangacian
+* Iyatequa
 
 
 `story_GulfTaln_introSequence_dialog`
@@ -444,12 +441,10 @@ Cangacian, Iyatequa
 > Hyperspace jump successful. We sustained heavy damage. Fires are reported in engineering.
 
 
-
 `story_GulfTaln_intro_dialog`
 
 **Joanna**
 > The Progenitor Communicator failed to stop the Keepers. We need to rebuild the fleet before we can find out why.
-
 
 
 `story_GulfTaln_frigate_dialog`
@@ -461,12 +456,10 @@ Cangacian, Iyatequa
 > This is the Acropolis. We almost didn't make it out, requesting repairs and permission to join your fleet.
 
 
-
 `story_GulfTaln_undockRC_dialog`
 
 **Joanna**
 > We must rebuild our fleet with what we have. Our Resource Collector was undamaged and reports ready. <color=#FBB03F>Undock it now.</color>
-
 
 
 `story_GulfTaln_repair_dialog`
@@ -475,12 +468,10 @@ Cangacian, Iyatequa
 > Great. Now give the order to <color=#FBB03F>begin repairs on the Scouting Frigate.</color>
 
 
-
 `story_GulfTaln_repairStarted_dialog`
 
 **Crew Member**
 > Repairs are under way.
-
 
 
 `story_GulfTaln_undockInterceptor_dialog`
@@ -489,12 +480,10 @@ Cangacian, Iyatequa
 > Commander, our only squadron of Interceptors has finished rearming and is ready to launch. <color=#FBB03F>Undock strike craft.</color>
 
 
-
 `story_GulfTaln_stranger_dialog`
 
 **Crew Member**
 > An unidentified ship is emerging from hyperspace nearby. It's contacting us... with a Hiigaran frequency?
-
 
 
 `story_GulfTaln_trader_dialog`
@@ -506,12 +495,10 @@ Cangacian, Iyatequa
 > As a gesture of good will and to welcome you to our trade network, we are willing to share information. Please approach.
 
 
-
 `story_GulfTaln_move_dialog`
 
 **Joanna**
 > If these Iyatequa know Hiigarans, other expeditions to Nimbus must have survived. We can surely use their help. <color=#FBB03F>Let's approach the ship.</color>
-
 
 
 `story_GulfTaln_exchange_dialog`
@@ -520,12 +507,10 @@ Cangacian, Iyatequa
 > We have docked. Along with exchanging language and cartographic information, one of the Iyatequa has boarded to serve as a guide.
 
 
-
 `story_GulfTaln_pirates_dialog`
 
 **Crew Member**
 > Commander, we're detecting another hyperspace signature.
-
 
 
 `story_GulfTaln_pirates2_dialog`
@@ -540,12 +525,10 @@ Cangacian, Iyatequa
 > So be it! We will collect Ekekko by force!
 
 
-
 `story_GulfTaln_help_dialog`
 
 **Joanna**
 > The Iyatequa ship is unarmed! We must protect them. <color=#FBB03F>Attack the pirates!</color>
-
 
 
 `story_GulfTaln_skill_dialog`
@@ -554,12 +537,10 @@ Cangacian, Iyatequa
 > Commander, remember to <color=#FBB03F>use our missile barrage.</color>
 
 
-
 `story_GulfTaln_escape_dialog`
 
 **Cangacian Commander**
 > You can't hide behind the blind empathy of others forever, traders! Ekekko will face justice another day!
-
 
 
 `story_GulfTaln_farewell_dialog`
@@ -571,7 +552,6 @@ Cangacian, Iyatequa
 > Your kind reside in the Empty Quarter. Coordinates to Lazarus, your capital, have been transmitted. Good fortune to you.
 
 
-
 `story_GulfTaln_conclusion_dialog`
 
 **Joanna**
@@ -580,30 +560,19 @@ Cangacian, Iyatequa
 
 **End-of-day-dialog:**
 
-
-`qm_t0_tutMissions_end`
-
 **Joanna**
 > A hiigaran settlement? We should <color=#FBB03F>visit this Lazarus Station</color>. With luck, other missing expeditions to this galaxy made it there.
 
 
-
-
-
 ## Quest: Lazarus Station
-
 **Description:**
 
 We were given the coordinates of a local Hiigaran settlement. We should go there.
 
 **Goals:**
-	* Task 1: Goto LAZARUS system of Hiigaran Medea's territories
-
+ * Task 1: Goto LAZARUS system of Hiigaran Medea's territories
 
 **End-of-day-dialog:**
-
-
-`qm_t0_introStation_end`
 
 **Ekekko**
 > Greetings commander, I am Ekekko, a... merchant of the Iyatequa. I would like to seek passage aboard your vessel. In exchange for this transport, I can be your bargain hunter and local guide to this region. I take up little room, and in exchange I can open doors for you that would be closed otherwise.
@@ -615,23 +584,15 @@ We were given the coordinates of a local Hiigaran settlement. We should go there
 > Well and met Commander, I am pleased to make your acquaintance and share your voyage. Please come by to visit my on-ship store to <color=#FBB03F>collect your first payment</color> now. In the future you may return any time to collect your daily fee. You are my first customer.
 
 
-
-
-
 ## Quest: Local Currency
-
 **Description:**
 
 The market can be accessed at stations and inside the flagship, though the selection of items in the flagship market is smaller. For now, we need to pick up some local currency to barter with the locals.
 
 **Goals:**
-	* Task 1: Buy: pack_market_freeHC_insta
-
+ * Task 1: Buy: pack_market_freeHC_insta
 
 **End-of-day-dialog:**
-
-
-`qm_t0_introMarket_end`
 
 **Fleet Command**
 > Commander, welcome to Lazarus Base. Our apologies for being unable to respond to your distress signal at Wiracoda gate.
@@ -646,57 +607,35 @@ The market can be accessed at stations and inside the flagship, though the selec
 > Acknowledged, Lazarus base. Commander, first we should re-equip our forces and <color=#FBB03F>build an interceptor squadron</color>. Our forces were thinned in the battle.
 
 
-
-
-
-
-
 # Chapter: 1. Production & Signals
 
-
-
 ## Quest: Fabricator
-
 **Description:**
 
 Our fabricators are operational again. We should produce more strike craft in case we run into more hostiles.
 
 **Goals:**
-	* Task 1: Craft
+ * Task 1: Craft
 
 
 **End-of-day-dialog:**
-
-
-`qm_t0_introFabricator_end`
 
 **Joanna**
 > Very good. We need to <color=#FBB03F>ready the new fighters inside our hangars</color>.
 
 
-
-
-
 ## Quest: Strike Craft
-
 **Description:**
 
 We need to ready our strike craft inside our hangars.
 
 **Goals:**
-	* Task 1: Equip Squad
-
+ * Task 1: Equip Squad
 
 **End-of-day-dialog:**
 
-
-`qm_t0_introEquipStrikecraft_end`
-
 **Joanna**
 > Now that our interceptors are ready, we can <color=#FBB03F>scan the system</color> for hostile signals.
-
-
-
 
 
 ## Quest: Scanning
@@ -706,37 +645,25 @@ We need to ready our strike craft inside our hangars.
 We have been asked to take care of a local threat to the Lazarus Station. We need to find out where it is.
 
 **Goals:**
-	* Task 1: Scan
-	* Task 2: Scan
-
+ * Task 1: Scan
+ * Task 2: Scan
 
 **End-of-day-dialog:**
-
-
-`qm_t0_v2_introScanning_end`
 
 **Joanna**
 > Analysis of the signature completed. The location and additional information is tracked in our computers. <color=#FBB03F>Jump to the signal</color> to engage the enemies.
 
 
-
-
-
 ## Quest: Signals
-
 **Description:**
 
 We have found hostile signals in the system. We need to clear it out and return to Lazarus Station.
 
 **Goals:**
-	* Task 1: Complete side mission
-	* Task 2: Goto LAZARUS system of Hiigaran Medea's territories
-
+ * Task 1: Complete side mission
+ * Task 2: Goto LAZARUS system of Hiigaran Medea's territories
 
 **End-of-day-dialog:**
-
-
-`qm_t0_v2_introSignals_end`
 
 **Fleet Command**
 > Thank you for the assist, Commander. We had a raid pass through here as well and our facilities are damaged. We’re asking local commanders to gather resources and supply material for our repairs. Once we’re repaired our port facilities can reopen to you.
@@ -745,74 +672,46 @@ We have found hostile signals in the system. We need to clear it out and return 
 > Scouts have already identified this system as being rich in the resources we need. It would help us if you could <color=#FBB03F>mine some ores</color> here and return them to us.
 
 
-
-
-
-
-
 # Chapter: 2. Materials
 
-
-
 ## Quest: Asteroid Clusters
-
 **Description:**
 
 We've been asked by Lazarus Station to help with resource scarcity. We'll need to find suitable mining opportunities by scanning for mineral-rich asteroids in nearby systems.
 
 **Goals:**
-	* Task 1: Goto JONALLI system of Hiigaran Medea's territories
-	* Task 2: 1 ScannedBelt
-
+ * Task 1: Goto JONALLI system of Hiigaran Medea's territories
+ * Task 2: 1 ScannedBelt
 
 **End-of-day-dialog:**
-
-
-`qm_t0_introScanBelts_end`
 
 **Joanna**
 > Commander, we have located several mineral-rich asteroids. We can now <color=#FBB03F>jump to the cluster and use our resource collector to mine ores.</color>
 
 
-
-
-
 ## Quest: Mining
-
 **Description:**
 
 We found a suitable spot for mining. Use the resource collector to mine the mineral rich asteroids.
 
 **Goals:**
-	* Task 1: 50 Mined0A
-
+ * Task 1: 50 Mined0A
 
 **End-of-day-dialog:**
-
-
-`qm_t0_introMining_end`
 
 **Joanna**
 > That's it, we now should have enough ore. We should return and <color=#FBB03F>deliver the minerals to Lazarus Station</color>.
 
 
-
-
-
 ## Quest: Support
-
 **Description:**
 
 Now that we have the needed minerals, we should go back to Lazarus Station to deliver them.
 
 **Goals:**
-	* Task 1: Pay 25 RU Type M Ore in LAZARUS system of Hiigaran Medea's territories
-
+ * Task 1: Pay 25 RU Type M Ore in LAZARUS system of Hiigaran Medea's territories
 
 **End-of-day-dialog:**
-
-
-`qm_t0_support_end`
 
 **Fleet Command**
 > Resources received Commander, thank you. We have aboard Gideon S’jet, renowned Progenitor Expert and survivor of the original Caral expedition. He wishes to speak with you.
@@ -824,29 +723,17 @@ Now that we have the needed minerals, we should go back to Lazarus Station to de
 > Gideon was the foremost expert in Progenitor sciences after Karan when he disappeared with the Caral expedition. His knowledge would be invaluable. We should <color=#FBB03F>assign Gideon S'jet to the bridge</color>.
 
 
-
-
-
-
-
 # Chapter: 3. Fleet
 
-
-
 ## Quest: Bridge
-
 **Description:**
 
 Gideon S'jet has offered his Progenitor expertise. We should appoint him as head of science on the bridge.
 
 **Goals:**
-	* Task 1: Equip Officer
-
+ * Task 1: Equip Officer
 
 **End-of-day-dialog:**
-
-
-`qm_t0_introBridge_end`
 
 **Fleet Command**
 > While assigned to the bridge, Gideon grants your flagship another combat skill, which can be activated during battle.
@@ -861,29 +748,18 @@ Gideon S'jet has offered his Progenitor expertise. We should appoint him as head
 > Dangerous is an understatement. Lazarus Base has offered the use of their shipyards, we should take advantage of this and <color=#FBB03F>build an assault frigate</color>.
 
 
-
-
-
 ## Quest: Shipyard
-
 **Description:**
 
 We have clearance to use the shipyards of Lazarus Station. We should build an additional assault frigate there to bolster our fleet.
 
 **Goals:**
-	* Task 1: Craft
-
+ * Task 1: Craft
 
 **End-of-day-dialog:**
 
-
-`qm_t0_introShipyard_end`
-
 **Joanna**
 > The shipyard construction has finished. We need to <color=#FBB03F>ready our new frigate using the Fleet Configuration</color>.
-
-
-
 
 
 ## Quest: Escort Ships
@@ -893,13 +769,9 @@ We have clearance to use the shipyards of Lazarus Station. We should build an ad
 Our new assault frigate needs to be staffed and readied. We can do that at any station through Fleet Configuration.
 
 **Goals:**
-	* Task 1: Equip Escort
-
+ * Task 1: Equip Escort
 
 **End-of-day-dialog:**
-
-
-`qm_t0_introEquipEscorts_end`
 
 **Gideon S'jet**
 > Commander, I have studied the after-action report of Wiracoda Gate. Something has changed among the Progenitor ruins in this galaxy, but I require more data before I can begin a useful analysis.
@@ -908,56 +780,36 @@ Our new assault frigate needs to be staffed and readied. We can do that at any s
 > I have colleagues in the local vicinity which may have more information than I have available. We should visit Baaekh S'jet first. I have sent the coordinates of her research lab to your navigation database.
 
 
-
-
-
-
-
 # Chapter: 4. Progenitor Data
 
-
-
 ## Quest: Baaekh S’jet
-
 **Description:**
 
 Baaekh S’jet was one of the foremost scientists on Progenitor culture. According to Gideon she has data that can help us with our own research into the Progenitors.
 
 **Goals:**
-	* Task 1: Goto ROA TISAAD system of Hiigaran Medea's territories
-	* Task 2: Goto SAARET system of Hiigaran Medea's territories
-	* Task 3: 
-		* 4 ScannedBelt
-		* 1 ScannedGenerated
-
+ * Task 1: Goto ROA TISAAD system of Hiigaran Medea's territories
+ * Task 2: Goto SAARET system of Hiigaran Medea's territories
+ * Task 3: 
+   * 4 ScannedBelt
+   * 1 ScannedGenerated
 
 **End-of-day-dialog:**
-
-
-`qm_t0_scientist_Baaekh_A_end`
 
 **Joanna**
 > We have located the hostile forces that have Baaekh S'jet pinned down. We'll engage them at your order, Commander.
 
 
-
-
-
 ## Quest: Rescue Mission
-
 **Description:**
 
 We found Baaekh S'jet, but she can't come out of hiding until we have distracted the hostiles in the area.
 
 **Goals:**
-	* Task 1: Complete side mission
-	* Task 2: Goto ROA TISAAD system of Hiigaran Medea's territories
-
+ * Task 1: Complete side mission
+ * Task 2: Goto ROA TISAAD system of Hiigaran Medea's territories
 
 **End-of-day-dialog:**
-
-
-`qm_t0_scientist_Baaekh_B_end`
 
 **Crew Member**
 > Thank you for returning me safely. Here is your data. We found coordinates to a progenitor ruin which might be useful for you.
@@ -966,23 +818,17 @@ We found Baaekh S'jet, but she can't come out of hiding until we have distracted
 > Thank you. Commander, I have sent the coordinates of the ruin into the navigation database.
 
 
-
-
-
 ## Quest: Relic Retrieval
-
 **Description:**
 
 With information provided by Baaekh S’jet, we now know a potential location of a Progenitor Relic in Toasiim that must be retrieved.
 
 **Goals:**
-	* Task 1: Goto TOASIIM system of Hiigaran Medea's territories
-	* Task 2: Scan
-	* Task 3: Complete mission 'Relic Signature'
+ * Task 1: Goto TOASIIM system of Hiigaran Medea's territories
+ * Task 2: Scan
+ * Task 3: Complete mission 'Relic Signature'
 
-
-
-#### Mission: Relic Signature
+### Mission: Relic Signature
 
 **Description:**
 
@@ -2951,12 +2797,10 @@ Tanoch, Yaot
 > The Tanoch fleet appears to be concentrating their defenses around the stations. We need to intercept those torpedoes or hundreds may die.
 
 
-
 `Story-03-01_torpedo2_dialog`
 
 **Joanna**
 > Another hyperspace torpedo has emerged on the far side of sensor range. We must intercept it!
-
 
 
 `Story-03-01_torpedo3_dialog`
@@ -2965,19 +2809,16 @@ Tanoch, Yaot
 > Commander, two torpedoes have emerged from hyperspace! They're both aiming for the civilian stations!
 
 
-
 `Story-03-01_attackOver_dialog`
 
 **Tepin Papan**
 > Starship, thank you for your assistance. Damage to the stations was minimal, and the People extend their thanks. You are welcome to dock, you have earned it.
 
 
-
 `Story-03-01_dialog_finish`
 
 **Tepin Papan**
 > Approaching station. Initiating docking procedure. Our emperor is already awaiting you.
-
 
 
 `Story-03-01_dialog_failure`
@@ -2992,7 +2833,7 @@ Tanoch, Yaot
 > Starship, we appreciate your assistance, but our emperor has more urgent matters to attend to now. Your visit will have to wait.
 
 
-### CINEMATIC: TANOCHET
+#### CINEMATIC: TANOCHET
 > With great fanfare and jubilation, the Hiigarans were welcomed into the Palace of the Elder Sun.
 
 > The young Emperor, Cazoma, greeted them with intense interest.
@@ -3996,7 +3837,7 @@ Progenitor, Vaygr
 > Initiating Emergency hyperspace! Commander, we have to clear the range of the sun and repair the fleet before we can continue.
 
 
-### CINEMATIC: VAYGR BETRAYAL
+#### CINEMATIC: VAYGR BETRAYAL
 > The Vaygr's betrayal is complete. The Throne World of Tanoch is in flames. Cazoma, Emperor of the Tanoch people, is missing.
 
 > In this desperate hour the remaining leaders of the Tanoch turn to the Hiigarans. Placing their trust in the Hiigarans, they share what they know about the Vaygr.
@@ -4604,7 +4445,7 @@ Hiigaran Medea, Tanoch
 > Commander, the Khar-Kaalad has been hit! We must withdraw!
 
 
-### CINEMATIC: LIGHTHOUSE
+#### CINEMATIC: LIGHTHOUSE
 > Recovered records from the Tanoch reveal little about the area of the Galaxy we are about to enter.
 
 > Their knowledge ends at a zone, that they have called the Nightmare Gulf.
@@ -4982,7 +4823,7 @@ Amassari, Hiigaran Kiithless, Hiigaran Medea
 > Commander, the Khar-Kaalad has been hit! We must withdraw!
 
 
-### CINEMATIC: KIITHLESS
+#### CINEMATIC: KIITHLESS
 > I am Vice Admiral Kidara Sasan, commanding Task Force Amalek. Our objective is to locate the gate nexus in this galaxy, secure it for the Hiigaran Empire, and unlock travel between our galaxy and this one.
 
 > I am convinced the ancient Amassari knew of its location. We have been scouring their structures in search of further evidence to point us in the right direction. Our next destination is their ancient capital of Hataldan.
