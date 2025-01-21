@@ -1,3 +1,5 @@
+**HOMEWORLD MOBILE CAMPAIGN**
+
 # Chapter: 0. Arrival
 
 ## Quest: Landing
@@ -34,20 +36,16 @@ new ambitions began seeking different paths. All of the kiith were going their o
 > All of them were chasing the lost dream of the Progenitors.
 
 
-#### Mission: Duzumi Gate
-
+### Mission: Duzumi Gate
 **Description:**
 
 Become familiar with your ship and prepare for the expedition to the new galaxy.
 
-
 **Location:**
-
-LAZARUS system, Hiigaran Medea territory
+* LAZARUS system, Hiigaran Medea territory
 
 **Factions Involved:**
-
-Hiigaran Medea
+* Hiigaran Medea
 
 
 `s_duzumiTut_intro`
@@ -56,12 +54,10 @@ Hiigaran Medea
 > Welcome aboard Commander. I hope you're ready for this epic venture. I am Joanna Naabal, your executive officer.
 
 
-
 `s_duzumiTut_cameraSwipe`
 
 **Joanna**
 > We'll begin a review of all ship systems before we depart, starting with camera controls. Simply <color=#FBB03F>swipe to move the camera.</color>
-
 
 
 `s_duzumiTut_cameraZoom`
@@ -70,12 +66,10 @@ Hiigaran Medea
 > Great! Use the camera to get an overview of your surroundings. Now <color=#FBB03F>pinch to zoom the camera.</color>
 
 
-
 `s_duzumiTut_cameraAuto`
 
 **Joanna**
 > Good. You can also <color=#FBB03F>enable Auto Camera</color>, which will focus on important objects automatically.
-
 
 
 `s_duzumiTut_targetList`
@@ -84,12 +78,10 @@ Hiigaran Medea
 > Commander, the <color=#FBB03F>Target List</color> has been activated. Use it to interact with objects, enemies, or allies in the vacinity.
 
 
-
 `s_duzumiTut_moveTargetList`
 
 **Joanna**
 > Now give the order to <color=#FBB03F>move to our target position.</color>
-
 
 
 `s_duzumiTut_moveTargetListFill`
@@ -98,12 +90,10 @@ Hiigaran Medea
 > Let's test our combat systems. We'll need them on our voyage through the Nimbus Galaxy with Task Force Ararat.
 
 
-
 `s_duzumiTut_targetDrones`
 
 **Fleet Command**
 > Practice drones are launched and en-route for their target positions. Good hunting.
-
 
 
 `s_duzumiTut_attackTargetList`
@@ -112,12 +102,10 @@ Hiigaran Medea
 > We have clearance to begin live-fire excercises. Awaiting your <color=#FBB03F>command to attack the drones.</color>
 
 
-
 `s_duzumiTut_praise`
 
 **Joanna**
 > Well done, Commander! Next we'll engage a more challenging target.
-
 
 
 `s_duzumiTut_unitTray`
@@ -126,12 +114,10 @@ Hiigaran Medea
 > The <color=#FBB03F>Fleet Tray</color> has been activated. It shows you all ships in our fleet. Currently that only includes our expedition flagship.
 
 
-
 `s_duzumiTut_moveDrag`
 
 **Joanna**
 > You can use the Fleet Tray to <color=#FBB03F>give a move command</color> to ships directly. Let's go to the next position.
-
 
 
 `s_duzumiTut_targetFrigate`
@@ -140,19 +126,16 @@ Hiigaran Medea
 > A target frigate is being moved into position for additional weapon testing.
 
 
-
 `s_duzumiTut_targetFrigate2`
 
 **Fleet Command**
 > Be advised that ships of capital class have greater durability.
 
 
-
 `s_duzumiTut_attackDrag`
 
 **Joanna**
 > Commander, you can also use the Fleet Tray to <color=#FBB03F>give an attack order</color> by aiming at targets directly.
-
 
 
 `s_duzumiTut_skill`
@@ -164,12 +147,10 @@ Hiigaran Medea
 > Great timing, we'll need our special abilities to engage stronger targets like this frigate. <color=#FBB03F>Activate our Missile Barrage Skill.</color>
 
 
-
 `s_duzumiTut_explosion`
 
 **Fleet Command**
 > Excellent, all systems are operational! Our vessel is ready for whatever we find in the Nimbus galaxy.
-
 
 
 `s_duzumiTut_moveTaskForce`
@@ -178,12 +159,10 @@ Hiigaran Medea
 > Task Force Ararat, this is Admiral Enoch. All vessels report to the nav point immediately.
 
 
-
 `s_duzumiTut_preOutro`
 
 **Joanna**
 > Commander, there are the other flagships! It will be an honor to fly next to Admiral Enoch and Vice Admiral Vasthi.
-
 
 
 `s_duzumiTut_outro`
@@ -198,19 +177,16 @@ Hiigaran Medea
 > Commander, take this gift before we leave. Open it once we reach the Nimbus Galaxy, you'll need it.
 
 
-
 `s_duzumi_intro_dialog_1`
 
 **Fleet Command**
 > We are T-Minus 5 minutes to gate activation. Task Force Ararat, complete your final loading procedures.
 
 
-
 `s_duzumi_intro_dialog_2`
 
 **Crew Member**
 > Final component is on its way to the Expedition ship now.
-
 
 
 `s_duzumi_intro_dialog_3`
@@ -222,12 +198,10 @@ Hiigaran Medea
 > Understood bridge, we're on it.
 
 
-
 `s_duzumi_intro_dialog_4`
 
 **Enoch**
 > All commands, this is Admiral Enoch. Task Force Ararat will assemble before Duzumi gate. Departure in five minutes.
-
 
 
 `s_duzumi_intro_dialog_5`
@@ -245,19 +219,16 @@ Hiigaran Medea
 > All C&C elements are green. Z-Plus thrusters engaged, we have lift-off.
 
 
-
 `s_duzumi_intro_dialog_6`
 
 **Crew Member**
 > Progenitor Communicator has connected to the gate. Transmitting activation code now. Gate is activating.
 
 
-
 `s_duzumi_intro_dialog_7`
 
 **Enoch**
 > Our expedition to the Nimbus Galaxy is about to begin. May our fortunes be better than those who have preceeded us. Good luck everyone.
-
 
 
 `s_duzumi_intro_dialog_8`
@@ -279,21 +250,17 @@ With desperation and hope, the Kiith cast their ambitions through the gates.
 > What lay beyond would change their fortunes forever.
 
 
-
-#### Mission: Wiracoda Gate
-
+### Mission: Wiracoda Gate
 **Description:**
 
 We have made it to the other side. Now we need to gather what we came here for and then return home.
 
-
 **Location:**
-
-LAZARUS system, Hiigaran Medea territory
+* LAZARUS system, Hiigaran Medea territory
 
 **Factions Involved:**
-
-Hiigaran Medea, Progenitor
+* Hiigaran Medea
+* Progenitor
 
 
 `story_Wiracoda_dialog_intro`
@@ -302,19 +269,16 @@ Hiigaran Medea, Progenitor
 > All commands, stay alert. Other expeditions have reported being ambushed by Progenitors. Begin perimeter search.
 
 
-
 `story_Wiracoda_dialog_moveForward`
 
 **Joanna**
 > Commander, give the order to <color=#FBB03F>move to our assigned position</color>.
 
 
-
 `story_Wiracoda_dialog_noSign`
 
 **Joanna**
 > No sign of the Progenitors yet, but they rarely announce their appearance.
-
 
 
 `story_Wiracoda_dialog_drones`
@@ -326,12 +290,10 @@ Hiigaran Medea, Progenitor
 > Commander, you must assist the Khar-Kalaad. Eliminate the drone swarm immediately.
 
 
-
 `story_Wiracoda_dialog_attackDrones`
 
 **Joanna**
 > Commander, awaiting your command to <color=#FBB03F>attack the enemy</color>.
-
 
 
 `story_Wiracoda_dialog_useSkill`
@@ -340,12 +302,10 @@ Hiigaran Medea, Progenitor
 > The Drones are hard to hit. <color=#FBB03F>Use our Missile Barrage</color> to overwhelm and destroy them.
 
 
-
 `story_Wiracoda_dialog_dronesWin`
 
 **Vashti**
 > Thank you for the assist, Commander.
-
 
 
 `story_Wiracoda_dialog_tormentor`
@@ -354,12 +314,10 @@ Hiigaran Medea, Progenitor
 > A hostile frigate-type has emerged from hyperspace. It's not a configuration we're familiar with.
 
 
-
 `story_Wiracoda_dialog_attackTormentor`
 
 **Joanna**
 > Commander, <color=#FBB03F>attack the incoming ship and destroy it!</color>
-
 
 
 `story_Wiracoda_dialog_skillReminder`
@@ -368,19 +326,16 @@ Hiigaran Medea, Progenitor
 > Commander, don't forget to <color=#FBB03F>use our missile barrage</color> when it is ready again.
 
 
-
 `story_Wiracoda_dialog_tormentorWin`
 
 **Joanna**
 > Enemy ship destroyed. We're fortunate this new enemy isn't as formidable as a Keeper.
 
 
-
 `story_Wiracoda_dialog_freeBattle`
 
 **Enoch**
 > All commands, more Progenitors are appearing, but our reinforcements have emerged from the gate. <color=#FBB03F>Engage combat!</color>
-
 
 
 `story_Wiracoda_dialog_keeper`
@@ -392,12 +347,10 @@ Hiigaran Medea, Progenitor
 > Command, be advised, the Keeper is rejecting the Communicator's command. Full permissions setting has no effect.
 
 
-
 `story_Wiracoda_dialog_moveBack`
 
 **Enoch**
 > Impossible! The communicator should have full authority over all Progenitor devices. Maintain defensive positions.
-
 
 
 `story_Wiracoda_dialog_loosing_1`
@@ -406,12 +359,10 @@ Hiigaran Medea, Progenitor
 > Mayday! Breach in starboard fusion engine-!......
 
 
-
 `story_Wiracoda_dialog_loosing_2`
 
 **Crew Member**
 > Hull integrity failing, we-
-
 
 
 `story_Wiracoda_dialog_loosing_3`
@@ -420,12 +371,10 @@ Hiigaran Medea, Progenitor
 > The Akalon has been destroyed!
 
 
-
 `story_Wiracoda_dialog_loosing_4`
 
 **Crew Member**
 > We sustained a critical hit, we cannot hol-!......
-
 
 
 `story_Wiracoda_dialog_loosing_5`
@@ -434,19 +383,16 @@ Hiigaran Medea, Progenitor
 > The Haarsuk has been destroyed. We're taking alarming losses.
 
 
-
 `story_Wiracoda_dialog_loosing_6`
 
 **Vashti**
 > Alert, more Keepers emerging from hyperspace!
 
 
-
 `story_Wiracoda_dialog_loosing_7`
 
 **Joanna**
 > We're being overwhelmed. This is not looking good!
-
 
 
 `story_Wiracoda_dialog_end`
@@ -476,7 +422,7 @@ No Hiigaran signal traffic of any kind is detected.
 
 
 
-#### Mission: Gulf Taln
+### Mission: Gulf Taln
 
 **Description:**
 
