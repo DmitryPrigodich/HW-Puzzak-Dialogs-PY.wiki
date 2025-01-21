@@ -373,7 +373,7 @@ Chocoan has provided the coordinates to the next astral conjunction event. Stron
 > They're looking for some Progenitor technology in those asteroids, aren't they?
 
 **Chocoan Coatl**
-> It would seem to be so. The Elders will surely take retribution for my failure, so I am without a place for I surely cannot return. I am no longer Envoy, or shephard, of my people.
+> It would seem to be so. The Elders will surely take retribution for my failure, so I am without a place for I surely cannot return. I am no longer Envoy, or shepherd, of my people.
 
 **Joanna**
 > You are always welcome among us, Chocoan. The warmth you showed your people could be a great asset to us as an envoy to the Yaot in the future.
