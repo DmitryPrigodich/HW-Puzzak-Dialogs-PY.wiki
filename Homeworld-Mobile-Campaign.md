@@ -829,15 +829,12 @@ With information provided by Baaekh S’jet, we now know a potential location of
  * Task 3: Complete mission 'Relic Signature'
 
 ### Mission: Relic Signature
-
 **Description:**
 
 Gideon's research is leading us to a potential location of a Progenitor artifact that must be retrieved.
 
-
 **Location:**
-
-TOASIIM system, Hiigaran Medea territory
+* TOASIIM system, Hiigaran Medea territory
 
 
 `story_Relic_intro_dialog`
@@ -846,12 +843,10 @@ TOASIIM system, Hiigaran Medea territory
 > The relic is up ahead, but there are other signals near it. <color=#FBB03F>Move closer to identify these unkown objects.</color>
 
 
-
 `story_Relic_combat_dialog`
 
 **Joanna**
 > It is a Progenitor patrol defending the relic. <color=#FBB03F>Destroy these ships!</color>
-
 
 
 `story_Relic_relic_dialog`
@@ -860,19 +855,16 @@ TOASIIM system, Hiigaran Medea territory
 > Commander, I located the relic. <color=#FBB03F>Send a Resource Collector to retrieve it.</color>
 
 
-
 `story_Relic_collectorMissing_dialog`
 
 **Joanna**
 > Commander, I located the relic. <color=#FBB03F>Deploy a Resource Collector</color> to retrieve it.
 
 
-
 `story_Relic_collectorLaunched_dialog`
 
 **Joanna**
 > Resource Collector launched and ready. Now <color=#FBB03F>give the order to retrieve the relic.</color>
-
 
 
 `story_Relic_end_dialog`
@@ -884,24 +876,18 @@ TOASIIM system, Hiigaran Medea territory
 > What a fascinating artifact. I will begin its examination immideately.
 
 
-
 ## Quest: Hyeaa Somtaaw
-
 **Description:**
 
 Hyeaa Somtaaw was an expert in Progenitor Materials sciences. He has established an independent lab at Nokuuna. According to Gideon, he has data that can help us with our own research into the Progenitors.
 
 **Goals:**
-	* Task 1: Goto NOKUUNA system of Hiigaran Medea's territories
-	* Task 2: Craft
-	* Task 3: Equip Squad
-	* Task 4: 225 Mined0A
-
+ * Task 1: Goto NOKUUNA system of Hiigaran Medea's territories
+ * Task 2: Craft
+ * Task 3: Equip Squad
+ * Task 4: 225 Mined0A
 
 **End-of-day-dialog:**
-
-
-`qm_t0_scientist_Hyeaa_A_end`
 
 **Crew Member**
 > Yes, this will do. I am transmitting my research data as we speak.
@@ -910,43 +896,30 @@ Hyeaa Somtaaw was an expert in Progenitor Materials sciences. He has established
 > Commander, this looks very promising. With this data I have traced a progenitor command signal back to Toasiim. We should find a Progenitor Relic generating this signal there.
 
 
-
-
-
-
-
 # Chapter: 5. Ruins
 
-
-
 ## Quest: Delver
-
 **Description:**
 
 After examining the Progenitor Relic, Gideon wants us to find a Progenitor Terminal in Iniim. If we access this, we may have some answers about what happened at Wiracoda Gate.
 
 **Goals:**
-	* Task 1: Goto INIIM system of Hiigaran Medea's territories
-	* Task 2: Scan
-	* Task 3: Complete mission 'Jolja'
-	* Task 4: Goto LAZARUS system of Hiigaran Medea's territories
-
-
+ * Task 1: Goto INIIM system of Hiigaran Medea's territories
+ * Task 2: Scan
+ * Task 3: Complete mission 'Jolja'
+ * Task 4: Goto LAZARUS system of Hiigaran Medea's territories
 
 #### Mission: Jolja
-
 **Description:**
 
 A live Progenitor Ruin is located here. Investigate and recover any active computer components.
 
-
 **Location:**
-
-INIIM system, Hiigaran Medea territory
+* INIIM system, Hiigaran Medea territory
 
 **Factions Involved:**
-
-Progenitor, Tanoch
+* Progenitor
+* Tanoch
 
 
 `story_Jolja_introSequence_dialog`
@@ -958,12 +931,10 @@ Progenitor, Tanoch
 > Hopefully we can learn why the Progenitor Communicator failed at Wiracoda gate.
 
 
-
 `story_Jolja_openSensor_dialog`
 
 **Crew Member**
 > Commander, we should <color=#FBB03F>open the Sensor Manager</color> to get a tactical reading of our immediate surroundings.
-
 
 
 `story_Jolja_signatures_dialog`
@@ -972,12 +943,10 @@ Progenitor, Tanoch
 > Multiple Progenitor signatures detected. Our fleet is not equipped to fight them all at once. We should <color=#FBB03F>avoid them</color> as best as we can.
 
 
-
 `story_Jolja_closeSensor_dialog`
 
 **Crew Member**
 > Commander, remember that you can <color=#FBB03F>close the Sensor Manager</color> when you don't need it.
-
 
 
 `story_Jolja_terminalA_dialog`
@@ -986,12 +955,10 @@ Progenitor, Tanoch
 > Sensors indicate this large debris fragment may contain the terminal. <color=#FBB03F>Close in to investigate</color>.
 
 
-
 `story_Jolja_terminalB_dialog`
 
 **Gideon S'jet**
 > No Progenitor computer terminal was found, but sensors identified another strong signal further ahead.
-
 
 
 `story_Jolja_terminalTimer_dialog`
@@ -1000,19 +967,16 @@ Progenitor, Tanoch
 > Scanning the fragment now.
 
 
-
 `story_Jolja_waveA_dialog`
 
 **Gideon S'jet**
 > The terminal is here. Progenitor defenses are activating to protect it. Do not let them interfere with our work!
 
 
-
 `story_Jolja_waveB_dialog`
 
 **Joanna**
 > Commander, more Progenitor drones are activating to attack us. We're at risk of being overwhelmed.
-
 
 
 `story_Jolja_ally_dialog`
@@ -1022,7 +986,6 @@ Progenitor, Tanoch
 
 **Tepin Papan**
 > Unidentified ship, stand by, we are here to assist you. We will clear the errant maker drones.
-
 
 
 `story_Jolja_tepin_dialog`
@@ -1040,39 +1003,26 @@ Progenitor, Tanoch
 > The Tanoch Emperor would be most interested to meet you. You should <color=#FBB03F>pay visit to Tanochet</color>, our capital. Transmitting coordinates. Farewell!
 
 
-
 `story_Jolja_resolution_dialog`
 
 **Gideon S'jet**
 > Commander, the terminal was damaged in combat. We should accept the Tanoch's invitation and see what they can tell us.
 
-
 **End-of-day-dialog:**
-
-
-`qm_t0_Jolja_end`
 
 **Fleet Command**
 > Commander, your star is rising among our people, and we wish to know <color=#FBB03F>what Kiith you declare allegiance for</color>. Declaring for a Kiith will bring other survivors of that Kiith to your fleet, along with their gifts.
 
 
-
-
-
 ## Quest: Blood Ties
-
 **Description:**
 
 The local Hiigaran survivors wish to know what Kiith we affiliate with. There are advantages for declaring for a specific Kiith.
 
 **Goals:**
-	* Task 1: SelectKiith
-
+ * Task 1: Select Kiith
 
 **End-of-day-dialog:**
-
-
-`qm_t0_pickKiith_end`
 
 **Fleet Command**
 > Excellent. The old structures are still strong, but new systems are beginning to emerge. Maybe you want to join a clan as well.
@@ -1084,120 +1034,89 @@ The local Hiigaran survivors wish to know what Kiith we affiliate with. There ar
 > What I'm trying to say is that you should <color=#FBB03F>register your name</color> in the admiralty board computer. Then you will be officially recognized as our leading flag officer.
 
 
-
-
-
 ## Quest: Declaration
-
 **Description:**
 
 The Hiigaran survivors want to know your name, commander.
 
 **Goals:**
-	* Task 1: ChangeName
-
+ * Task 1: Change Name
 
 **End-of-day-dialog:**
-
-
-`qm_t0_pickName_end`
 
 **Gideon S'jet**
 > We have completed upgrades to the hyperspace module. With greater power we can overcome the strange gravity anomalies that litter this galaxy.
 
 
-
-
-
 ## Quest: A Clan of Choice
-
 **Description:**
 
 We can increase our firepower and capabilities by joining with other battle groups.
 
 **Goals:**
-	* Task 1: JoinClan
-
-
-
+ * Task 1: Join Clan
 
 
 # Chapter: 6. New Materials
 
-
-
 ## Quest: New Minerals
-
 **Description:**
 
 The inner systems may have different resources. We should check out the asteroids for mining spots.
 
 **Goals:**
-	* Task 1: Goto DEVADAASI system of Iyatequa's territories
-	* Task 2: 6 ScannedBelt
-	* Task 3: 200 Mined1A_Mined1B_Mined1C
-
+ * Task 1: Goto DEVADAASI system of Iyatequa's territories
+ * Task 2: 6 ScannedBelt
+ * Task 3: 200 Mined1A_Mined1B_Mined1C
 
 
 ## Quest: Refinery
-
 **Description:**
 
 The new ores require refining to be usable for construction purposes. Luckily we have refining facilities on board.
 
 **Goals:**
-	* Task 1: 100 Refining1N_Refining1O_Refining1P
-	* Task 2: Goto LAZARUS system of Hiigaran Medea's territories
-
-
-
+ * Task 1: 100 Refining1N_Refining1O_Refining1P
+ * Task 2: Goto LAZARUS system of Hiigaran Medea's territories
 
 
 # Chapter: 7. Hiigaran Outposts
 
-
-
 ## Quest: Hiigaran Outposts
-
 **Description:**
 
 Lazarus station asked us to help some Hiigaran outposts on the frontier.
 
 **Goals:**
-	* Task 1: Complete 3 of qm_t1_facHiigaran_A|qm_t1_facHiigaran_B|qm_t1_facHiigaran_C|qm_t1_facHiigaran_D
-	* Task 2: Goto LAZARUS system of Hiigaran Medea's territories
-
+ * Task 1: Complete 3 of qm_t1_facHiigaran_A|qm_t1_facHiigaran_B|qm_t1_facHiigaran_C|qm_t1_facHiigaran_D
+ * Task 2: Goto LAZARUS system of Hiigaran Medea's territories
 
 
 ## Quest: Outposts: Rescue
-
 **Description:**
 
 Long-range sensors located near another hyperspace gate have registered the presence of a Hiigaran fleet that emerged here. We are asked to this location and try to help any survivors as best as we can.
 
 **Goals:**
-	* Task 1: Goto TELA DIIM system of Iyatequa's territories
-	* Task 2: 
-		* 3 ScannedGenerated
-		* Complete 3 side missions
-	* Task 3: Pay 500 RU Type A Ore T1
-
+ * Task 1: Goto TELA DIIM system of Iyatequa's territories
+ * Task 2: 
+   * 3 ScannedGenerated
+   * Complete 3 side missions
+ * Task 3: Pay 500 RU Type A Ore T1
 
 
 ## Quest: Outposts: Recon
-
 **Description:**
 
 To supply the needs of the Hiigaran fleet, we've been dispatched to look for a great mining source. Intel indicates this will put us into direct conflict with the Fleet of Rams.
 
 **Goals:**
-	* Task 1: Goto EKAAM NAR system of Iyatequa's territories
-	* Task 2: 10 ScannedBelt
-	* Task 3: 
-		* 500 Mined1A_Mined1B_Mined1C
-		* 15 ShipsDestroyed
-	* Task 4: Goto EKAAM NAR system of Iyatequa's territories
-
+ * Task 1: Goto EKAAM NAR system of Iyatequa's territories
+ * Task 2: 10 ScannedBelt
+ * Task 3: 
+   * 500 Mined1A_Mined1B_Mined1C
+   * 15 ShipsDestroyed
+ * Task 4: Goto EKAAM NAR system of Iyatequa's territories
 
 
 ## Quest: Outposts: Wall of Will
@@ -1207,85 +1126,66 @@ To supply the needs of the Hiigaran fleet, we've been dispatched to look for a g
 One of the only planetary settlements under Hiigaran control has been scouted by the Fleet of Rams. Until the planetary defenses are strengthened, they need military equipment to supply the defense.
 
 **Goals:**
-	* Task 1: Goto ARIITAR system of Iyatequa's territories
-	* Task 2: 500 Mined1A
-	* Task 3: Pay 150 RU Type A Ore T1
-	* Task 4: Pay 3 Resource Collector
-	* Task 5: Pay 1 Interceptor Squadron
-
+ * Task 1: Goto ARIITAR system of Iyatequa's territories
+ * Task 2: 500 Mined1A
+ * Task 3: Pay 150 RU Type A Ore T1
+ * Task 4: Pay 3 Resource Collector
+ * Task 5: Pay 1 Interceptor Squadron
 
 
 ## Quest: Outposts: Security
-
 **Description:**
 
 Hiigaran forces are working to clear systems to set up for colonization. The system in question is of special importance. We've been asked to go there and assist in securing the area.
 
 **Goals:**
-	* Task 1: Goto INAYAT system of Iyatequa's territories
-	* Task 2: Scan
-	* Task 3: 
-		* 15 ShipsDestroyed
-		* Complete 3 side missions
-	* Task 4: Goto INAYAT system of Iyatequa's territories
-
+ * Task 1: Goto INAYAT system of Iyatequa's territories
+ * Task 2: Scan
+ * Task 3: 
+   * 15 ShipsDestroyed
+   * Complete 3 side missions
+ * Task 4: Goto INAYAT system of Iyatequa's territories
 
 
 ## Quest: New Strike Craft
-
 **Description:**
 
 We have found a way to incorporate the new materials into our ship design.
 
 **Goals:**
-	* Task 1: 
-		* Craft
-		* Craft
-	* Task 2: 
-		* Equip Squad
-		* Equip Squad
-
-
-
+ * Task 1: Craft
+ * Task 2: Equip Squad
 
 
 # Chapter: 8. Fleet Operations
 
-
-
 ## Quest: Combat Trials
-
 **Description:**
 
 Our Hiigaran allies have prepared a combat area to test our improved strike craft.
 
 **Goals:**
-	* Task 1: Complete mission 'Combat Trials'
-
-
+ * Task 1: Complete mission 'Combat Trials'
 
 #### Mission: Combat Trials
-
 **Description:**
 
 During a shakedown your flagship comes under attack from pirates!
+
 Expected enemies: Fighters, Corvettes - Threat level: 2
 
-
 **Location:**
-
-TELA DIIM system, Iyatequa territory
+* TELA DIIM system, Iyatequa territory
 
 **Factions Involved:**
-
-Cangacian, Hiigaran Medea
+* Cangacian
+* Hiigaran Medea
 
 
 `s_shakedown_intro_1_dialog`
 
 **Fleet Command**
 > Welcome to Tarsus Yard Commander. The combat area is prepared and stands ready.
-
 
 
 `s_shakedown_intro_2_dialog`
@@ -1297,12 +1197,10 @@ Cangacian, Hiigaran Medea
 > Remember that only strike craft are allowed to be utilized in this test.
 
 
-
 `s_shakedown_intro_3_dialog`
 
 **Joanna**
 > Thank you Tarsus Command. Flagship and escort are on standby and deactivated until further instructions.
-
 
 
 `s_shakedown_tut_1_dialog`
@@ -1314,19 +1212,16 @@ Cangacian, Hiigaran Medea
 > Interceptors are perfect to attack other strike craft. You should always order them to attack unarmored targets.
 
 
-
 `s_shakedown_tut_2_dialog`
 
 **Fleet Command**
 > Commander, trial timer is set for 3 minutes. Begin your combat trial on this mark.
 
 
-
 `s_shakedown_destroy_1_dialog`
 
 **Joanna**
 > Combat Trial successful. All targets destroyed.
-
 
 
 `s_shakedown_wave_1_dialog`
@@ -1338,12 +1233,10 @@ Cangacian, Hiigaran Medea
 > All ships reactivated. Remember to utilize our strike craft as effectively as possible!
 
 
-
 `s_shakedown_fin_1_dialog`
 
 **Joanna**
 > The area is secure. Seems like their mistake was raiding a live-fire exercise area.
-
 
 
 `s_shakedown_fail_1_dialog`
@@ -1352,28 +1245,23 @@ Cangacian, Hiigaran Medea
 > Commander, your unit has failed the Combat Trial. We will rest out equipment and you can return to try again.
 
 
-
 ## Quest: Hostiles
-
 **Description:**
 
 These inner systems are crawling with enemies. We should thin their numbers. Enemies are found in asteroid clusters and signals.
 
 **Goals:**
-	* Task 1: 25 ShipsDestroyed
-
+ * Task 1: 25 Ships Destroyed
 
 
 ## Quest: New Resource Collector
-
 **Description:**
 
 The new ores are more difficult to mine. We should build resource collectors that are equipped to deal with these denser metals.
 
 **Goals:**
-	* Task 1: Craft
-	* Task 2: Equip Squad
-
+ * Task 1: Craft
+ * Task 2: Equip Squad
 
 
 ## Quest: Mining Spree
@@ -1383,19 +1271,16 @@ The new ores are more difficult to mine. We should build resource collectors tha
 We should put our new resource collectors to the test and stockpile some ores.
 
 **Goals:**
-	* Task 1: 4500 Mined1A_Mined1B_Mined1C
-
+ * Task 1: 4500 Mined1A_Mined1B_Mined1C
 
 
 ## Quest: Crew Experience
-
 **Description:**
 
 Training our officers will increase their performance significantly. To train an officer we need to find insignias. Insignias can be gained from discharging officers and may be rewarded from completing signals.
 
 **Goals:**
-	* Task 1: UpgradeOfficer
-
+ * Task 1: Upgrade Officer
 
 
 ## Quest: Crew Promotion
@@ -1405,8 +1290,7 @@ Training our officers will increase their performance significantly. To train an
 We should promote our most experienced officers to further improve their performance. Promoting an officer increase their special ability or may even grant them a second.
 
 **Goals:**
-	* Task 1: UpgradeOfficer
-
+	* Task 1: Upgrade Officer
 
 
 ## Quest: New Escorts
@@ -1416,39 +1300,30 @@ We should promote our most experienced officers to further improve their perform
 We should bolster our fleet with frigates made from the new metals.
 
 **Goals:**
-	* Task 1: Craft
-	* Task 2: Equip Escort
-
-
-
+ * Task 1: Craft
+ * Task 2: Equip Escort
 
 
 # Chapter: 9. Cangacian Pirates
 
-
-
 ## Quest: Meropis Defense
-
 **Description:**
 
 We received a message that Meropis, a Iyatequa communications station, is asking for support in an expected Cangacian attack.
 
 **Goals:**
-	* Task 1: Complete mission 'Meropis Defense'
-
-
+ * Task 1: Complete mission 'Meropis Defense'
 
 #### Mission: Meropis Defense
-
 **Description:**
 
 Meropis station is under imminent threat of attack. Defend the station!
+
 Expected enemies: Fighters, Corvettes - Threat level: 5
 
 
 **Location:**
-
-ARIITAR system, Iyatequa territory
+* ARIITAR system, Iyatequa territory
 
 
 `s_meropis_intro_1_dialog`
@@ -1460,12 +1335,10 @@ ARIITAR system, Iyatequa territory
 > They are attempting to disable our hyperspace transmitters. Please repel the attackers!
 
 
-
 `s_meropis_group_1_dialog`
 
 **Joanna**
 > Commander, there are two hyperspace transmitters that need to be defended simultaneously. We must split our fleet into <color=#FBB03F>groups</color>.
-
 
 
 `s_meropis_group_2_dialog`
@@ -1474,19 +1347,16 @@ ARIITAR system, Iyatequa territory
 > Great. Assign more units to the group.
 
 
-
 `s_meropis_group_3_dialog`
 
 **Joanna**
 > Send units to both Hyperspace Transmitters!
 
 
-
 `s_meropis_position_1_dialog`
 
 **Iyatequa Trader**
 > Just in time. Here they come!
-
 
 
 `s_meropis_finish_1_dialog`
@@ -1498,183 +1368,148 @@ ARIITAR system, Iyatequa territory
 > Many thanks to you Hiigarans for the timely defense. Our communications traffic through this node is maintained.
 
 
-
 `s_meropis_fail_1_dialog`
 
 **Joanna**
 > Commander, one of the transmitters was destroyed. We have failed.
 
 
-
 ## Quest: Signal Tracking
-
 **Description:**
 
 The Cangacians have been repelled, but we should disrupt their activities by hunting down hostile signals in the area.
 
 **Goals:**
-	* Task 1: Complete side mission
-
+ * Task 1: Complete side mission
 
 
 ## Quest: Cangacian Troubles
-
 **Description:**
 
 Cangacians are attacking colonies. We should help them in whatever way we can.
 
 **Goals:**
-	* Task 1: Complete 3 of qm_t1_facCangacian_A|qm_t1_facCangacian_B|qm_t1_facCangacian_C|qm_t1_facCangacian_D
-	* Task 2: Goto LAZARUS system of Hiigaran Medea's territories
-
+ * Task 1: Complete 3 of qm_t1_facCangacian_A|qm_t1_facCangacian_B|qm_t1_facCangacian_C|qm_t1_facCangacian_D
+ * Task 2: Goto LAZARUS system of Hiigaran Medea's territories
 
 
 ## Quest: Troubles: Defiance
-
 **Description:**
 
 The world of Huaca is looking for help. They are opposing conscription from Supay’s Fleet of Rams, the punishment of which is brutal assault.
 
 **Goals:**
-	* Task 1: Goto NAREDRA system of Iyatequa's territories
-	* Task 2: 15 ShipsDestroyedP1
-	* Task 3: 
-		* 1000 Mined1A_Mined1B_Mined1C
-		* 500 Refining1N_Refining1O_Refining1P
-	* Task 4: Goto NAREDRA system of Iyatequa's territories
-
+ * Task 1: Goto NAREDRA system of Iyatequa's territories
+ * Task 2: 15 ShipsDestroyedP1
+ * Task 3: 
+   * 1000 Mined1A_Mined1B_Mined1C
+   * 500 Refining1N_Refining1O_Refining1P
+ * Task 4: Goto NAREDRA system of Iyatequa's territories
 
 
 ## Quest: Troubles: Seeker
-
 **Description:**
 
 To oppose the Fleet of Rams, we were asked to undergo a mission to survey and map one of their three largest systems. We should also sabotage their efforts when the opportunity presents itself.
 
 **Goals:**
-	* Task 1: Goto JISHUN system of Iyatequa's territories
-	* Task 2: 
-		* 4 ScannedGenerated
-		* Complete 4 side missions
-		* 15 ShipsDestroyedP1
-	* Task 3: Goto JISHUN system of Iyatequa's territories
-
+ * Task 1: Goto JISHUN system of Iyatequa's territories
+ * Task 2: 
+   * 4 Scanned Generated
+   * Complete 4 side missions
+   * 15 Cangacian Ships Destroyed
+ * Task 3: Goto JISHUN system of Iyatequa's territories
 
 
 ## Quest: Troubles: Stone Hearth
-
 **Description:**
 
 We're asked to to assist the system of Acheron. They do not have a refinery set up, so we need to go there and refine metals for their construction facilities to use.
 
 **Goals:**
-	* Task 1: Goto DEVADAASI system of Iyatequa's territories
-	* Task 2: 15 ScannedBelt
-	* Task 3: 
-		* 1000 Mined1A
-		* 500 Refining1N
-	* Task 4: Pay 300 RU Type A Refined T1
-
+ * Task 1: Goto DEVADAASI system of Iyatequa's territories
+ * Task 2: 15 ScannedBelt
+ * Task 3: 
+   * 1000 Mined1A
+   * 500 Refining1N
+ * Task 4: Pay 300 RU Type A Refined T1
 
 
 ## Quest: Troubles: A Black Eye
-
 **Description:**
 
 The Fleet of Rams is assembling an assault force that is aimed at a cluster of neutral systems. Intel shows that another Cangacian band plans to engage Supay’s commanding lieutenant here. We're asked to create a distraction to weaken the Fleet of Rams in the resulting battle.
 
 **Goals:**
-	* Task 1: Goto ESTRAIIR system of Iyatequa's territories
-	* Task 2: Scan
-	* Task 3: Pay 1 Interceptor Squadron
-	* Task 4: Complete 4 side missions
-	* Task 5: Goto ESTRAIIR system of Iyatequa's territories
-
-
-
+ * Task 1: Goto ESTRAIIR system of Iyatequa's territories
+ * Task 2: Scan
+ * Task 3: Pay 1 Interceptor Squadron
+ * Task 4: Complete 4 side missions
+ * Task 5: Goto ESTRAIIR system of Iyatequa's territories
 
 
 # Chapter: 10. Explorer
 
-
-
 ## Quest: Flagship Construction
-
 **Description:**
 
 We have an Explorer-class flagship blueprint utilizing the new minerals found in this region.
 
 **Goals:**
-	* Task 1: Start Crafting - Flagship_Ship
-
+ * Task 1: Start Crafting - Flagship_Ship
 
 
 ## Quest: New Flagship
-
 **Description:**
 
 Once the flagship construction has finished, we should move over to the new flagship, including our ships and officers. This is done via the fleet configuration.
 
 **Goals:**
-	* Task 1: Craft
-	* Task 2: Equip Flagship
-	* Task 3: 
-		* Equip Squad
-		* Equip Escort
-		* Equip Officer
-
+ * Task 1: Craft
+ * Task 2: Equip Flagship
+ * Task 3: 
+   * Equip Squad
+   * Equip Escort
+   * Equip Officer
 
 
 ## Quest: Pest Control
-
 **Description:**
 
 While we wait for the flagship construction to finish, we might as well make this galaxy a safer place.
 
 **Goals:**
-	* Task 1: 20 ShipsDestroyedP1
-
-
-
+ * Task 1: 20 Cangacian Ships Destroyed
 
 
 # Chapter: 11. Flagship Armaments
 
-
-
 ## Quest: The Pool
-
 **Description:**
 
 The Iyatequa have flagged a location for suspicious hostile activity. They've asked us to investigate on their behalf.
 
 **Goals:**
-	* Task 1: Complete mission 'The Pool'
-
-
+ * Task 1: Complete mission 'The Pool'
 
 #### Mission: The Pool
-
 **Description:**
 
 Zerzua Oasis along the outer rim is a quiet location with many resources.
+
 Expected enemies: Corvettes - Threat level: 10
 
-
 **Location:**
-
-NIIREA PAAS system, Iyatequa territory
+* NIIREA PAAS system, Iyatequa territory
 
 **Factions Involved:**
-
-Cangacian
+* Cangacian
 
 
 `s_pool_intro_1_dialog`
 
 **Joanna**
 > Hyperspace jump successful, we’ve arrived at the Pool. The area is littered with pirate loot, but also guarded by defensive platforms.
-
 
 
 `s_pool_tutRange_1_dialog`
@@ -1686,7 +1521,6 @@ Cangacian
 > If we attack them from a distance we can prevent damage to the fleet. Weapon ranges are marked in the sensor manager. <color=#FBB03F>Attack from a distance!</color>
 
 
-
 `s_pool_tutFalloff_1_dialog`
 
 **Joanna**
@@ -1694,7 +1528,6 @@ Cangacian
 
 **Joanna**
 > Sensors indicate they can attack at long range, but their accuracy drops off at a distance. We stand a minimal chance of being hit at stand-off range.
-
 
 
 `s_pool_closeKin_1_dialog`
@@ -1710,7 +1543,6 @@ Cangacian
 > Avoid getting too close to the missile platforms, at close range they can inflict heavy damage. Strike craft are most vulnerable to direct hits.
 
 
-
 `s_pool_destroy_1_dialog`
 
 **Joanna**
@@ -1720,19 +1552,16 @@ Cangacian
 > Commander, sensors report contacts emerging from hyperspace nearby. It’s too soon to be a friendly salvage party.
 
 
-
 `s_pool_pirates_1_dialog`
 
 **Cangacian Commander**
 > Thieves! Nobody steals from us bandits! Prepare to die!
 
 
-
 `s_pool_finish_1_dialog`
 
 **Joanna**
 > The area seems secure. If there was a bigger garrison they would have shown up by now. We can signal the Iyatequa to collect their salvage.
-
 
 
 ## Quest: Hostile History
@@ -1742,552 +1571,438 @@ Cangacian
 The Progenitor remnants present a danger to the people living in this galaxy. We should thin their numbers.
 
 **Goals:**
-	* Task 1: 10 ShipsDestroyedProgenitor
-
+ * Task 1: 10 Progenitor Ships Destroyed
 
 
 ## Quest: Weapon Turrets
-
 **Description:**
 
 The new flagship follows modular design principles, allowing us to outfit it with turrets as we choose. First we should build a weapon turret.
 
 **Goals:**
-	* Task 1: Craft
-
+ * Task 1: Craft
 
 
 ## Quest: Mounting Turrets
-
 **Description:**
 
 Now that we have a turret module, we should mount it on our flagship. Turrets can be managed in the external module view of our flagship.
 
 **Goals:**
-	* Task 1: Equip Weapon
-
+ * Task 1: Equip Weapon
 
 
 ## Quest: Rare Elements
-
 **Description:**
 
 When refining ores in the refinery there is a chance for rare earths to appear in addition to the refined metals.
 
 **Goals:**
-	* Task 1: GainItem
-
+ * Task 1: Gain Item
 
 
 ## Quest: Turret Upgrades
-
 **Description:**
 
 The rare minerals we have extracted can be used to improve our modules.
 
 **Goals:**
-	* Task 1: Craft
-
-
+ * Task 1: Craft
 
 ## Quest: Turret Upgrades Level 3
-
 **Description:**
 
 A module can be upgraded multiple times, vastly increasing its power.
 
 **Goals:**
-	* Task 1: Craft
-
-
+ * Task 1: Craft
 
 ## Quest: Turret Upgrades Level 4
-
 **Description:**
 
 A module can be upgraded multiple times, vastly increasing its power.
 
 **Goals:**
-	* Task 1: Craft
-
-
+ * Task 1: Craft
 
 ## Quest: Turret Upgrades Level 5
-
 **Description:**
 
 A module can be upgraded multiple times, vastly increasing its power.
 
 **Goals:**
-	* Task 1: Craft
-
-
+ * Task 1: Craft
 
 ## Quest: Turret Upgrades Level 6
-
 **Description:**
 
 A module can be upgraded multiple times, vastly increasing its power.
 
 **Goals:**
-	* Task 1: Craft
-
-
+ * Task 1: Craft
 
 ## Quest: Turret Upgrades Level 7
-
 **Description:**
 
 A module can be upgraded multiple times, vastly increasing its power.
 
 **Goals:**
-	* Task 1: Craft
-
-
+ * Task 1: Craft
 
 ## Quest: Turret Upgrades Level 8
-
 **Description:**
 
 A module can be upgraded multiple times, vastly increasing its power.
 
 **Goals:**
-	* Task 1: Craft
-
-
+ * Task 1: Craft
 
 ## Quest: Final Turret Upgrades
-
 **Description:**
 
 Once a module has been upgraded to level 9, it is at its maximum level and cannot be upgraded further.
 
 **Goals:**
-	* Task 1: Craft
-
-
-
+ * Task 1: Craft
 
 
 # Chapter: 12. Progenitor Components
 
-
-
 ## Quest: Progenitor Components
-
 **Description:**
 
 To improve our scanner, we should gather data on Progenitor vessels. Once we have enough data, we can create a new scanner blueprint.
 
 **Goals:**
-	* Task 1: Complete 3 of qm_t1_facProgenitors_A|qm_t1_facProgenitors_B|qm_t1_facProgenitors_C|qm_t1_facProgenitors_D
-	* Task 2: Goto LAZARUS system of Hiigaran Medea's territories
-
+ * Task 1: Complete 3 of qm_t1_facProgenitors_A|qm_t1_facProgenitors_B|qm_t1_facProgenitors_C|qm_t1_facProgenitors_D
+ * Task 2: Goto LAZARUS system of Hiigaran Medea's territories
 
 
 ## Quest: Components: A Wide Exchange
-
 **Description:**
 
 A few locals in this system have Progenitor technology they willing to hand to us if we agree to help them with their own problems regarding hostile Progenitor vessels and shortage of resources.
 
 **Goals:**
-	* Task 1: Goto JISHUN system of Iyatequa's territories
-	* Task 2: 
-		* 10 ShipsDestroyedProgenitor
-		* 3000 Mined1A_Mined1B_Mined1C
-		* 1500 Refining1N_Refining1O_Refining1P
-	* Task 3: Goto JISHUN system of Iyatequa's territories
-
-
+ * Task 1: Goto JISHUN system of Iyatequa's territories
+ * Task 2: 
+   * 10 ShipsDestroyedProgenitor
+   * 3000 Mined1A_Mined1B_Mined1C
+   * 1500 Refining1N_Refining1O_Refining1P
+ * Task 3: Goto JISHUN system of Iyatequa's territories
 
 ## Quest: Components: Hunt
-
 **Description:**
 
 Progenitor vessels in this area are equipped with M-type fuses. We need to attack and destroy a few vessels in order to gather enough of quality for use in the prototype.
 
 **Goals:**
-	* Task 1: Goto NAREDRA system of Iyatequa's territories
-	* Task 2: 
-		* 5 ScannedGenerated
-		* Craft
-		* Complete 5 side missions
-	* Task 3: Goto NAREDRA system of Iyatequa's territories
-
+ * Task 1: Goto NAREDRA system of Iyatequa's territories
+ * Task 2: 
+   * 5 Scanned Generated
+   * Craft
+   * Complete 5 side missions
+ * Task 3: Goto NAREDRA system of Iyatequa's territories
 
 
 ## Quest: Components: A Full Quiver
-
 **Description:**
 
 Fleet command out of Lazarus frowns upon commanders that delve into Progenitor ruins without a minimum of protection. We need to bring our ship up to code and command will approve our ship for such operations in the future.
 
 **Goals:**
-	* Task 1: Goto SARAAL system of Iyatequa's territories
-	* Task 2: GainItem
-	* Task 3: Craft
-	* Task 4: Complete 5 side missions
-	* Task 5: Goto SARAAL system of Iyatequa's territories
-
+ * Task 1: Goto SARAAL system of Iyatequa's territories
+ * Task 2: GainItem
+ * Task 3: Craft
+ * Task 4: Complete 5 side missions
+ * Task 5: Goto SARAAL system of Iyatequa's territories
 
 
 ## Quest: Components: Repurpose the Past
-
 **Description:**
 
 To save time, rather than reconstruct a Particle density array, we can salvage one from advanced Progenitor craft. We need to attack enough Progenitor ships to find one that is in decent condition. The module will require rare earths in order to activate properly. We can gather them at the system as well.
 
 **Goals:**
-	* Task 1: Goto DEVADAASI system of Iyatequa's territories
-	* Task 2: 20 ScannedBelt
-	* Task 3: 
-		* GainItem
-		* 10 ShipsDestroyedProgenitor
-	* Task 4: Goto DEVADAASI system of Iyatequa's territories
-
-
-
+ * Task 1: Goto DEVADAASI system of Iyatequa's territories
+ * Task 2: 20 ScannedBelt
+ * Task 3: 
+   * GainItem
+   * 10 ShipsDestroyedProgenitor
+ * Task 4: Goto DEVADAASI system of Iyatequa's territories
 
 
 # Chapter: 13. Exploration
 
-
-
 ## Quest: New Scanner
-
 **Description:**
 
 Based on the data from the Progenitor fragments, our engineers have created a new scanner blueprint.
 
 **Goals:**
-	* Task 1: Craft
-	* Task 2: Equip Sensor
-
+ * Task 1: Craft
+ * Task 2: Equip Sensor
 
 
 ## Quest: Rare Find
-
 **Description:**
 
 Some objects are too hidden to find them with our scanner under regular circumstances. Luckily, we can use special batteries to overcharge the scanner beyond its normal abilities to be able to find those.
 
 **Goals:**
-	* Task 1: ChargeScanner
-	* Task 2: Scan
-
+ * Task 1: Charge Scanner
+ * Task 2: Scan
 
 
 ## Quest: Hidden in the Dark
-
 **Description:**
 
 We need to find the system from where the recent Cangacian activity originates. Reports indicate the system might be near Saraal. We should go there and use our long range scanners.
 
 **Goals:**
-	* Task 1: 
-		* Scan
-		* Goto DEVADAASI system of Iyatequa's territories
-
+ * Task 1: 
+   * Scan
+   * Goto DEVADAASI system of Iyatequa's territories
 
 
 ## Quest: Cangacian Hideout
-
 **Description:**
 
 We have located the pirate hideout. Now is the time to strike.
 
 **Goals:**
-	* Task 1: Complete 1 of qr_013
-
+ * Task 1: Complete 1 of qr_013
 
 
 ## Quest: Exploration Upgrades
-
 **Description:**
 
 In order to move deeper into the galaxy we should upgrade our scanner and drives core.
 
 **Goals:**
-	* Task 1: 
-		* Craft
-		* Craft
-
+ * Task 1: Craft
 
 
 ## Quest: Reaching Out
-
 **Description:**
 
 The Iyatequa are interested in doing business with us. Completing liaison assignments for them will allow us to increase our reputation, which allows us to buy special items and blueprints in their liaison requisitions office.
 
 **Goals:**
-	* Task 1: 3 Faction
-
-
-
+ * Task 1: 3 Faction
 
 
 # Chapter: 14. Iyatequa Business
 
-
-
 ## Quest: Internal Modules
-
 **Description:**
 
 Our flagship has a configurable interior, which we can use to boost our exploration, production or combat abilities using internal modules.
 
 **Goals:**
-	* Task 1: Craft
-	* Task 2: Equip Internal
-
+ * Task 1: Craft
+ * Task 2: Equip Internal
 
 
 ## Quest: Internal Module Upgrades
-
 **Description:**
 
 Just like with weapon turrets, we can improve our internal module's performance through upgrades.
 
 **Goals:**
-	* Task 1: Craft
-
+ * Task 1: Craft
 
 
 ## Quest: Iyatequa Business
-
 **Description:**
 
 The Iyatequa have heard of our plan to meet the Tanoch and agreed to help us set up our science facilities to research better drives. For a price, of course.
 
 **Goals:**
-	* Task 1: Complete 3 of qm_t1_facIyatequa_A|qm_t1_facIyatequa_B|qm_t1_facIyatequa_C|qm_t1_facIyatequa_D
-	* Task 2: Goto LAZARUS system of Hiigaran Medea's territories
-
+ * Task 1: Complete 3 of qm_t1_facIyatequa_A|qm_t1_facIyatequa_B|qm_t1_facIyatequa_C|qm_t1_facIyatequa_D
+ * Task 2: Goto LAZARUS system of Hiigaran Medea's territories
 
 
 ## Quest: Business: An Honest Job
-
 **Description:**
 
 The Iyatequa asked us to perform a variety of simple activities and allowing them to monitor the related systems for their own research purposes.
 
 **Goals:**
-	* Task 1: Goto NIIREA PAAS system of Iyatequa's territories
-	* Task 2: 
-		* 3000 Mined1A_Mined1B_Mined1C
-		* GainItem
-		* Craft
-	* Task 3: Goto NIIREA PAAS system of Iyatequa's territories
-
+ * Task 1: Goto NIIREA PAAS system of Iyatequa's territories
+ * Task 2: 
+   * 3000 Mined1A_Mined1B_Mined1C
+   * Gain Item
+   * Craft
+ * Task 3: Goto NIIREA PAAS system of Iyatequa's territories
 
 
 ## Quest: Business: The Barrier
-
 **Description:**
 
 We've been told to deal with an attempted trade blockade set up by pirates. We will need to get some spare resources and some module upgrades before we face the enemy.
 
 **Goals:**
-	* Task 1: Goto INAYAT system of Iyatequa's territories
-	* Task 2: 
-		* 1500 Refining1N_Refining1O_Refining1P
-		* Craft
-	* Task 3: 25 ShipsDestroyed
-	* Task 4: Goto INAYAT system of Iyatequa's territories
-
+ * Task 1: Goto INAYAT system of Iyatequa's territories
+ * Task 2: 
+   * 1500 Refining1N_Refining1O_Refining1P
+   * Craft
+ * Task 3: 25 Ships Destroyed
+ * Task 4: Goto INAYAT system of Iyatequa's territories
 
 
 ## Quest: Business: The Sheriff
-
 **Description:**
 
 Hostiles have been gathering near Iyatequa trading routes. We've been asked to investigate and root out pirates and other undesirables.
 
 **Goals:**
-	* Task 1: Goto EKAAM NAR system of Iyatequa's territories
-	* Task 2: 
-		* Scan
-		* Complete 5 side missions
-		* 25 ShipsDestroyed
-	* Task 3: Goto EKAAM NAR system of Iyatequa's territories
-
+ * Task 1: Goto EKAAM NAR system of Iyatequa's territories
+ * Task 2: 
+   * Scan
+   * Complete 5 side missions
+   * 25 Ships Destroyed
+ * Task 3: Goto EKAAM NAR system of Iyatequa's territories
 
 
 ## Quest: Business: The Dealer
-
 **Description:**
 
 A dealer supplying the Iyatequa has tried cutting corners and incured their wrath. We've been asked to apprehend him.
 
 **Goals:**
-	* Task 1: Goto ARIITAR system of Iyatequa's territories
-	* Task 2: Goto TELA DIIM system of Iyatequa's territories
-	* Task 3: 
-		* Scan
-		* Complete 5 side missions
-	* Task 4: Pay 1000 RU Type B Refined T1
-	* Task 5: Goto ARIITAR system of Iyatequa's territories
-
-
-
+ * Task 1: Goto ARIITAR system of Iyatequa's territories
+ * Task 2: Goto TELA DIIM system of Iyatequa's territories
+ * Task 3: 
+   * Scan
+   * Complete 5 side missions
+ * Task 4: Pay 1000 RU Type B Refined T1
+ * Task 5: Goto ARIITAR system of Iyatequa's territories
 
 
 # Chapter: 15. Research
 
-
-
 ## Quest: Laboratories
-
 **Description:**
 
 Our scientists have brought our on-ship laboratories online. We can collect the data of their findings there.
 
 **Goals:**
-	* Task 1: GainItem
-
+ * Task 1: Gain Item
 
 
 ## Quest: Research Center
-
 **Description:**
 
 Lazarus Base has given us access to a workshop module attached to the station. We can perform further research there and develop new technologies.
 
 **Goals:**
-	* Task 1: Craft
-
+ * Task 1: Craft
 
 
 ## Quest: New Resources T2
-
 **Description:**
 
 It seems the deeper we move into the galaxy the more minerals we find.
 
 **Goals:**
-	* Task 1: Goto BISHAAN TEL system of Iyatequa's territories
-	* Task 2: 25 ScannedBelt
-	* Task 3: 3000 Mined2A_Mined2B_Mined2C_Mined2D
-	* Task 4: Craft
-	* Task 5: Goto LAZARUS system of Hiigaran Medea's territories
-
-
-
+ * Task 1: Goto BISHAAN TEL system of Iyatequa's territories
+ * Task 2: 25 ScannedBelt
+ * Task 3: 3000 Mined2A_Mined2B_Mined2C_Mined2D
+ * Task 4: Craft
+ * Task 5: Goto LAZARUS system of Hiigaran Medea's territories
 
 
 # Chapter: 16. Cangacian Attacks
 
-
-
 ## Quest: Cangacian Incursion
-
 **Description:**
 
 Several Hiigaran colonies are under attack by Cangacians. Lazarus command has asked us to help as much as we can.
 
 **Goals:**
-	* Task 1: Complete 3 of qm_t2_facCangacian_A|qm_t2_facCangacian_B|qm_t2_facCangacian_C|qm_t2_facCangacian_D
-	* Task 2: Goto LAZARUS system of Hiigaran Medea's territories
-
+ * Task 1: Complete 3 of qm_t2_facCangacian_A|qm_t2_facCangacian_B|qm_t2_facCangacian_C|qm_t2_facCangacian_D
+ * Task 2: Goto LAZARUS system of Hiigaran Medea's territories
 
 
 ## Quest: Incursion: Reverse Engineering
-
 **Description:**
 
 This colony was attacked by vessels incorporating non-Cangacian technology. We're asked to try to reverse engineer some of it.
 
 **Goals:**
-	* Task 1: Goto BISHAAN TEL system of Iyatequa's territories
-	* Task 2: 35 ShipsDestroyed
-	* Task 3: GainItem
-	* Task 4: Craft
-	* Task 5: Goto BISHAAN TEL system of Iyatequa's territories
-
+ * Task 1: Goto BISHAAN TEL system of Iyatequa's territories
+ * Task 2: 35 Ships Destroyed
+ * Task 3: GainItem
+ * Task 4: Craft
+ * Task 5: Goto BISHAAN TEL system of Iyatequa's territories
 
 
 ## Quest: Incursion: Rebuilding Efforts
-
 **Description:**
 
 This colony was hit hard. We need to clear the area of remaining pirates and help with rebuilding.
 
 **Goals:**
-	* Task 1: Goto SOBEL REM system of Iyatequa's territories
-	* Task 2: Complete 10 side missions
-	* Task 3: 
-		* Pay 650 RU Type A Ore T2
-		* Pay 650 RU Type B Ore T2
-		* Pay 650 RU Type C Ore T2
-	* Task 4: GainItem
-	* Task 5: Goto SOBEL REM system of Iyatequa's territories
-
+ * Task 1: Goto SOBEL REM system of Iyatequa's territories
+ * Task 2: Complete 10 side missions
+ * Task 3: 
+   * Pay 650 RU Type A Ore T2
+   * Pay 650 RU Type B Ore T2
+   * Pay 650 RU Type C Ore T2
+ * Task 4: Gain Item
+ * Task 5: Goto SOBEL REM system of Iyatequa's territories
 
 
 ## Quest: Incursion: Enemy Intentions
-
 **Description:**
 
 This colony repelled the attackers and gathered some intel. They need our help to decrypt it and find safe places for mining.
 
 **Goals:**
-	* Task 1: Goto KEID system of Iyatequa's territories
-	* Task 2: GainItem
-	* Task 3: 
-		* 30 ScannedBelt
-		* 35 ShipsDestroyed
-	* Task 4: Goto KEID system of Iyatequa's territories
-
+ * Task 1: Goto KEID system of Iyatequa's territories
+ * Task 2: Gain Item
+ * Task 3: 
+   * 30 Scanned Belt
+   * 35 Ships Destroyed
+ * Task 4: Goto KEID system of Iyatequa's territories
 
 
 ## Quest: Incursion: Preemptive Strike
-
 **Description:**
 
 The most recent attack. Intel shows it was just a scouting mission. We need to help with setting up quick defenses and take out the assault fleet before they can strike.
 
 **Goals:**
-	* Task 1: Goto MITUUL system of Iyatequa's territories
-	* Task 2: Pay 1000 RU Type B Refined T2
-	* Task 3: 
-		* 10 ScannedGenerated
-		* Complete 10 side missions
-	* Task 4: Goto MITUUL system of Iyatequa's territories
-
-
-
+ * Task 1: Goto MITUUL system of Iyatequa's territories
+ * Task 2: Pay 1000 RU Type B Refined T2
+ * Task 3: 
+   * 10 Scanned Generated
+   * Complete 10 side missions
+ * Task 4: Goto MITUUL system of Iyatequa's territories
 
 
 # Chapter: 17. Advanced Materials
 
-
-
 ## Quest: Interceptor T2
-
 **Description:**
 
 We can research better ship blueprints using the new materials found in this region.
 
 **Goals:**
-	* Task 1: Start Research - rp_catStrCraft_bp_sf_intc_t2_c
-
+ * Task 1: Start Research - rp_catStrCraft_bp_sf_intc_t2_c
 
 
 ## Quest: Interceptor Schematics
-
 **Description:**
 
 Schematics research unlock new blueprints for the fabricators and shipyard.
 
 **Goals:**
-	* Task 1: Craft
-
+ * Task 1: Craft
 
 
 ## Quest: Ship Parts Assembly
-
 **Description:**
 
 The new constructions will require the use of specially fabricated parts.
@@ -2295,70 +2010,56 @@ The new constructions will require the use of specially fabricated parts.
 The blueprints for small Hull, Weapon and Machinery parts can be found in the market.
 
 **Goals:**
-	* Task 1: Buy: bp_intmed_ship_small_t2
-	* Task 2: Craft
-
+ * Task 1: Buy: bp_intmed_ship_small_t2
+ * Task 2: Craft
 
 
 ## Quest: Strike Craft T2
-
 **Description:**
 
 Now that we have finished the research and crafted the necessary parts, we can craft an interceptor squadron.
 
 **Goals:**
-	* Task 1: Complete 1 of qm_t2_finResearchT2Intc
-	* Task 2: Craft
-
-
-
+ * Task 1: Complete 1 of qm_t2_finResearchT2Intc
+ * Task 2: Craft
 
 
 # Chapter: 18. Lazarus Repairs
 
-
-
 ## Quest: Lazarus Repairs
-
 **Description:**
 
 Lazarus Station was recently attacked. Command asked us to help with rebuilding efforts.
 
 **Goals:**
-	* Task 1: Complete 3 of qm_t2_facHiigaran_A|qm_t2_facHiigaran_B|qm_t2_facHiigaran_C|qm_t2_facHiigaran_D
-
+ * Task 1: Complete 3 of qm_t2_facHiigaran_A|qm_t2_facHiigaran_B|qm_t2_facHiigaran_C|qm_t2_facHiigaran_D
 
 
 ## Quest: Repairs: Mining Opportunities
-
 **Description:**
 
 To repair Lazarus Station, new minerals are needed. We are asked to look for new places to mine and help set up the fabrication systems.
 
 **Goals:**
-	* Task 1: Goto KEID system of Iyatequa's territories
-	* Task 2: Scan
-	* Task 3: Craft
-	* Task 4: Pay 1000 RU Type C Refined T2
-
+ * Task 1: Goto KEID system of Iyatequa's territories
+ * Task 2: Scan
+ * Task 3: Craft
+ * Task 4: Pay 1000 RU Type C Refined T2
 
 
 ## Quest: Repairs: Secure the Perimeter
-
 **Description:**
 
 After the recent attack, we need to secure the borders of Hiigaran space.
 
 **Goals:**
-	* Task 1: Goto KISHO RE system of Iyatequa's territories
-	* Task 2: Complete 10 side missions
-	* Task 3: Craft
-	* Task 4: Pay 60 Small Hull Parts
-
+ * Task 1: Goto KISHO RE system of Iyatequa's territories
+ * Task 2: Complete 10 side missions
+ * Task 3: Craft
+ * Task 4: Pay 60 Small Hull Parts
 
 
 ## Quest: Repairs: Motivation Boost
-
 **Description:**
 
 We are asked to lead several high profile campaigns against enemy forces to rally more Hiigaran fleets and raise awareness to the rebuilding efforts of Lazarus Station.
@@ -2366,106 +2067,86 @@ We are asked to lead several high profile campaigns against enemy forces to rall
 (The blueprints for small Weapon and Machinery parts can be found in the market.)
 
 **Goals:**
-	* Task 1: Goto BISHAAN TEL system of Iyatequa's territories
-	* Task 2: 
-		* Complete side mission
-		* 35 ShipsDestroyed
-	* Task 3: Pay 60 Small Weapon Parts
-
+ * Task 1: Goto BISHAAN TEL system of Iyatequa's territories
+ * Task 2: 
+   * Complete side mission
+   * 35 ShipsDestroyed
+ * Task 3: Pay 60 Small Weapon Parts
 
 
 ## Quest: Repairs: Empty the Lairs
-
 **Description:**
 
 The attackers still have their bases of operation. We need to clear them out to prevent future attacks.
 
 **Goals:**
-	* Task 1: Goto MARAT KAN system of Iyatequa's territories
-	* Task 2: 
-		* 35 ScannedBelt
-		* 35 ShipsDestroyed
-	* Task 3: 
-		* Pay 650 RU Type A Ore T2
-		* Pay 650 RU Type B Ore T2
-		* Pay 650 RU Type C Ore T2
-
+ * Task 1: Goto MARAT KAN system of Iyatequa's territories
+ * Task 2: 
+   * 35 Scanned Belt
+   * 35 Ships Destroyed
+ * Task 3: 
+   * Pay 650 RU Type A Ore T2
+   * Pay 650 RU Type B Ore T2
+   * Pay 650 RU Type C Ore T2
 
 
 ## Quest: Resource Collector T2
-
 **Description:**
 
 Mining the new ores can be done faster with special resource collectors equipped with better mining gear.
 
 **Goals:**
-	* Task 1: Craft
-
+ * Task 1: Craft
 
 
 ## Quest: Ore Deal
-
 **Description:**
 
 With our new resource collectors, we can mine ores much faster than before.
 
 **Goals:**
-	* Task 1: 9000 Mined2A_Mined2B_Mined2C_Mined2D
-
+ * Task 1: 9000 Mined2A_Mined2B_Mined2C_Mined2D
 
 
 ## Quest: Resource Controller
-
 **Description:**
 
 We acquired a blueprint for the Resource Controller, an escort ship we can send on independent mining missions. Like other escort ships, it must be built in the shipyard.
 
 **Goals:**
-	* Task 1: Craft
-
+ * Task 1: Craft
 
 
 ## Quest: Remote Mining
-
 **Description:**
 
 Resource Controllers can be sent away to mine ores without our supervision. To do that, it must be assigned to an escort slot in fleet configuration.
 
 **Goals:**
-	* Task 1: 5000 IdleMined
-
-
-
+ * Task 1: 5000 IdleMined
 
 
 # Chapter: 19. Improved Fleet
 
-
-
 ## Quest: Assault Frigate T2
-
 **Description:**
 
 We can research a better assault frigate blueprint using the new minerals.
 
 **Goals:**
-	* Task 1: Start Research - rp_catEscorts_bp_cf_assa_t2_c
-
+ * Task 1: Start Research - rp_catEscorts_bp_cf_assa_t2_c
 
 
 ## Quest: Assault Frigate Schematics
-
 **Description:**
 
 Our scientists are at work developing new schematics for the assault frigate.
 
 **Goals:**
-	* Task 1: Craft
-
+ * Task 1: Craft
 
 
 ## Quest: Large Hull Parts Assembly
-
 **Description:**
 
 The frigate blueprint requires a large version of the hull parts.
@@ -2473,75 +2154,59 @@ The frigate blueprint requires a large version of the hull parts.
 The blueprint for large hull parts can be found in the market.
 
 **Goals:**
-	* Task 1: Buy: bp_intmed_ship_large_t2
-	* Task 2: Craft
-
+ * Task 1: Buy: bp_intmed_ship_large_t2
+ * Task 2: Craft
 
 
 ## Quest: Escort Ships T2
-
 **Description:**
 
 With the large hull parts we can finally construct the frigate.
 
 **Goals:**
-	* Task 1: Craft
-
+ * Task 1: Craft
 
 
 ## Quest: Gold Rush
-
 **Description:**
 
 Some asteroids in this region contain a rare ore we can use for advanced constructions.
 
 **Goals:**
-	* Task 1: 3500 Mined2D
-	* Task 2: Craft
-
+ * Task 1: 3500 Mined2D
+ * Task 2: Craft
 
 
 ## Quest: Elite Ships
-
 **Description:**
 
 We acquired a blueprint for an advanced ship design. It requires the rare ore to be built.
 
 **Goals:**
-	* Task 1: Craft
-
-
-
+ * Task 1: Craft
 
 
 # Chapter: 20. Iyatequa Intermediary
 
-
-
 ## Quest: Liaison Office
-
 **Description:**
 
 Doing assignments for the liaison office will allow us to requisition better blueprints and better equipment.
 
 **Goals:**
-	* Task 1: 3 Faction
-
+ * Task 1: 3 Faction
 
 
 ## Quest: Station Defense
-
 **Description:**
 
 A large Tanoch station is under attack by a large fleet of pirates. We should band together with other fleets to repel the attackers.
 
 **Goals:**
-	* Task 1: Complete 1 of qr_014
-
+ * Task 1: Complete 1 of qr_014
 
 
 ## Quest: Pulsar Corvette Schematics
-
 **Description:**
 
 Uncommon, rare and epic researches are not part of the central research path and must be found in order to be researched.
@@ -2549,116 +2214,96 @@ Uncommon, rare and epic researches are not part of the central research path and
 The Pulsar Corvette Schematics can be found in the code fragment market.
 
 **Goals:**
-	* Task 1: Craft
-
+ * Task 1: Craft
 
 
 ## Quest: Pulsar Corvette
-
 **Description:**
 
 Pulsar Corvettes are effective against other corvettes and small escort ships.
 
 **Goals:**
-	* Task 1: Craft
-
+ * Task 1: Craft
 
 
 ## Quest: Iyatequa Intermediary
-
 **Description:**
 
 The Iyatequa have offered to liaison between us and the Tanoch if we agree to run some errands for them.
 
 **Goals:**
-	* Task 1: Complete 3 of qm_t2_facIyatequa_A|qm_t2_facIyatequa_B|qm_t2_facIyatequa_C|qm_t2_facIyatequa_D
-	* Task 2: Goto LAZARUS system of Hiigaran Medea's territories
-
+ * Task 1: Complete 3 of qm_t2_facIyatequa_A|qm_t2_facIyatequa_B|qm_t2_facIyatequa_C|qm_t2_facIyatequa_D
+ * Task 2: Goto LAZARUS system of Hiigaran Medea's territories
 
 
 ## Quest: Intermediary: Delivery Run
-
 **Description:**
 
 The Iyatequa want us to deliver some resources - from our own pockets. They said the rewards will compensate for our losses. We'll see.
 
 **Goals:**
-	* Task 1: Goto SOBEL REM system of Iyatequa's territories
-	* Task 2: 
-		* Pay 1000 RU Type B Refined T2
-		* Pay 1000 RU Type C Refined T2
-		* Pay 20 Large Hull Parts
-	* Task 3: 7 Faction_Tr1_T2up
-	* Task 4: Goto SOBEL REM system of Iyatequa's territories
-
+ * Task 1: Goto SOBEL REM system of Iyatequa's territories
+ * Task 2: 
+   * Pay 1000 RU Type B Refined T2
+   * Pay 1000 RU Type C Refined T2
+   * Pay 20 Large Hull Parts
+ * Task 3: 7 Faction_Tr1_T2up
+ * Task 4: Goto SOBEL REM system of Iyatequa's territories
 
 
 ## Quest: Intermediary: Patrolling Trade Routes
-
 **Description:**
 
 We're asked to patrol the Iyatequa trading routes and clear out hostiles near them.
 
 **Goals:**
-	* Task 1: Goto KISHO RE system of Iyatequa's territories
-	* Task 2: 15 ShipsDestroyedProgenitor
-	* Task 3: 15 Faction_Tr1_T2up
-	* Task 4: Goto KISHO RE system of Iyatequa's territories
-
+ * Task 1: Goto KISHO RE system of Iyatequa's territories
+ * Task 2: 15 ShipsDestroyedProgenitor
+ * Task 3: 15 Faction_Tr1_T2up
+ * Task 4: Goto KISHO RE system of Iyatequa's territories
 
 
 ## Quest: Intermediary: The Catch
-
 **Description:**
 
 This assignment seems simple enough. We simply have to find Cangacian fleets and destroy them.
 
 **Goals:**
-	* Task 1: Goto MARAT KAN system of Iyatequa's territories
-	* Task 2: 30 ShipsDestroyedP1
-	* Task 3: 
-		* 30 ShipsDestroyed
-		* 7 Faction_Tr1_T2up
-	* Task 4: Goto MARAT KAN system of Iyatequa's territories
-
+ * Task 1: Goto MARAT KAN system of Iyatequa's territories
+ * Task 2: 30 ShipsDestroyedP1
+ * Task 3: 
+   * 30 ShipsDestroyed
+   * 7 Faction_Tr1_T2up
+ * Task 4: Goto MARAT KAN system of Iyatequa's territories
 
 
 ## Quest: Intermediary: Art of Escape
-
 **Description:**
 
 The Iyatequa want us to find a master thief of legendary reputation.
 
 **Goals:**
-	* Task 1: Goto MITUUL system of Iyatequa's territories
-	* Task 2: Scan
-	* Task 3: GainItem
-	* Task 4: 
-		* Pay 1 Resource Collector
-		* Pay 500 RU Type D Ore T2
-	* Task 5: Goto MITUUL system of Iyatequa's territories
-
-
-
+ * Task 1: Goto MITUUL system of Iyatequa's territories
+ * Task 2: Scan
+ * Task 3: Gain Item
+ * Task 4: 
+   * Pay 1 Resource Collector
+   * Pay 500 RU Type D Ore T2
+ * Task 5: Goto MITUUL system of Iyatequa's territories
 
 
 # Chapter: 21. Improved Flagship
 
-
-
 ## Quest: Tanoch Relations
-
 **Description:**
 
 The Tanoch liaison office will offer better items the higher our reputation is.
 
 **Goals:**
-	* Task 1: 10 Faction_Tanoch_T2up
-
+ * Task 1: 10 Faction_Tanoch_T2up
 
 
 ## Quest: Large Weapon Parts Assembly
-
 **Description:**
 
 Large weapon parts are required for building flagships and weapon modules.
@@ -2666,23 +2311,19 @@ Large weapon parts are required for building flagships and weapon modules.
 The blueprint for large weapon parts can be found in the Tanoch liaison requisitions office.
 
 **Goals:**
-	* Task 1: Craft
-
+ * Task 1: Craft
 
 
 ## Quest: Iyatequa Relations
-
 **Description:**
 
 The Iyatequa liaison office will offer better items the higher our reputation is.
 
 **Goals:**
-	* Task 1: 10 Faction_Tr1_T2up
-
+ * Task 1: 10 Faction_Tr1_T2up
 
 
 ## Quest: Large Machinery Parts Assembly
-
 **Description:**
 
 Large machinery parts are required for building flagships and non-weapon modules.
@@ -2690,61 +2331,48 @@ Large machinery parts are required for building flagships and non-weapon modules
 The blueprint for large machinery parts can be found in the Iyatequa liaison requisitions office.
 
 **Goals:**
-	* Task 1: Craft
-
+ * Task 1: Craft
 
 
 ## Quest: Flagship Construction T2
-
 **Description:**
 
 Now that we have the necessary resources, we can start building our new flagship. Its larger drive core will allow us to enter Tanoch territory. Flagship blueprints are available in the market.
 
 **Goals:**
-	* Task 1: Complete 2 of qm_t2_largeWeaponParts|qm_t2_largeMachineParts
-	* Task 2: Start Crafting - Flagship_Ship_T2
-
+ * Task 1: Complete 2 of qm_t2_largeWeaponParts|qm_t2_largeMachineParts
+ * Task 2: Start Crafting - Flagship_Ship_T2
 
 
 ## Quest: Flagship T2
-
 **Description:**
 
 The construction of our new flagship is under way. Once it's finished, we can switch over and move our squadrons and officers as well as modules to the new flagship.
 
 **Goals:**
-	* Task 1: Craft
-
+ * Task 1: Craft
 
 
 ## Quest: Pahra's Rock
-
 **Description:**
 
 Pirate's major Asteroid Base in the area has been threatening the Hiigaran settlements. Hiigaran Flagships have been gathered to strike on this Base.​
 
 **Goals:**
-	* Task 1: Complete 1 of qr_015
-
-
-
+ * Task 1: Complete 1 of qr_015
 
 
 # Chapter: 22. The Tanoch Empire
 
-
-
 ## Quest: Weapon Turrets T2
-
 **Description:**
 
 We should stay up to date on weapon technology. Researching new weapon schematics will unlock better modules.
 
 **Goals:**
-	* Task 1: Craft
-	* Task 2: Craft
-	* Task 3: Equip Weapon
-
+ * Task 1: Craft
+ * Task 2: Craft
+ * Task 3: Equip Weapon
 
 
 ## Quest: Tanochet
@@ -2756,22 +2384,17 @@ We can finally reach the Tanoch capital. It is time to meet the emperor.
 **Goals:**
 	* Task 1: Complete mission 'Tanochet'
 
-
-
 #### Mission: Tanochet
-
 **Description:**
 
 We have received a personal invitation to the Tanoch homeworld from their Emperor.
 
-
 **Location:**
-
-TANOCHETLAN system, Tanoch territory
+* TANOCHETLAN system, Tanoch territory
 
 **Factions Involved:**
-
-Tanoch, Yaot
+* Tanoch
+* Yaot
 
 
 `Story-03-01_start_dialog`
@@ -2780,12 +2403,10 @@ Tanoch, Yaot
 > Welcome to Tanochet. Our Emperor is eager to meet you. Proceed to our orbital station and prepare for docking.
 
 
-
 `Story-03-01_yaotSpawn_dialog`
 
 **Tepin Papan**
 > Alert! Yaot raiders detected! All ships prepare for intercept!
-
 
 
 `Story-03-01_torpedo1_dialog`
@@ -2845,134 +2466,108 @@ Cazoma revealed what could not be true.
 > Jochik Kaan: Son of Makaan, and Lord of the Vaygr.
 
 
-
 ## Quest: High Risk High Reward
-
 **Description:**
 
 Occasionally we come across high energy signals. It might be worth checking out, but it could also be a potential danger. We should proceed with caution.
 
 **Goals:**
-	* Task 1: 
-		* Scan
-		* Complete side mission
-
+ * Task 1: 
+   * Scan
+   * Complete side mission
 
 
 ## Quest: Tanoch Errands
-
 **Description:**
 
 The Tanoch have asked us to run some errands for them. This could be a chance for us to gain their trust.
 
 **Goals:**
-	* Task 1: Complete 3 of qm_t2_facTanoch_A|qm_t2_facTanoch_B|qm_t2_facTanoch_C|qm_t2_facTanoch_D
-	* Task 2: Goto TANOCHETLAN system of Tanoch's territories
-
+ * Task 1: Complete 3 of qm_t2_facTanoch_A|qm_t2_facTanoch_B|qm_t2_facTanoch_C|qm_t2_facTanoch_D
+ * Task 2: Goto TANOCHETLAN system of Tanoch's territories
 
 
 ## Quest: Errands: Golden Harvest
-
 **Description:**
 
 A Tanoch planetary government is experiencing a resource shortfall, and has asked for help with procuring raw material.
 
 **Goals:**
-	* Task 1: 40 ScannedBelt
-	* Task 2: 
-		* Pay 350 RU Type A Refined T2
-		* Pay 350 RU Type B Refined T2
-		* Pay 350 RU Type C Refined T2
-
+ * Task 1: 40 ScannedBelt
+ * Task 2: 
+   * Pay 350 RU Type A Refined T2
+   * Pay 350 RU Type B Refined T2
+   * Pay 350 RU Type C Refined T2
 
 
 ## Quest: Errands: Safety and Security
-
 **Description:**
 
 Pirates are attacking Tanoch systems. We've been asked to drive them back.
 
 **Goals:**
-	* Task 1: 
-		* 350 RepTanoch
-		* 15 ShipsDestroyedP1
-
+ * Task 1: 
+   * 350 Tanoch Reputation
+   * 15 Cangacian Ships Destroyed
 
 
 ## Quest: Errands: Disaster Relief
-
 **Description:**
 
 A Tanoch world is having trouble getting resources from the Empire so they’ve asked anyone for help.
 
 **Goals:**
-	* Task 1: 
-		* Craft
-		* Craft
-	* Task 2: 
-		* Pay 350 RU Type B Refined T2
-		* Pay 50 Small Machinery Parts
-		* Pay 1 Resource Collector
-
+ * Task 1: 
+   * Tanoch* Craft
+   * Craft
+ * Task 2: 
+   * Pay 350 RU Type B Refined T2
+   * Pay 50 Small Machinery Parts
+   * Pay 1 Resource Collector
 
 
 ## Quest: Errands: Hired Defenses
-
 **Description:**
 
 The border worlds are being threatened from Yaot assaults and are desperate for defenders. They ask us to drive the Yaot back.
 
 **Goals:**
-	* Task 1: 
-		* Scan
-		* 15 ShipsDestroyedYaot
-
-
-
+ * Task 1: 
+   * Scan
+   * 15 Yaot Ships Destroyed
 
 
 # Chapter: 23. Temple Tonaati
 
-
-
 ## Quest: Compartments
-
 **Description:**
 
 Our flagship is sectioned into three compartments. We can install different modules in different compartments.
 
 **Goals:**
-	* Task 1: 
-		* Equip Internal
-		* Equip Internal
-
+ * Task 1: Equip Internal
 
 
 ## Quest: Temple Tonaati
-
 **Description:**
 
 We are following Vaygr fleet to find out their hidden plan.
 
 **Goals:**
-	* Task 1: Complete mission 'Temple Tonaati'
-
-
+ * Task 1: Complete mission 'Temple Tonaati'
 
 #### Mission: Temple Tonaati
-
 **Description:**
 
 We have traced the Vaygr to this location. Go there and find out what they are doing in this galaxy.
 
-
 **Location:**
-
-TANOCHETLAN system, Tanoch territory
+* TANOCHETLAN system, Tanoch territory
 
 **Factions Involved:**
-
-Tanoch, TanochTemple, Yaot
+* Tanoch
+* Tanoch Temple Forces
+* Yaot
 
 
 `Story-03-02-v2_Temple_killed_dialog`
@@ -2990,7 +2585,6 @@ Tanoch, TanochTemple, Yaot
 > Commander, we can't sit by and leave these people to their fate. We must defend the installation.
 
 
-
 `Story-03-02-v2_finish_dialog`
 
 **Joanna**
@@ -3003,19 +2597,16 @@ Tanoch, TanochTemple, Yaot
 > The Yaot must know this also, they've left the area. However, we still have the travel vector and coordinates targeted by the funnel. That should be our next destination.
 
 
-
 `Story-03-02-v2_boss_dialog`
 
 **Joanna**
 > The Yaot are sending another probing force towards us. Prepare for contact!
 
 
-
 `Story-03-02-v2_yaotattack_dialog`
 
 **Joanna**
 > The Yaot fleet is too massive for us to even hope to stop. Even if we were to join forces with the temple defenders.
-
 
 
 `Story-03-02-v2_yaotsuddenly_dialog`
@@ -3033,7 +2624,6 @@ Tanoch, TanochTemple, Yaot
 > Do not doubt that we will do what is necessary in the shadow of your holy place. Surrender! We are the stronger here!
 
 
-
 `Story-03-02-v2_explainStar_dialog`
 
 **Joanna**
@@ -3046,7 +2636,6 @@ Tanoch, TanochTemple, Yaot
 > The Vaygr aren't here now, but they may have passed through this area recently.
 
 
-
 `Story-03-02-v2_civilStation_reached_dialog`
 
 **Joanna**
@@ -3054,7 +2643,6 @@ Tanoch, TanochTemple, Yaot
 
 **Joanna**
 > We've scanned Temple Tonaati. There are no Vaygr ships or transmissions here.
-
 
 
 `Story-03-02-v2_movetoStation_dialog`
@@ -3081,12 +2669,10 @@ Tanoch, TanochTemple, Yaot
 > We cannot scan the debris fields from this distance, but it is a good guess there may be Progenitor devices active in this debris. Its still safer than turning the Temple's defenses against us.
 
 
-
 `Story-03-02-v2_missionfail_dialog`
 
 **Joanna**
 > The station is gone... so many lives lost. We must escape before the Yaot finish us off as well!
-
 
 
 `Story-03-02-v2_start_dialog`
@@ -3098,28 +2684,23 @@ Tanoch, TanochTemple, Yaot
 > Vaygr signal traffic points to this system. They're up to something here, stay alert.
 
 
-
 ## Quest: Yaot Conflict
-
 **Description:**
 
 We have received assignments from both Tanochetlan and Lazarus station. They asked us to investigate the Yaot threat.
 
 **Goals:**
-	* Task 1: Complete 3 of qm_t2_facYaot_A|qm_t2_facYaot_B|qm_t2_facYaot_C|qm_t2_facYaot_D
-	* Task 2: Goto TANOCHETLAN system of Tanoch's territories
-
+ * Task 1: Complete 3 of qm_t2_facYaot_A|qm_t2_facYaot_B|qm_t2_facYaot_C|qm_t2_facYaot_D
+ * Task 2: Goto TANOCHETLAN system of Tanoch's territories
 
 
 ## Quest: Conflict: Direct Attack
-
 **Description:**
 
 The Tanoch want us to actively engage the Yaot fleets to disrupt their activities in Tanoch space.
 
 **Goals:**
-	* Task 1: 30 ShipsDestroyedYaot
-
+ * Task 1: 30 ShipsDestroyedYaot
 
 
 ## Quest: Conflict: Hazardous Archeology
@@ -3129,10 +2710,9 @@ The Tanoch want us to actively engage the Yaot fleets to disrupt their activitie
 We are looking for evidence of a missing Progenitor hyperspace gate in the area which should be there but isn’t. According to Tanoch intelligence the Yaot are also seeking this object.
 
 **Goals:**
-	* Task 1: 
-		* 45 ScannedBelt
-		* 1800 Mined2A_Mined2B_Mined2C_Mined2D
-
+ * Task 1: 
+   * 45 Scanned Belt
+   * 1800 Mined2A_Mined2B_Mined2C_Mined2D
 
 
 ## Quest: Conflict: Seek and Find
@@ -3142,11 +2722,10 @@ We are looking for evidence of a missing Progenitor hyperspace gate in the area 
 A Hiigaran flagship has gone missing in Tanoch space. Preliminary evidence points towards Yaot involvement. Lazarus wants us to investigate.
 
 **Goals:**
-	* Task 1: 
-		* Scan
-		* Complete 10 side missions
-		* Scan
-
+ * Task 1: 
+   * Scan
+   * Complete 10 side missions
+   * Scan
 
 
 ## Quest: Conflict: Opposition Research
@@ -3156,362 +2735,289 @@ A Hiigaran flagship has gone missing in Tanoch space. Preliminary evidence point
 The Yaot are the first major antagonistic power we have encountered. We need to make sure our crew is properly trained and ready to handle the upcoming battles.
 
 **Goals:**
-	* Task 1: 
-		* GainItem
-		* UpgradeOfficer
-
-
-
+ * Task 1: 
+   * Gain Item
+   * Upgrade Officer
 
 
 # Chapter: 24. Frontiers
 
-
-
 ## Quest: Exploration I
-
 **Description:**
 
 We should explore this galaxy further. Who knows what we could find.
 
 **Goals:**
-	* Task 1: 
-		* Scan
-		* Complete 10 side missions
-
+ * Task 1: 
+   * Scan
+   * Complete 10 side missions
 
 
 ## Quest: Exploration II
-
 **Description:**
 
 We have made discoveries that will keep our scientists busy for months.
 
 **Goals:**
-	* Task 1: GainItem
-
+ * Task 1: Gain Item
 
 
 ## Quest: Exploration III
-
 **Description:**
 
 This galaxy is full of danger and opportunity. We should analyze and prepare.
 
 **Goals:**
-	* Task 1: Scan
-	* Task 2: Pay 5000 RU Type C Refined T2
-
+ * Task 1: Scan
+ * Task 2: Pay 5000 RU Type C Refined T2
 
 
 ## Quest: Production I
-
 **Description:**
 
 Building up a fleet requires a constant supply of materials.
 
 **Goals:**
-	* Task 1: 
-		* Craft
-		* Complete 5 side missions
-
+ * Task 1: 
+   * Craft
+   * Complete 5 side missions
 
 
 ## Quest: Production II
-
 **Description:**
 
 We should not let our fabrication modules go idle.
 
 **Goals:**
-	* Task 1: Craft
-
+ * Task 1: Craft
 
 
 ## Quest: Production III
-
 **Description:**
 
 Building bigger and greater ships will require bigger and greater materials.
 
 **Goals:**
-	* Task 1: Craft
-	* Task 2: Pay 5000 RU Type A Refined T2
-
+ * Task 1: Craft
+ * Task 2: Pay 5000 RU Type A Refined T2
 
 
 ## Quest: Combat I
-
 **Description:**
 
 Space is full of danger. We need to be prepared.
 
 **Goals:**
-	* Task 1: 
-		* Craft
-		* Complete 15 side missions
-
+ * Task 1: 
+   * Craft
+   * Complete 15 side missions
 
 
 ## Quest: Combat II
-
 **Description:**
 
 We need allies if we are to survive in this galaxy.
 
 **Goals:**
-	* Task 1: 25 Faction_T2up
-
+ * Task 1: 25 Faction_T2up
 
 
 ## Quest: Combat III
-
 **Description:**
 
 Only great challenges yield great rewards.
 
 **Goals:**
-	* Task 1: Complete side mission
-	* Task 2: Pay 5000 RU Type B Refined T2
-
-
-
+ * Task 1: Complete side mission
+ * Task 2: Pay 5000 RU Type B Refined T2
 
 
 # Chapter: 25. Expanding the Horizon
 
-
-
 ## Quest: Expanding the Horizon
-
 **Description:**
 
 Our scientists have come up with new theories on how to increase the power of our engines. With the new technology we should be able to enter space that was previously inaccessible to us.
 
 **Goals:**
-	* Task 1: Craft
-
+ * Task 1: Craft
 
 
 ## Quest: New Frontiers
-
 **Description:**
 
 With our improved hyperjump technology, we should upgrade our engines and sensors to explore the new areas.
 
 **Goals:**
-	* Task 1: 
-		* Craft
-		* Craft
-
+ * Task 1: Craft
 
 
 ## Quest: Resource Scouting
-
 **Description:**
 
 Fleet command wants accurate maps of nearby asteroid clusters in order to chart resources and hazards. Contribute to this effort by scanning asteroid clusters.
 
 **Goals:**
-	* Task 1: 55 ScannedBelt
-
+ * Task 1: 55 Scanned Belt
 
 
 ## Quest: Gas Giant Scan
-
 **Description:**
 
 New scanning protocols for scanning gas giants are being tested. Contribute to this test by fully scanning a gas giant.
 
 **Goals:**
-	* Task 1: 1 ScannedJovian
-
+ * Task 1: 1 Scanned Jovian
 
 
 ## Quest: A New Resource
-
 **Description:**
 
 We found a new type of resource that warrants a closer look. We should take some samples for study. To harvest gas, simply send a Gas Collector into the atmosphere of a gas planet. Be careful. Deeper layers will deal more damage to your ships! The blueprint for the Gas Collector can be found in the Market.
 
 **Goals:**
-	* Task 1: Craft
-	* Task 2: 1000 Mined3E_Mined3F_Mined3G_Mined3H
-
+ * Task 1: Craft
+ * Task 2: 1000 Mined3E_Mined3F_Mined3G_Mined3H
 
 
 ## Quest: Yaot Relations
-
 **Description:**
 
 The Yaot have opened their liaison office to us.
 
 **Goals:**
-	* Task 1: 1000 RepYaot
-
-
-
+ * Task 1: 1000 Yaot Reputation
 
 
 # Chapter: 26. Uneasy Allies
 
-
-
 ## Quest: Uneasy Allies
-
 **Description:**
 
 The Yaot are interested in opening relations with us and wish to begin a dialogue.
 
 **Goals:**
-	* Task 1: Complete 2 of qm_t3_sideYaot_A_3|qm_t3_sideYaot_B_3|qm_t3_sideYaot_C_3
-	* Task 2: Goto YAOTL system of Yaot's territories
-
+ * Task 1: Complete 2 of qm_t3_sideYaot_A_3|qm_t3_sideYaot_B_3|qm_t3_sideYaot_C_3
+ * Task 2: Goto YAOTL system of Yaot's territories
 
 
 ## Quest: Truce: Loadstones I
-
 **Description:**
 
 The Yaot present a simple request to map and gather resources in order to test our capabilities and their trust in us.
 
 **Goals:**
-	* Task 1: 
-		* 65 ScannedBelt
-		* Pay 50 RU Type B Refined T3
-
+ * Task 1: 
+   * 65 Scanned Belt
+   * Pay 50 RU Type B Refined T3
 
 
 ## Quest: Truce: Loadstones II
-
 **Description:**
 
 The Yaot have asked us to collect further resources and clear the mining areas of hostiles.
 
 **Goals:**
-	* Task 1: 
-		* 2500 Mined3C
-		* 30 ShipsDestroyed
-
+ * Task 1: 
+   * 2500 Mined3C
+   * 30 Ships Destroyed
 
 
 ## Quest: Truce: Loadstones III
-
 **Description:**
 
 The Yaot are interested in learning our capacity for materials refining. We'll be compensated well.
 
 **Goals:**
-	* Task 1: 
-		* 300 Refining3N
-		* Pay 100 RU Type A Refined T3
-
+ * Task 1: 
+   * 300 Refining3N
+   * Pay 100 RU Type A Refined T3
 
 
 ## Quest: Truce: The Privateer I
-
 **Description:**
 
 The Yaot have a supply line they want protected, and are willing to hire us to clear it of hostiles.
 
 **Goals:**
-	* Task 1: 
-		* Scan
-		* Complete 6 side missions
-
+ * Task 1: 
+   * Scan
+   * Complete 6 side missions
 
 
 ## Quest: Truce: The Privateer II
-
 **Description:**
 
 The Yaot wish to commission us to guard this patrol route until their own patrols can relieve us.
 
 **Goals:**
-	* Task 1: 
-		* 30 ShipsDestroyed
-		* GainItem
-
+ * Task 1: 
+   * 30 Ships Destroyed
+   * Gain Item
 
 
 ## Quest: Truce: The Privateer III
-
 **Description:**
 
 The Yaot are impressed with our combat capabilities and want to see how we fare against stronger enemies.
 
 **Goals:**
-	* Task 1: Complete 3 side missions
-
+ * Task 1: Complete 3 side missions
 
 
 ## Quest: Truce: Exchange of Ideas I
-
 **Description:**
 
 The Yaot have made more contracts available to us on a trial basis. We should engage them.
 
 **Goals:**
-	* Task 1: 5 Faction_Yaot_T3up
-
+ * Task 1: 5 Faction_Yaot_T3up
 
 
 ## Quest: Truce: Exchange of Ideas II
-
 **Description:**
 
 The Yaot are becoming more comfortable with employing us. More work for them will go a long way to improving relations.
 
 **Goals:**
-	* Task 1: 
-		* 250 RepYaot
-		* 30 ShipsDestroyed
-
+ * Task 1: 
+   * 250 Yaot Reputation
+   * 30 Ships Destroyed
 
 
 ## Quest: Truce: Exchange of Ideas III
-
 **Description:**
 
 The Yaot trust us enough to employ our services on a contract basis. More work is available.
 
 **Goals:**
-	* Task 1: 
-		* GainItem
-		* 4050 RepYaot
-
-
-
+ * Task 1: 
+   * Gain Item
+   * 4050 Yaot Reputation
 
 
 # Chapter: 27. Inside the Empire
 
-
-
 ## Quest: Inside the Empire
-
 **Description:**
 
 We have been contacted by the Chicuat people within the Tanoch empire. They have been denied Imperial services and are asking us for help.
 
 **Goals:**
-	* Task 1: Complete 2 of qm_t3_sideTanoch_A_3|qm_t3_sideTanoch_B_3|qm_t3_sideTanoch_C_3
-	* Task 2: Goto TANOCHETLAN system of Tanoch's territories
-
+ * Task 1: Complete 2 of qm_t3_sideTanoch_A_3|qm_t3_sideTanoch_B_3|qm_t3_sideTanoch_C_3
+ * Task 2: Goto TANOCHETLAN system of Tanoch's territories
 
 
 ## Quest: Chicuat: Dry Well I
-
 **Description:**
 
 Next to no Imperial resources are reaching the Chicuat worlds. They are asking us to provide what we spare.
 
 **Goals:**
-	* Task 1: 
-		* Pay 400 RU Type A Ore T3
-		* Pay 200 RU Type B Ore T3
-		* Pay 1400 RU Type C Ore T3
-
+ * Task 1: 
+   * Pay 400 RU Type A Ore T3
+   * Pay 200 RU Type B Ore T3
+   * Pay 1400 RU Type C Ore T3
 
 
 ## Quest: Chicuat: Dry Well II
