@@ -69,12 +69,13 @@ Hraal, Jaraci, Kaalel, Magann, Manaan, Naabal, Paktu, Sagald, S'jet, Soban, Somt
 * **Tepin Papan** - 
 * **Heyoka Tecuban** - Tecuban leader
 * **Toci Citalique** - Chicuat hero
+* **Cozcaua Zatozi** - new Calpolec of Zatozi Collective
 
 ## **Female Names:**
 Toci
 
 ## **Male Names:**
-Cazoma, Itaca, Heyoka, Tepin
+Cazoma, Cozcaua, Itaca, Heyoka, Tepin
 
 ## **Family Names:**
 Citalique, Chicuat, Papan, Taot, Tecuban, Zatozi
@@ -85,9 +86,7 @@ Citalique, Chicuat, Papan, Taot, Tecuban, Zatozi
 * **Guahai**
 * **Chaquen**
 * **Chocoan Coatl** - Yaot hero
-
-## **Male Names:**
-Chaquen, Chocoan, Guahai
+* **Sagipa Sogamoso** - the Elder of 1 of 8 greatest families of Yaot
 
 ## **Family Names:**
 Coatl, Guecha, Sapa, Sogamoso, Xelasii
