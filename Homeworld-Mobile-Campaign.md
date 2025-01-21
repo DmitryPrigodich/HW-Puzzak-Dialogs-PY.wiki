@@ -16,7 +16,7 @@ Our arrival in this galaxy was met with tragedy.
  * Task 3: Complete mission 'Gulf Taln'
 
 
-#### CINEMATIC: INTRO #1
+### CINEMATIC: INTRO #1
 > It is fifteen years into the age of S’jet
 
 > Fifteen years since the warlord Makaan met his end at Balcora...
@@ -36,7 +36,7 @@ new ambitions began seeking different paths. All of the kiith were going their o
 > All of them were chasing the lost dream of the Progenitors.
 
 
-### Mission: Duzumi Gate
+#### Mission: Duzumi Gate
 **Description:**
 
 Become familiar with your ship and prepare for the expedition to the new galaxy.
@@ -237,7 +237,7 @@ Become familiar with your ship and prepare for the expedition to the new galaxy.
 > Course locked. Destination: Nimbus Galaxy!
 
 
-#### CINEMATIC: INTRO #2
+### CINEMATIC: INTRO #2
 > Hiigara. Our Home.
 
 > Cast out of their world, the old Kiith clans departed. Some would never return.
@@ -250,7 +250,7 @@ With desperation and hope, the Kiith cast their ambitions through the gates.
 > What lay beyond would change their fortunes forever.
 
 
-### Mission: Wiracoda Gate
+#### Mission: Wiracoda Gate
 **Description:**
 
 We have made it to the other side. Now we need to gather what we came here for and then return home.
@@ -404,7 +404,7 @@ We have made it to the other side. Now we need to gather what we came here for a
 > We need to go before the Keepers activate their gravity well. Initiate emergency hyperspace jump!
 
 
-#### CINEMATIC: NIMBUS
+### CINEMATIC: NIMBUS
 > This is my final order to you, Commander.
 
 > Do not allow our people to die in this place.
@@ -421,7 +421,7 @@ No Hiigaran signal traffic of any kind is detected.
 > We are alone.
 
 
-### Mission: Gulf Taln
+#### Mission: Gulf Taln
 
 **Description:**
 
@@ -828,7 +828,7 @@ With information provided by Baaekh S’jet, we now know a potential location of
  * Task 2: Scan
  * Task 3: Complete mission 'Relic Signature'
 
-### Mission: Relic Signature
+#### Mission: Relic Signature
 **Description:**
 
 Gideon's research is leading us to a potential location of a Progenitor artifact that must be retrieved.
@@ -2454,7 +2454,7 @@ We have received a personal invitation to the Tanoch homeworld from their Empero
 > Starship, we appreciate your assistance, but our emperor has more urgent matters to attend to now. Your visit will have to wait.
 
 
-#### CINEMATIC: TANOCHET
+### CINEMATIC: TANOCHET
 > With great fanfare and jubilation, the Hiigarans were welcomed into the Palace of the Elder Sun.
 
 > The young Emperor, Cazoma, greeted them with intense interest.
@@ -3343,7 +3343,7 @@ Progenitor, Vaygr
 > Initiating Emergency hyperspace! Commander, we have to clear the range of the sun and repair the fleet before we can continue.
 
 
-#### CINEMATIC: VAYGR BETRAYAL
+### CINEMATIC: VAYGR BETRAYAL
 > The Vaygr's betrayal is complete. The Throne World of Tanoch is in flames. Cazoma, Emperor of the Tanoch people, is missing.
 
 > In this desperate hour the remaining leaders of the Tanoch turn to the Hiigarans. Placing their trust in the Hiigarans, they share what they know about the Vaygr.
@@ -3951,7 +3951,7 @@ Hiigaran Medea, Tanoch
 > Commander, the Khar-Kaalad has been hit! We must withdraw!
 
 
-#### CINEMATIC: LIGHTHOUSE
+### CINEMATIC: LIGHTHOUSE
 > Recovered records from the Tanoch reveal little about the area of the Galaxy we are about to enter.
 
 > Their knowledge ends at a zone, that they have called the Nightmare Gulf.
@@ -4329,7 +4329,7 @@ Amassari, Hiigaran Kiithless, Hiigaran Medea
 > Commander, the Khar-Kaalad has been hit! We must withdraw!
 
 
-#### CINEMATIC: KIITHLESS
+### CINEMATIC: KIITHLESS
 > I am Vice Admiral Kidara Sasan, commanding Task Force Amalek. Our objective is to locate the gate nexus in this galaxy, secure it for the Hiigaran Empire, and unlock travel between our galaxy and this one.
 
 > I am convinced the ancient Amassari knew of its location. We have been scouring their structures in search of further evidence to point us in the right direction. Our next destination is their ancient capital of Hataldan.
