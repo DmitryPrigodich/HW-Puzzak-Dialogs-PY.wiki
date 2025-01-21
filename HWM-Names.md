@@ -78,7 +78,8 @@ Toci
 Cazoma, Cozcaua, Itaca, Heyoka, Tepin
 
 ## **Family Names:**
-Citalique, Chicuat, Papan, Taot, Tecuban, Zatozi
+* Chicuat, Tecuban
+* Citalique, Papan, Taot, Zatozi
 
 
 # **YAOT**
@@ -89,18 +90,20 @@ Citalique, Chicuat, Papan, Taot, Tecuban, Zatozi
 * **Sagipa Sogamoso** - the Elder of 1 of 8 greatest families of Yaot
 
 ## **Family Names:**
-Coatl, Guecha, Sapa, Sogamoso, Xelasii
+* Guecha, Sapa
+* Coatl, Sogamoso, Xelasii
 
 
 # **AMASSARI**
 ## Characters
-* Jothru Omassi
+* Jothru Omassi - Sadosar Amassari ambassador
 
 ## **Male Names:**
 Jothru, Kotlan
 
 ## **Family Names:**
-Alut, Lyad, Nacarid, Ohau, Omassi, Sadosar, Shasau, Talot, Thant, Vareng
+* Nacarid, Sadosar, Shasau, Thant, Vareng (X)
+* Alut, Lyad, Ohau, Omassi, Sulasu, Talot
 
 
 # **CANGACI**
