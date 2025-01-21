@@ -40,10 +40,10 @@
 * Mehemit Matara
 
 ### Others
+* Ben Naabal
 * Ada Hraal
 * Elise LiirHra
 * Eve Sagald
-* Ben Naabal
 
 ## **Female Names:**
 Kidara, Vashti, Joanna, Kamara, Bela, Esentra, Amaala, Agnes, Elise, Jassiah, Baaekh
