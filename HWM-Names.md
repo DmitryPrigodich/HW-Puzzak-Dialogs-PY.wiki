@@ -1,4 +1,40 @@
 # **HIIGARAN MEDEA**
+## Characters
+* Hector Soban
+* Jassiah Soban
+* Micah Soban
+* Taliah Soban
+* Thaed Soban
+
+* Joshua S'jet
+* Gideon S'jet
+* Kamara S'jet
+
+* Agnes Manaan
+* Eshim Maanan
+* Mahel Manaan
+
+* Arkon Somtaaw
+* Bela Somtaaw
+* Makhaab Somtaaw
+
+* Kenan Paktu
+* Reuben Paktu
+* Yoram Paktu
+
+* Adrian Kaalel
+* Liora Kaalel
+
+* Amaala Magann
+* Esentra Magann
+
+* Pagraan Matara
+* Mehemit Matara
+
+* Ada Hraal
+* Elise LiirHra
+* Eve Sagald
+* Ben Naabal
 
 ## **Female Names:**
 Kidara, Vashti, Joanna, Kamara, Bela, Esentra, Amaala, Agnes, Elise, Jassiah, Baaekh
@@ -14,57 +50,64 @@ Aaron, Aartan, Aartel, Aartir, Abdel, Abdelech, Abdelnahum, Abdeus, Abdon, Abel,
 Aariel, Abiah, Amal, Damaris, Eden, Elia, Gaal, Noaam, Ophir, Taal, Yaarden, Yuvaal
 
 ## **Family Names:**
-Hraal, Jaraci, Kaalel, Magann, Manaan, Naabal, Paktu, Sagald, S'jet, Soban, Somtaaw, Tambuur
-
-LiirHra, Matara, Sasan
+Hraal, Jaraci, Kaalel, Magann, Manaan, Naabal, Paktu, Sagald, S'jet, Soban, Somtaaw, Tambuur, LiirHra, Matara, Sasan
 
 
 # **TANOCH**
+
+## Characters
+* **Cazoma** - Emperor
+* **Itaca Taot** - High Priest
+* **Tepin Papan** - 
+* **Heyoka Tecuban** - Tecuban leader
+* **Toci Citalique** - Chicuat hero
 
 ## **Female Names:**
 Toci
 
 ## **Male Names:**
-Cazoma, Heyoka, Tepin, Itaca
+Cazoma, Itaca, Heyoka, Tepin
 
 ## **Family Names:**
-Tecuban, Chicuat, Citalique, Papan, Zatozi, Taot
+Citalique, Chicuat, Papan, Taot, Tecuban, Zatozi
 
 
 # **YAOT**
+## Characters
+* **Guahai**
+* **Chaquen**
+* **Chocoan Coatl** - Yaot hero
 
 ## **Male Names:**
-Guahai, Chaquen, Chocoan
+Chaquen, Chocoan, Guahai
 
 ## **Family Names:**
-Sapa, Guecha, Coatl, Sogamoso, Xelasii
+Coatl, Guecha, Sapa, Sogamoso, Xelasii
 
 
 # **AMASSARI**
+## Characters
+* Jothru Omassi
 
 ## **Male Names:**
 Jothru, Kotlan
 
 ## **Family Names:**
-Sadosar, Nacarid, Shasau, Thant, Ohau, Vareng, Omassi, Alut, Talot, Lyad
+Alut, Lyad, Nacarid, Ohau, Omassi, Sadosar, Shasau, Talot, Thant, Vareng
 
 
 # **CANGACI**
-
-## **Male Names:**
-Supay, Catequil
-
-## **Female Names:**
-Saqra
+## Characters
+* **Supay** - Cangacian Fleet of Rams warlord
+* **Catequil** - Supay's leutenant
+* **Saqra** - Catequil 's daughter
 
 
 # **VAYGR**
-
-## **Names:**
-Jochik Kaan
+## **Characters:**
+* **Jochik Kaan** - 2nd son of Makaan, leader of Nimbus Vaygr
 
 
 # **IYATEQUA**
-
-## **Names:**
-Ekekko
+## **Characters:**
+* **Ekekko** - Iyatequa's embassador your flagship
