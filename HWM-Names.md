@@ -120,4 +120,5 @@ Jothru, Kotlan
 
 # **IYATEQUA**
 ## **Characters:**
-* **Ekekko** - Iyatequa's embassador your flagship
+* **Ekekko** - Iyatequa's ambassador your flagship
+* **Kaulu** - Mahel Manaan was accompanying him
