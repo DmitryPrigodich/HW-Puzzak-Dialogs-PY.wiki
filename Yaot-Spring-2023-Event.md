@@ -1,6 +1,6 @@
 # Event: Yaot Spring 2023
 
-Basically, we can say that there was Yaot Spring 2023 Event. Otherwise, nothing else - even the mission is completely reusing Tanochet mission.
+> Basically, we can say that there was Yaot Spring 2023 Event. Otherwise, nothing else - even the mission is completely reusing Tanochet mission.
 
 ## Day 1 Quest
 **Goals:**
