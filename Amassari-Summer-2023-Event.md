@@ -1,5 +1,9 @@
 # Event: Amassari Summer 2023
 
+> Not clear if this event has happened in Summer 2023 or was planned for unlucky Summer 2024 - I've frankensteined it from string pieces and unused Amassari related strike mission, as originally there was feels-like-stub Station Defense mission.
+
+So, in short: Your flagship is finding and delivering some local relics to establish good relationship with Amassari and prove that you're not those Hiigaran taiidani bastards, Kiithless, that are sneaking in their research of surrounding artifacts. After searching few ruins, you understand that those are not really Progenitor ruins, but of Hagthar Empire, a might ancestors to what Amassari have become. Jothru Omassi of the Sadosar Amassari boards your ship to tell things they know about Hagthar. He also tells that Amassari are not really friendly guys, in general.
+
 ## Day 1 Quest: Provide Parts
 **Description:**
 
