@@ -1,45 +1,45 @@
 # **HIIGARAN MEDEA**
 ## Characters
-### Soban
+#### Soban
 * Hector Soban
 * Jassiah Soban
 * Micah Soban
 * Taliah Soban
 * Thaed Soban
 
-### Manaan
+#### Manaan
 * Agnes Manaan
 * Eshim Maanan
 * Mahel Manaan
 
-### Paktu
+#### Paktu
 * Kenan Paktu
 * Reuben Paktu
 * Yoram Paktu
 
-### Somtaaw
+#### Somtaaw
 * Arkon Somtaaw
 * Bela Somtaaw
 * Makhaab Somtaaw
 
-### S'jet
+#### S'jet
 * Joshua S'jet
 * Gideon S'jet
 * Kamara S'jet
 
-### Kaalel
+#### Kaalel
 * Adrian Kaalel
 * Liora Kaalel
 
-### Magann
+#### Magann
 * Amaala Magann
 * Esentra Magann
 
-### Matara
+#### Matara
 * Pagraan Matara
 * Mehemit Matara
 
-### Others
+#### Others
 * Ben Naabal
 * Ada Hraal
 * Elise LiirHra
