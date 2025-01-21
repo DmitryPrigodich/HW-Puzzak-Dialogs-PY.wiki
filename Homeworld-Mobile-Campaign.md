@@ -3021,137 +3021,111 @@ Next to no Imperial resources are reaching the Chicuat worlds. They are asking u
 
 
 ## Quest: Chicuat: Dry Well II
-
 **Description:**
 
 The Chicuat refineries are busy with the ores we have provided. Meanwhile, an agricultural colony providing most of the food in the sector is running on systems that are barely holding together. They have asked us for spare parts.
 
 **Goals:**
-	* Task 1: Pay 15 Large Machinery Parts
-
+ * Task 1: Pay 15 Large Machinery Parts
 
 
 ## Quest: Chicuat: Dry Well III
-
 **Description:**
 
 The economic system has been stabilized, but without proper defenses, raiders will undo everything we've done. We should provide them with some fighters of their own and give their militia some training.
 
 **Goals:**
-	* Task 1: 
-		* Pay 50 Small Hull Parts
-		* Pay 50 Small Weapon Parts
-	* Task 2: Complete 5 side missions
-
+ * Task 1: 
+   * Pay 50 Small Hull Parts
+   * Pay 50 Small Weapon Parts
+ * Task 2: Complete 5 side missions
 
 
 ## Quest: Chicuat: Exposed I
-
 **Description:**
 
 Without Imperial patrols, Chicuat space is vulnerable against raiders. They have asked us to make a sweep across their space to clear the sector of hostiles.
 
 **Goals:**
-	* Task 1: 
-		* Scan
-		* 35 ShipsDestroyed
-
+ * Task 1: 
+   * Scan
+   * 35 Ships Destroyed
 
 
 ## Quest: Chicuat: Exposed II
-
 **Description:**
 
 Most hostiles have been chased off, but some bold bands of the Fleet of Rams have refused to be intimidated. It is time to make a statement.
 
 **Goals:**
-	* Task 1: 
-		* Complete 7 side missions
-		* 25 ShipsDestroyedP1
-
+ * Task 1: 
+   * Complete 7 side missions
+   * 25 Cangacian Ships Destroyed
 
 
 ## Quest: Chicuat: Exposed III
-
 **Description:**
 
 The Chicuat officials have seen our results and several of them want to see us in action. They hope to learn from us how to organize their defenses better.
 
 **Goals:**
-	* Task 1: 
-		* Complete 3 side missions
-		* GainItem
-
+ * Task 1: 
+   * Complete 3 side missions
+   * Gain Item
 
 
 ## Quest: Chicuat: Favors I
-
 **Description:**
 
 Our contact has suggested running some errands for the Tanoch in the name of the Chicuat people. Doing so would hopefully increase the Chicuat's standing within the Empire.
 
 **Goals:**
-	* Task 1: 500 RepTanoch
-
+ * Task 1: 500 Tanoch Reputation
 
 
 ## Quest: Chicuat: Favors II
-
 **Description:**
 
 The Empire is reacting to our support of the Chicuat people. While we wait to learn more about the outcome, the Chicuat have asked if their officers can cross-train with ours.
 
 **Goals:**
-	* Task 1: 
-		* UpgradeOfficer
-		* 7 Faction_Tanoch_T2up
-
+ * Task 1: 
+   * Upgrade Officer
+   * 7 Faction_Tanoch_T2up
 
 
 ## Quest: Chicuat: Favors III
-
 **Description:**
 
 After lengthy negotiations with the Chicuat, the Empire reluctantly has agreed to a relief operation, sending resources to worlds in need. Naturally they ask us for support instead of sending their own materials...
 
 **Goals:**
-	* Task 1: 
-		* 8500 RepTanoch
-		* 600 Refining3N_Refining3O_Refining3P_Refining3Q
-
-
-
+ * Task 1: 
+   * 8500 Tanoch Reputation
+   * 600 Refining3N_Refining3O_Refining3P_Refining3Q
 
 
 # Chapter: 28. Star Totek
 
-
-
 ## Quest: Star Totek
-
 **Description:**
 
 We are closing in on possible Vaygr transmissions close to the star.
 
 **Goals:**
-	* Task 1: Complete mission 'Star Totek'
-
-
+ * Task 1: Complete mission 'Star Totek'
 
 #### Mission: Star Totek
-
 **Description:**
 
 Something is happening at the most Holy Star of the Tanoch Empire.
 
-
 **Location:**
-
-TANOCHETLAN system, Tanoch territory
+* TANOCHETLAN system, Tanoch territory
 
 **Factions Involved:**
-
-Progenitor, Vaygr
+* Progenitor
+* Vaygr
 
 
 `st_startotek_intro_1_dialog`
@@ -3163,7 +3137,6 @@ Progenitor, Vaygr
 > We are in orbit over what the Tanoch call Star Totek: Their Holy star.
 
 
-
 `st_startotek_intro_2_dialog`
 
 **Joanna**
@@ -3171,7 +3144,6 @@ Progenitor, Vaygr
 
 **Joanna**
 > Though the star has central religious significance to the Tanoch, very little scientific data is publicly known about it.
-
 
 
 `st_startotek_intro_3_dialog`
@@ -3186,19 +3158,16 @@ Progenitor, Vaygr
 > The presence of a Progenitor debris ring is unusual, but we can use this to get closer to the signal point. Use the debris to shield our ships from the heat of the star.
 
 
-
 `st_startotek_intro_4_dialog`
 
 **Joanna**
 > Fleet Intelligence suggests this is the safest route through the debris to the target area.
 
 
-
 `st_startotek_intro_5_dialog`
 
 **Joanna**
 > There is an area where we can risk damage to flank the Vaygr, if they're there. They won't expect us coming from this vector.
-
 
 
 `st_startotek_debri_1_dialog`
@@ -3213,12 +3182,10 @@ Progenitor, Vaygr
 > Recommend docking our strike craft and harvesters until we are in a safer area.
 
 
-
 `st_startotek_debri_2_dialog`
 
 **Joanna**
 > Warning! We are no longer shielded from the sun. The fleet is taking damage!
-
 
 
 `st_startotek_senti_1_dialog`
@@ -3227,12 +3194,10 @@ Progenitor, Vaygr
 > Attack drones detected. Be careful maneuvering here, don't let the drones draw you out into the sun.
 
 
-
 `st_startotek_senti_2_dialog`
 
 **Joanna**
 > If we go to the signal point from here, we'll be catching them by complete surprise. Do you wish to cross here?
-
 
 
 `st_startotek_senti_3_dialog`
@@ -3241,19 +3206,16 @@ Progenitor, Vaygr
 > If we cross here to the signal point, we'll catch anyone out of position. Shall we cross here?
 
 
-
 `st_startotek_senti_4_dialog`
 
 **Joanna**
 > More attack drones. Keep the fleet together Commander, don't let them draw us into the sunlight!
 
 
-
 `st_startotek_vaygr_1_dialog`
 
 **Joanna**
 > We're closing on the location of the Vaygr signal.
-
 
 
 `st_startotek_vaygr_2_dialog`
@@ -3274,19 +3236,16 @@ Progenitor, Vaygr
 > Destroy them.
 
 
-
 `st_startotek_battle_1_dialog`
 
 **Joanna**
 > The Vaygr are attacking. We need to push past them to see what they are planning!
 
 
-
 `st_startotek_battle_2_dialog`
 
 **Joanna**
 > Vaygr reinforcements coming out of Hyperspace!
-
 
 
 `st_startotek_salva_1_dialog`
@@ -3313,7 +3272,6 @@ Progenitor, Vaygr
 > Farewell.
 
 
-
 `st_startotek_salva_2_dialog`
 
 **Joanna**
@@ -3321,7 +3279,6 @@ Progenitor, Vaygr
 
 **Joanna**
 > For now lets focus on surviving the moment!
-
 
 
 `st_startotek_salva_3_dialog`
@@ -3334,7 +3291,6 @@ Progenitor, Vaygr
 
 **Joanna**
 > We won't find more answers here. We need to continue investigating local systems and inquire among the Tanoch.
-
 
 
 `st_startotek_debri_3_dialog`
@@ -3352,447 +3308,368 @@ Progenitor, Vaygr
 
 > ...an ancient facility, containing what may be one of the only Progenitor super weapons in existence.
 
-> We must stop the Vaygr before they can reach this facility and retreive the Progenitor weapon.
+> We must stop the Vaygr before they can reach this facility and retrieve the Progenitor weapon.
 
 > Hiigara itself may depend on us to stop them.
 
 
-
 ## Quest: Breach
-
 **Description:**
 
 We found an enemy base that is heavily fortified. Breaching its defenses will not be easy.
 
 **Goals:**
-	* Task 1: Complete 1 of qr_019
-
+ * Task 1: Complete 1 of qr_019
 
 
 ## Quest: Planting the Flag
-
 **Description:**
 
 Lazarus Base calls us back to the Hiigaran colonies to establish a presence there and keep the peace.
 
 **Goals:**
-	* Task 1: Complete 2 of qm_t3_sideHiigaran_A_3|qm_t3_sideHiigaran_B_3|qm_t3_sideHiigaran_C_3
-	* Task 2: Goto LAZARUS system of Hiigaran Medea's territories
-
+ * Task 1: Complete 2 of qm_t3_sideHiigaran_A_3|qm_t3_sideHiigaran_B_3|qm_t3_sideHiigaran_C_3
+ * Task 2: Goto LAZARUS system of Hiigaran Medea's territories
 
 
 ## Quest: Colonies: Brick Making I
-
 **Description:**
 
 Hiigaran resource efforts are very short handed, so we’ll be going to assist gas collection in deep space.
 
 **Goals:**
-	* Task 1: 
-		* 20 ScannedJovian
-		* 600 Mined3E_Mined3F_Mined3G_Mined3H
-
+ * Task 1: 
+   * 20 ScannedJovian
+   * 600 Mined3E_Mined3F_Mined3G_Mined3H
 
 
 ## Quest: Colonies: Brick Making II
-
 **Description:**
 
 Our assistance has been helpful so far, but we are asked to provide and analyze some ore samples from the deeper regions of the galaxy.
 
 **Goals:**
-	* Task 1: 
-		* 5000 Mined3A_Mined3B_Mined3C_Mined3D
-		* GainItem
-
+ * Task 1: 
+   * 5000 Mined3A_Mined3B_Mined3C_Mined3D
+   * Gain Item
 
 
 ## Quest: Colonies: Brick Making III
-
 **Description:**
 
 The logistics have been set up for the most part, but we are asked to help with some deliveries.
 
 **Goals:**
-	* Task 1: 
-		* Pay 100 GU Type G Gas T3
-		* Pay 200 RU Type B Refined T3
-		* Pay 40 Small Hull Parts
-
+ * Task 1: 
+   * Pay 100 GU Type G Gas T3
+   * Pay 200 RU Type B Refined T3
+   * Pay 40 Small Hull Parts
 
 
 ## Quest: Colonies: Security Blanket I
-
 **Description:**
 
 Lazarus base has established a quota for all commanders hunting loose pirates in Hiigaran space.
 
 **Goals:**
-	* Task 1: 
-		* 30 ShipsDestroyedP1
-		* GainItem
-
+ * Task 1: 
+   * 30 ShipsDestroyedP1
+   * Gain Item
 
 
 ## Quest: Colonies: Security Blanket II
-
 **Description:**
 
 Most pirates have gone into hiding, but we are asked to make sweeps of local space, to flush out the remaining hostiles.
 
 **Goals:**
-	* Task 1: 
-		* Scan
-		* Complete 5 side missions
-
+ * Task 1: 
+   * Scan
+   * Complete 5 side missions
 
 
 ## Quest: Colonies: Security Blanket III
-
 **Description:**
 
 The hostile presence has been reduced to a manageable level, but Progenitor craft threaten research vessels. We need to get rid of them and analyze some of the debris.
 
 **Goals:**
-	* Task 1: 
-		* 15 ShipsDestroyedProgenitor
-		* GainItem
-
+ * Task 1: 
+   * 15 Progenitor Ships Destroyed
+   * Gain Item
 
 
 ## Quest: Colonies: The Next Generation I
-
 **Description:**
 
 Lazarus has sent us some trainees to get some practical experience on our ship.
 
 **Goals:**
-	* Task 1: 
-		* GainItem
-		* 2000 PlayerXP
-
+ * Task 1: 
+   * Gain Item
+   * 2000 Player XP
 
 
 ## Quest: Colonies: The Next Generation II
-
 **Description:**
 
 Many of the trainees are going to become pilots and navigators, but have so far trained in controlled or virtual flight simulators. They need some real experience.
 
 **Goals:**
-	* Task 1: 
-		* Craft
-		* UpgradeOfficer
-
+ * Task 1: 
+   * Craft
+   * Upgrade Officer
 
 
 ## Quest: Colonies: The Next Generation III
-
 **Description:**
 
 The final course is the graduation level for the trainees, who must see actual combat. You are to take the crew into battle and complete the course. Once finished, they return to Lazarus to finish up their coursework.
 
 **Goals:**
-	* Task 1: Complete 10 side missions
-	* Task 2: UpgradeOfficer
-
-
-
+ * Task 1: Complete 10 side missions
+ * Task 2: Upgrade Officer
 
 
 # Chapter: 29. Blue Collar Work
 
-
-
 ## Quest: Blue Collar Work
-
 **Description:**
 
 Ekekko informed us about exclusive work needed by the Iyatequa, and the traders will pay well for this assistance. This is below the table work on various jobs they don’t widely advertise for. They do not say what the ultimate purpose of this work is, though.
 
 **Goals:**
-	* Task 1: Complete 2 of qm_t3_sideIyatequa_A_3|qm_t3_sideIyatequa_B_3|qm_t3_sideIyatequa_C_3
-	* Task 2: Goto SARAAL system of Iyatequa's territories
-
+ * Task 1: Complete 2 of qm_t3_sideIyatequa_A_3|qm_t3_sideIyatequa_B_3|qm_t3_sideIyatequa_C_3
+ * Task 2: Goto SARAAL system of Iyatequa's territories
 
 
 ## Quest: Contracts: The Empty Quarter I
-
 **Description:**
 
 A small world in the Empty Quarter is looking for trustworthy connections. They offer an assortment of various tasks.
 
 **Goals:**
-	* Task 1: 
-		* 7 Faction_Tr1_T3up
-		* 2250 PlayerXP
-
+ * Task 1: 
+   * 7 Faction_Tr1_T3up
+   * 2250 Player XP
 
 
 ## Quest: Contracts: The Empty Quarter II
-
 **Description:**
 
 A wealthy socialite has heard of our accomplishments and wants some things done. Discreetly, of course.
 
 **Goals:**
-	* Task 1: 
-		* 500 RepTr1
-		* 1000 Refining3N_Refining3O_Refining3P_Refining3Q
-
+ * Task 1: 
+   * 500 Iyatequa Reputation
+   * 1000 Refining3N_Refining3O_Refining3P_Refining3Q
 
 
 ## Quest: Contracts: The Empty Quarter III
-
 **Description:**
 
 Our contact in the Empty Quarter is looking for new opportunities and has been pleased with our work so far. They want us to scout out new areas of space in order to expand their influence.
 
 **Goals:**
-	* Task 1: 
-		* 8500 RepTr1
-		* Scan
-
+ * Task 1: 
+   * 8500 Iyatequa Reputation
+   * Scan
 
 
 ## Quest: Contracts: Territory Claim I
-
 **Description:**
 
 The Iyatequa plan to set up new trading routes in space currently riddled by pirates. They asked us to clean up the area.
 
 **Goals:**
-	* Task 1: 
-		* Scan
-		* 35 ShipsDestroyedP1
-
+ * Task 1: 
+   * Scan
+   * 35 Cangacian Ships Destroyed
 
 
 ## Quest: Contracts: Territory Claim II
-
 **Description:**
 
 Some pirates apparently didn't get the hint yet. We should show them the Iyatequa mean business.
 
 **Goals:**
-	* Task 1: 
-		* Complete 8 side missions
-		* GainItem
-
+ * Task 1: 
+   * Complete 8 side missions
+   * Gain Item
 
 
 ## Quest: Contracts: Territory Claim III
-
 **Description:**
 
 Most pirates have dispersed, but just to make sure they do not come back we should increase our reputation so future raiders will think twice before setting up nests here.
 
 **Goals:**
-	* Task 1: 
-		* Complete 5 side missions
-		* Complete 2 side missions
-
+ * Task 1: Complete 7 side missions
 
 
 ## Quest: Contracts: Supplies I
-
 **Description:**
 
 A local world wants help building and supplying a space station. We are asked to test possible mining sites and clear them of hostiles.
 
 **Goals:**
-	* Task 1: 
-		* 6000 Mined3A_Mined3B_Mined3C_Mined3D
-		* 55 ShipsDestroyed
-
+ * Task 1: 
+   * 6000 Mined3A_Mined3B_Mined3C_Mined3D
+   * 55 Ships Destroyed
 
 
 ## Quest: Contracts: Supplies II
-
 **Description:**
 
 Mining ships have departed for the asteroids we have charted, but the internal systems require special gases. We are asked to sample the gases at promising jovians.
 
 **Goals:**
-	* Task 1: 
-		* 600 Mined3E_Mined3F_Mined3G_Mined3H
-		* 100 Mined3H
-
+ * Task 1: 
+   * 600 Mined3E_Mined3F_Mined3G_Mined3H
+   * 100 Mined3H
 
 
 ## Quest: Contracts: Supplies III
-
 **Description:**
 
 The mining sites have been prepared, but the Iyatequa asked us with further assistance through supplies and mining craft.
 
 **Goals:**
-	* Task 1: 
-		* Pay 150 GU Type G Gas T3
-		* Pay 300 RU Type B Refined T3
-		* Pay 50 Small Hull Parts
-
-
-
+ * Task 1: 
+   * Pay 150 GU Type G Gas T3
+   * Pay 300 RU Type B Refined T3
+   * Pay 50 Small Hull Parts
 
 
 # Chapter: 30. Sijin Lighthouse
 
-
-
 ## Quest: Roadblocks
-
 **Description:**
 
 Reports at the Tanoch border are coming in stating that the Fleet of Rams, Supay’s army, is on the move at last.
 
 **Goals:**
-	* Task 1: Complete 2 of qm_t3_sideCangacian_A_3|qm_t3_sideCangacian_B_3|qm_t3_sideCangacian_C_3
-
+ * Task 1: Complete 2 of qm_t3_sideCangacian_A_3|qm_t3_sideCangacian_B_3|qm_t3_sideCangacian_C_3
 
 
 ## Quest: Defense: Intercept I
-
 **Description:**
 
 We are asked to intercept as many Cangacian fleets as we can.
 
 **Goals:**
-	* Task 1: 
-		* 40 ShipsDestroyedP1
-		* GainItem
-
+ * Task 1: 
+   * 40 Cangacian Ships Destroyed
+   * Gain Item
 
 
 ## Quest: Defense: Intercept II
-
 **Description:**
 
 The Cangacians continue to probe the Tanoch defenses. We should look for suspicious activity.
 
 **Goals:**
-	* Task 1: 
-		* Scan
-		* Complete 9 side missions
-
+ * Task 1: 
+   * Scan
+   * Complete 9 side missions
 
 
 ## Quest: Defense: Intercept III
-
 **Description:**
 
 Supay's fleets may have holdouts in systems we have not been looking yet. We should find those and flush them out.
 
 **Goals:**
-	* Task 1: 
-		* Complete 4 side missions
-		* Scan
-
+ * Task 1: 
+   * Complete 4 side missions
+   * Scan
 
 
 ## Quest: Defense: Assist I
-
 **Description:**
 
 To counter these attacks our crew must be well trained.
 
 **Goals:**
-	* Task 1: 
-		* GainItem
-		* UpgradeOfficer
-
+ * Task 1: 
+   * Gain Item
+   * Upgrade Officer
 
 
 ## Quest: Defense: Assist II
-
 **Description:**
 
 Our crew is analyzing the attack patterns to find ways to predict where the Fleet of Rams may strike next.
 
 **Goals:**
-	* Task 1: 
-		* GainItem
-		* 2500 PlayerXP
-
+ * Task 1: 
+   * Gain Item
+   * 2500 Player XP
 
 
 ## Quest: Defense: Assist III
-
 **Description:**
 
 Several smaller worlds on the border have sent us some of their recruits, in hopes they could get some practical experience from our battles with the Cangacians.
 
 **Goals:**
-	* Task 1: Complete 10 side missions
-	* Task 2: UpgradeOfficer
-
+ * Task 1: Complete 10 side missions
+ * Task 2: Upgrade Officer
 
 
 ## Quest: Defense: Barricade I
-
 **Description:**
 
 Several mining fleets of the border systems have taken losses and are asking us to provide them with safe locations to find resources.
 
 **Goals:**
-	* Task 1: 
-		* 80 ScannedBelt
-		* 1500 Refining3N_Refining3O_Refining3P_Refining3Q
-
+ * Task 1: 
+   * 80 Scanned Belt
+   * 1500 Refining3N_Refining3O_Refining3P_Refining3Q
 
 
 ## Quest: Defense: Barricade II
-
 **Description:**
 
 The remaining mining fleets are flocking to the new mining spots, but they require gases for advanced weaponry.
 
 **Goals:**
-	* Task 1: 
-		* 40 ScannedJovian
-		* 750 Mined3E_Mined3F_Mined3G_Mined3H
-
+ * Task 1: 
+   * 40 Scanned Jovian
+   * 750 Mined3E_Mined3F_Mined3G_Mined3H
 
 
 ## Quest: Defense: Barricade III
-
 **Description:**
 
 The border worlds' new mining lanes are buzzing with activity, but they need supplies to build up defenses against future raids.
 
 **Goals:**
-	* Task 1: 
-		* Pay 20 Small Hull Parts
-		* Pay 20 Small Weapon Parts
-		* Pay 20 Small Machinery Parts
-
+ * Task 1: 
+   * Pay 20 Small Hull Parts
+   * Pay 20 Small Weapon Parts
+   * Pay 20 Small Machinery Parts
 
 
 ## Quest: Sijin Lighthouse
-
 **Description:**
 
 We detected a possible signal from the missing Khar-Kalaad.
 
 **Goals:**
-	* Task 1: Complete mission 'Sijin Lighthouse'
-
-
+ * Task 1: Complete mission 'Sijin Lighthouse'
 
 #### Mission: Sijin Lighthouse
-
 **Description:**
 
 We detected a possible signal from the missing Khar-Kalaad.
 
-
 **Location:**
-
-SIJIN system, Tanoch territory
+* SIJIN system, Tanoch territory
 
 **Factions Involved:**
-
-Hiigaran Medea, Tanoch
+* Hiigaran Medea
+* Tanoch
 
 
 `st_farshore_intro_dialog`
@@ -3805,7 +3682,6 @@ Hiigaran Medea, Tanoch
 
 **Joanna**
 > We have no response to outgoing signals, so either Vice Admiral Vashti is keeping a low profile, or it's a trap. Proceed with caution.
-
 
 
 `st_farshore_ally_dialog`
@@ -3835,12 +3711,10 @@ Hiigaran Medea, Tanoch
 > We could use that data, and the Vice Admiral is still technically our commander.
 
 
-
 `st_farshore_start_dialog`
 
 **Joanna**
 > In order to establish a connection we'll need to dock a resource controller with the Lighthouse. Target is designated.
-
 
 
 `st_farshore_hodor_1_dialog`
@@ -3858,7 +3732,6 @@ Hiigaran Medea, Tanoch
 > These are Tanoch Temple guardians. We must have offended some Tanoch religious taboo by coming here.
 
 
-
 `st_farshore_hodor_2_dialog`
 
 **Joanna**
@@ -3869,7 +3742,6 @@ Hiigaran Medea, Tanoch
 
 **Joanna**
 > We don't have much time. Another wave is incoming.
-
 
 
 `st_farshore_hodor_3_dialog`
@@ -3884,7 +3756,6 @@ Hiigaran Medea, Tanoch
 > Yes Vice Admiral. We're continuing to investigate.
 
 
-
 `st_farshore_hodor_4_dialog`
 
 **Joanna**
@@ -3895,7 +3766,6 @@ Hiigaran Medea, Tanoch
 
 **Joanna**
 > A tightrope into the maelstrom?
-
 
 
 `st_farshore_eye_1_dialog`
@@ -3910,7 +3780,6 @@ Hiigaran Medea, Tanoch
 > Commander... something... odd is happening right above us!
 
 
-
 `st_farshore_eye_2_dialog`
 
 **Vashti**
@@ -3923,12 +3792,10 @@ Hiigaran Medea, Tanoch
 > (Unable to translate)
 
 
-
 `st_farshore_eye_3_dialog`
 
 **Vashti**
 > The light house is projecting a massive quantum tunnel! Reading coordinates...
-
 
 
 `st_farshore_esc_1_dialog`
@@ -3937,12 +3804,10 @@ Hiigaran Medea, Tanoch
 > Our engines aren't powerful enough to pursue the Progenitor object.
 
 
-
 `st_farshore_esc_2_dialog`
 
 **Joanna**
 > We have its destination vector. When we have a powerful enough engine, we can pursue.
-
 
 
 `Story-S2-01-Lighthouse_dialog_fail`
@@ -3967,49 +3832,36 @@ Hiigaran Medea, Tanoch
 > Prepare for anything.
 
 
-
-
-
 # Chapter: 31. Iliyin Lighthouse
 
-
-
 ## Quest: Mind the Gap
-
 **Description:**
 
 Crossing the Nightmare Gulf requires an upgrade to our hyperjump technology. After some scans of the gate at Sijin Lighthouse, our scientists think they are able to make the leap possible.
 
 **Goals:**
-	* Task 1: Craft
-
+ * Task 1: Craft
 
 
 ## Quest: Iliyin Lighthouse
-
 **Description:**
 
 We have arrived at another lighthouse in uncharted territory. Be prepared for anything.
 
 **Goals:**
-	* Task 1: Complete mission 'Iliyin Lighthouse'
-
-
+ * Task 1: Complete mission 'Iliyin Lighthouse'
 
 #### Mission: Iliyin Lighthouse
-
 **Description:**
 
 We have arrived at another lighthouse in uncharted territory. Be prepared for anything.
 
-
 **Location:**
-
-ILIYIN system, Amassari territory
+* ILIYIN system, Amassari territory
 
 **Factions Involved:**
-
-Amassari, Hiigaran Medea
+* Amassari
+* Hiigaran Medea
 
 
 `st_iliyin_intro_1_dialog`
@@ -4021,12 +3873,10 @@ Amassari, Hiigaran Medea
 > No sign of any recent activity here. This region of space is uncharted to everyone we've met so far in Nimbus.
 
 
-
 `st_iliyin_intro_2_dialog`
 
 **Vashti**
 > This is amazing, no other empire we've encountered has been able to build into the Progenitor Ruins as we have.
-
 
 
 `st_iliyin_investigation_1_dialog`
@@ -4035,12 +3885,10 @@ Amassari, Hiigaran Medea
 > These people might have information about the Progenitors we haven't collected yet. We must investigate.
 
 
-
 `st_iliyin_investigation_2_dialog`
 
 **Vashti**
 > Commander, my sensor officer has detected hyperspace signatures emerging at some distance. Be on alert, we're not alone here.
-
 
 
 `st_iliyin_amassari_1_dialog`
@@ -4052,19 +3900,16 @@ Amassari, Hiigaran Medea
 > Linguistics is trying to work on a translation database now.
 
 
-
 `st_iliyin_breakwater_1_dialog`
 
 **Vashti**
 > Until we can communicate we must stand our ground.
 
 
-
 `st_iliyin_breakwater_2_dialog`
 
 **Joanna**
 > More craft incoming. Their armor is stronger than any ship we've encountered in Nimbus. This will be tough.
-
 
 
 `st_iliyin_breakwater_3_dialog`
@@ -4085,12 +3930,10 @@ Amassari, Hiigaran Medea
 > Commander! I'm picking up a Hyperspace gravity well forming in the vicinity.
 
 
-
 `st_iliyin_anchors_1_dialog`
 
 **Vashti**
 > The Hyperspace Inhibitors are located here. They must be disabled if we have any hope of escape.
-
 
 
 `st_iliyin_anchors_2_dialog`
@@ -4099,19 +3942,16 @@ Amassari, Hiigaran Medea
 > First Inhibitor destroyed.
 
 
-
 `st_iliyin_anchors_3_dialog`
 
 **Joanna**
 > Second Hyperspace Inhibitor Destroyed.
 
 
-
 `st_iliyin_countdown_1_dialog`
 
 **Joanna**
 > That's the last Hyperspace Inhibitor, the effect will clear in a minute. Defend the fleet until then!
-
 
 
 `st_iliyin_anchors_4_dialog`
@@ -4126,19 +3966,16 @@ Amassari, Hiigaran Medea
 > They don't appear to be reacting to anything specific, but they stand in our way.
 
 
-
 `st_iliyin_anchors_5_dialog`
 
 **Joanna**
 > Command be advised, Progenitor attack drones are active in the area.
 
 
-
 `st_iliyin_push_1_dialog`
 
 **Joanna**
 > The effect will clear in a few minutes. Defend the fleet until then!
-
 
 
 `st_iliyin_push_2_dialog`
@@ -4150,12 +3987,10 @@ Amassari, Hiigaran Medea
 > Commander! Mothership-class signature appearing above us!
 
 
-
 `st_iliyin_observer_1_dialog`
 
 **Observer**
 > (Unintelligible Progenitor)
-
 
 
 `st_iliyin_observer_2_dialog`
@@ -4176,68 +4011,53 @@ Amassari, Hiigaran Medea
 > Travel to Bright Temple, some distance inward. The Family Talot there will tell you more.
 
 
-
 `st_iliyin_fail_1_dialog`
 
 **Joanna**
 > Commander, the Khar-Kaalad has been hit! We must withdraw!
 
 
-
 ## Quest: Amassari Relations
-
 **Description:**
 
 The Amassari have opened their liaison office to us.
 
 **Goals:**
-	* Task 1: 1000 RepAmassari
-
+ * Task 1: 1000 Amassari Reputation
 
 
 ## Quest: Crystals
-
 **Description:**
 
 Crystals are a new type of resource that can be combined with refined metals into a composite material needed for advanced constructions. So far we have only been able to find them by chance in .
 
 **Goals:**
-	* Task 1: GainItem
-	* Task 2: 100 Refining4V_Refining4W_Refining4X_Refining4Y
-
-
-
+ * Task 1: Gain Item
+ * Task 2: 100 Refining4V_Refining4W_Refining4X_Refining4Y
 
 
 # Chapter: 32. Bright Temple
 
-
-
 ## Quest: Bright Temple
-
 **Description:**
 
 The Amassari here may contain answers about the nature of the Progenitor observer.
 
 **Goals:**
-	* Task 1: Complete mission 'Bright Temple'
-
-
+ * Task 1: Complete mission 'Bright Temple'
 
 #### Mission: Bright Temple
-
 **Description:**
 
 The Amassari here may contain answers about the nature of the Progenitor observer.
 
-
 **Location:**
-
-CANSAGA system, Amassari territory
+* CANSAGA system, Amassari territory
 
 **Factions Involved:**
-
-Amassari, Hiigaran Kiithless, Hiigaran Medea
+* Amassari
+* Hiigaran Kiithless
+* Hiigaran Medea
 
 
 `st_bTemple_intro_1_dialog`
@@ -4246,19 +4066,16 @@ Amassari, Hiigaran Kiithless, Hiigaran Medea
 > Commander, we have arrived at the Bright Temple.
 
 
-
 `st_bTemple_intro_2_dialog`
 
 **Vashti**
 > Hopefully the Talot, the Amassari family living here, can tell us more about the Observer.
 
 
-
 `st_bTemple_appro_1_dialog`
 
 **Joanna**
 > This site is holy to the Amassari. We should approach with caution.
-
 
 
 `st_bTemple_chall_1_dialog`
@@ -4270,12 +4087,10 @@ Amassari, Hiigaran Kiithless, Hiigaran Medea
 > Aliens! You return to pillage our temples and desecrate our lands! May our gods smite you for your barbarity!
 
 
-
 `st_bTemple_chall_2_dialog`
 
 **Joanna**
 > They've cut the communication link! We are under attack!
-
 
 
 `st_bTemple_retre_1_dialog`
@@ -4284,12 +4099,10 @@ Amassari, Hiigaran Kiithless, Hiigaran Medea
 > Pull back and regroup. We cannot negotiate under these circumstances.
 
 
-
 `st_bTemple_escap_1_dialog`
 
 **Joanna**
 > We should escape and regroup, but the Amassari have activated Hyperspace Inhibitors to pin us. We must destroy them!
-
 
 
 `st_bTemple_caval_1_dialog`
@@ -4298,19 +4111,16 @@ Amassari, Hiigaran Kiithless, Hiigaran Medea
 > Hyperspace Inhibitors destroyed. We can retreat at will. Wait... The temple is under attack from another force. They're... Hiigaran?
 
 
-
 `st_bTemple_blHgn_1_dialog`
 
 **Kidara**
 > Finally cracked this chestnut! All teams, move in. We'll begin salvage operations as soon as we finish mopping up.
 
 
-
 `st_bTemple_blHgn_2_dialog`
 
 **Kidara**
 > They're broken! A bounty for anyone who can sink a squatter's ship. Leave no survivors!
-
 
 
 `st_bTemple_blHgn_3_dialog`
@@ -4320,7 +4130,6 @@ Amassari, Hiigaran Kiithless, Hiigaran Medea
 
 **Vashti**
 > I should have known we would encounter the Kiithless eventually. They have nothing but disdain for us Kiith clans. Tread carefully.
-
 
 
 `st_bTemple_fail_1_dialog`
@@ -4343,65 +4152,54 @@ Amassari, Hiigaran Kiithless, Hiigaran Medea
 > Where was this bleeding compassion when six hundred thousand Kushan invaders seized Hiigara? Your hypocrisy disgusts me. We are advancing on Hataldan. It's up to you if you want to follow.
 
 
-
 ## Quest: Among the People
-
 **Description:**
 
 We should take this time to become better acquainted with the Amassari and their culture. Performing tasks for the assorted groups will accomplish this.
 
 **Goals:**
-	* Task 1: 1000 RepAmassari
-
+ * Task 1: 1000 Amassari Reputation
 
 
 ## Quest: Fabrication Methods
-
 **Description:**
 
 A new technique for refining was discovered from the Amassari. Test this process by refining rare earths.
 
 **Goals:**
-	* Task 1: GainItem
-
+ * Task 1: Gain Item
 
 
 ## Quest: Experience and Knowledge
-
 **Description:**
 
 Our crews need a new round of training to become familiar with Amassari practices and tactics.
 
 **Goals:**
-	* Task 1: GainItem
-
+ * Task 1: Gain Item
 
 
 ## Quest: Hataldan
-
 **Description:**
 
 The fallen capital of the Amassari, and last known position of the Observer.
 
 **Goals:**
-	* Task 1: Complete mission 'Hataldan'
-
-
+ * Task 1: Complete mission 'Hataldan'
 
 #### Mission: Hataldan
-
 **Description:**
 
 The fallen capital of the Amassari, and last known position of the Observer.
 
-
 **Location:**
-
-HATALDAN system, Amassari territory
+* HATALDAN system, Amassari territory
 
 **Factions Involved:**
-
-Amassari, Hiigaran Kiithless, Hiigaran Medea, Progenitor
+* Amassari
+* Hiigaran Kiithless
+* Hiigaran Medea
+* Progenitor
 
 
 `s_hataldan_dialog_intro1`
@@ -4410,12 +4208,10 @@ Amassari, Hiigaran Kiithless, Hiigaran Medea, Progenitor
 > Hyperspace jump complete. This is Hataldan, capital of the ancient Hagthar Empire, the ancestors of the Amassari.
 
 
-
 `s_hataldan_dialog_intro2`
 
 **Vashti**
 > The Observer is here. Tread carefully, the Amassari seem to be arranged in some sort of ritual.
-
 
 
 `s_hataldan_dialog_intro3`
@@ -4424,12 +4220,10 @@ Amassari, Hiigaran Kiithless, Hiigaran Medea, Progenitor
 > As if these barbarians are any threat to us. We are here for the Observer, what do we care if we offend them?
 
 
-
 `s_hataldan_dialog_approach`
 
 **Joanna**
 > The Observer itself is sending us coordinates. I think it's an invitation to approach.
-
 
 
 `s_hataldan_dialog_interlude`
@@ -4438,12 +4232,10 @@ Amassari, Hiigaran Kiithless, Hiigaran Medea, Progenitor
 > This many keepers in one place makes me nervous. Stay alert commander.
 
 
-
 `s_hataldan_dialog_observer1`
 
 **Observer**
 > Children of Hiigara, you are welcomed. Your quest is known to us.
-
 
 
 `s_hataldan_dialog_observer2`
@@ -4452,12 +4244,10 @@ Amassari, Hiigaran Kiithless, Hiigaran Medea, Progenitor
 > The ancient roads are broken, only few remain standing between your world and ours. They are remembered in a place called-
 
 
-
 `s_hataldan_dialog_abduction1`
 
 **Kidara**
 > All units, close in and secure the objective. Target hyperspace coordinates for fallback position Delta, Aurex.
-
 
 
 `s_hataldan_dialog_abduction2`
@@ -4466,12 +4256,10 @@ Amassari, Hiigaran Kiithless, Hiigaran Medea, Progenitor
 > Vice Admiral Kidara, stop this! You're endangering us all!
 
 
-
 `s_hataldan_dialog_abduction3`
 
 **Kidara**
 > That's not my problem, Vice Admiral. I'm sure you Kiithid will figure it out. Meanwhile, I have a job to do. Fleet, hyperspace in five!
-
 
 
 `s_hataldan_dialog_empTut`
@@ -4486,12 +4274,10 @@ Amassari, Hiigaran Kiithless, Hiigaran Medea, Progenitor
 > We can stun the Keepers for a short time and render them vulnerable. We only have 3 charges, make them count!
 
 
-
 `s_hataldan_dialog_fight`
 
 **Vashti**
 > The keepers are here. Avoid contact until the EMP is ready. First charge energizing now.
-
 
 
 `s_hataldan_dialog_empFired_1`
@@ -4500,12 +4286,10 @@ Amassari, Hiigaran Kiithless, Hiigaran Medea, Progenitor
 > First EMP fired. The Keepers are stunned, it worked! Inflict as much damage as possible!
 
 
-
 `s_hataldan_dialog_empOff_1`
 
 **Vashti**
 > The Keepers are showing signs of reactivation! Prepare for incoming fire until the second charge is energized.
-
 
 
 `s_hataldan_dialog_empFired_2`
@@ -4514,12 +4298,10 @@ Amassari, Hiigaran Kiithless, Hiigaran Medea, Progenitor
 > Second EMP fired. Keepers are shutting down. All ships engage!
 
 
-
 `s_hataldan_dialog_empOff_2`
 
 **Vashti**
 > The Keepers are reactivating! Expect the attacks to resume any moment.
-
 
 
 `s_hataldan_dialog_empFired_3`
@@ -4528,12 +4310,10 @@ Amassari, Hiigaran Kiithless, Hiigaran Medea, Progenitor
 > Third EMP fired. This is our final chance to destroy the keepers, hold back nothing!
 
 
-
 `s_hataldan_dialog_fightWon`
 
 **Joanna**
 > The final keeper is destroyed, area cleared! We did it!
-
 
 
 `s_hataldan_dialog_conclusion`
@@ -4548,12 +4328,10 @@ Amassari, Hiigaran Kiithless, Hiigaran Medea, Progenitor
 > If you do this on behalf of the Makers, your name will be spoken and remembered by all Amassari. Good fortune to you.
 
 
-
 `s_hataldan_dialog_failKill`
 
 **Joanna**
 > The keepers are calling to other Progenitor automations, we must leave immediately. Initate emergency hyperspace jump!
-
 
 
 `s_hataldan_dialog_failKharKalaad`
@@ -4562,73 +4340,58 @@ Amassari, Hiigaran Kiithless, Hiigaran Medea, Progenitor
 > Commander, the Khar-Kaalad has been hit! We must withdraw!
 
 
-
 `s_hataldan_dialog_failAmassari`
 
 **Joanna**
 > Commander, we failed to defend the Amassari ships. Critical mission failure!
 
 
-
-
-
 # Chapter: 33. Nightmare Gulf
 
-
-
 ## Quest: The Hunt Begins
-
 **Description:**
 
 The search begins for Kidara and the stolen Observer. We must examine any objects we can find scattered around for clues about her whereabouts.
 
 **Goals:**
-	* Task 1: Scan
-
+ * Task 1: Scan
 
 
 ## Quest: Forcible Interrogation
-
 **Description:**
 
 Destroying Kiithless ships and scavenging their databanks could fill some gaps in our intelligence about the Kiithless. The hunt continues!
 
 **Goals:**
-	* Task 1: 50 ShipsDestroyedDarkHiigaranT4
-
+ * Task 1: 50 Kiithless Ships Destroyed
 
 
 ## Quest: Pieces of the Puzzle
-
 **Description:**
 
 A cryptic clue that emerged from harvesting Kiithless vessels may have a solution if we can piece together a saga from the Hagthar Empire. Collect relics from these ancient people.
 
 **Goals:**
-	* Task 1: GainItem
-
+ * Task 1: Gain Item
 
 
 ## Quest: Nightmare Gulf
-
 **Description:**
 
 The Hagthar knew of pockets and safe regions close to this massive interstellar storm. We now know the way to Kidara's hideout in The Nightmare Gulf. It's time to end this.
 
 **Goals:**
-	* Task 1: Complete mission 'Nightmare Gulf'
-
-
+ * Task 1: Complete mission 'Nightmare Gulf'
 
 #### Mission: Nightmare Gulf
-
 **Location:**
-
-VENEE system, Amassari territory
+* VENEE system, Amassari territory
 
 **Factions Involved:**
-
-Amassari, Hiigaran Kiithless, Hiigaran Medea, Progenitor
+* Amassari
+* Hiigaran Kiithless
+* Hiigaran Medea
+* Progenitor
 
 
 `s_nightmareGulf_dialog_introA`
@@ -4637,12 +4400,10 @@ Amassari, Hiigaran Kiithless, Hiigaran Medea, Progenitor
 > Hyperspace jump complete. The Nightmare Gulf is still disrupting sensors. We would never have found this place without the Hagthar.
 
 
-
 `s_nightmareGulf_dialog_introB`
 
 **Vashti**
 > The Kiithless have built a stronghold in the nebula. There are heavy defenses. This must be Kidara's main base.
-
 
 
 `s_nightmareGulf_dialog_introC`
@@ -4651,12 +4412,10 @@ Amassari, Hiigaran Kiithless, Hiigaran Medea, Progenitor
 > The Observer is here. It is being chained by EMP-beams of custom design. We must destroy these platforms to set the Observer free.
 
 
-
 `s_nightmareGulf_dialog_engage`
 
 **Vashti**
 > Kidara doesn't seem to be here, but I wouldn't rule out an ambush. Begin the attack!
-
 
 
 `s_nightmareGulf_dialog_kidaraSpawnA`
@@ -4665,12 +4424,10 @@ Amassari, Hiigaran Kiithless, Hiigaran Medea, Progenitor
 > I knew you arrogant Kiithid couldn't resist one last attempt to stop our plans. It will not matter. I will crush the Amassari and bring glory to Hiigara.
 
 
-
 `s_nightmareGulf_dialog_kidaraSpawnB`
 
 **Vashti**
 > Your recklessness will kill us all! You can't just brute force your way to enlightenment, Kidara! The works of the Progenitors still contain many dangers!
-
 
 
 `s_nightmareGulf_dialog_kidaraSpawnC`
@@ -4679,12 +4436,10 @@ Amassari, Hiigaran Kiithless, Hiigaran Medea, Progenitor
 > Kidara, please see reason! This path to power is the path to ruin! It destroyed the ancient Hiigarans! It destroyed the Hagthar!
 
 
-
 `s_nightmareGulf_dialog_kidaraSpawnD`
 
 **Kidara**
 > Lies and cowardice. The secrets of the Progenitors are ours. If you will not join me, then die and be forgotten as you should have been on Kharak!
-
 
 
 `s_nightmareGulf_dialog_kidaraSpawnE`
@@ -4693,12 +4448,10 @@ Amassari, Hiigaran Kiithless, Hiigaran Medea, Progenitor
 > It's either Kidara's way or ours. We must stop her!
 
 
-
 `s_nightmareGulf_dialog_emp`
 
 **Kidara**
 > Witness the power I command!
-
 
 
 `s_nightmareGulf_dialog_torpedo`
@@ -4707,12 +4460,10 @@ Amassari, Hiigaran Kiithless, Hiigaran Medea, Progenitor
 > Commander, torpedoes incoming. Don't let them hit us!
 
 
-
 `s_nightmareGulf_dialog_station`
 
 **Kidara**
 > You may destroy my station, but I will fight to the last!
-
 
 
 `s_nightmareGulf_dialog_freeObserver`
@@ -4721,12 +4472,10 @@ Amassari, Hiigaran Kiithless, Hiigaran Medea, Progenitor
 > The Observer awakens. Now we shall end this conflict, together.
 
 
-
 `s_nightmareGulf_dialog_destruct`
 
 **Kidara**
 > I curse you with my last breath, Kiithid! You'll die here with me. You will never see our Homeworld again!
-
 
 
 `s_nightmareGulf_dialog_win`
@@ -4741,12 +4490,10 @@ Amassari, Hiigaran Kiithless, Hiigaran Medea, Progenitor
 > What matters is that the Observer is freed. The Amassari are coming in. They're celebrating.
 
 
-
 `s_nightmareGulf_dialog_observerA`
 
 **Observer**
 > Children of Hiigara. Continuity resumes. What was unbalanced is now steadied. The path resumes its shape.
-
 
 
 `s_nightmareGulf_dialog_observerB`
@@ -4755,12 +4502,10 @@ Amassari, Hiigaran Kiithless, Hiigaran Medea, Progenitor
 > The road of the ancients is fractured. All paths to Archara are blocked by ancient order. Only one road remains that will lead you home.
 
 
-
 `s_nightmareGulf_dialog_observerC`
 
 **Observer**
 > All paths converge at Ya' Axtche. Begin your quest at the Five Watchers. All other paths you find will fail.
-
 
 
 `s_nightmareGulf_dialog_end`
@@ -4775,51 +4520,38 @@ Amassari, Hiigaran Kiithless, Hiigaran Medea, Progenitor
 > It is an ancient word, one of our oldest, from before the days of our ancestors. Ya' Axtche is the World Tree, the beating heart of the universe.
 
 
-
 `s_nightmareGulf_dialog_failKharKalaad`
 
 **Joanna**
 > Commander, the Khar-Kaalad has been hit! We must withdraw!
 
 
-
 ## Quest: Strike at Nightmare Gulf
-
 **Description:**
 
 The Hagthar knew of pockets and safe regions close to this massive interstellar storm. We now know the way to Kidara's hideout in The Nightmare Gulf. It's time to end this.
 
 **Goals:**
-	* Task 1: Complete 1 of qr_023
-
-
-
+ * Task 1: Complete 1 of qr_023
 
 
 # Chapter: 34. The Promised Place
 
-
-
 ## Quest: Gesture of Aid
-
 **Description:**
 
 We received emergency communication from the Chicuat Elders. They anticipate a raid on one of their remote trading stations. Toci asks us to take on the defense in order to relieve the weakened and overextended Chicuat forces.
 
 **Goals:**
-	* Task 1: Complete mission 'Repulse Raid T4'
+ * Task 1: Complete mission 'Repulse Raid'
 
-
-
-#### Mission: Repulse Raid T4
-
+#### Mission: Repulse Raid
 **Location:**
-
-TEOZACOZ system, Tanoch territory
+* TEOZACOZ system, Tanoch territory
 
 **Factions Involved:**
-
-Tanoch Chicuat, Tanoch Tecuban
+* Tanoch Chicuat
+* Tanoch Tecuban
 
 
 `e_tanWin2023_DefendBase_intro`
@@ -4831,12 +4563,10 @@ Tanoch Chicuat, Tanoch Tecuban
 > We're fortunate to make it in time. Today my people will be protected and we may learn more about our attackers as well.
 
 
-
 `e_tanWin2023_DefendBase_firstWave`
 
 **Joanna**
 > There they are. Hostile units are on approach vectors. Prepare for contact!
-
 
 
 `e_tanWin2023_DefendBase_nextWave`
@@ -4845,12 +4575,10 @@ Tanoch Chicuat, Tanoch Tecuban
 > Commander, another wave is approaching!
 
 
-
 `e_tanWin2023_DefendBase_stationLow`
 
 **Toci Citalicue**
 > Commander, our station can't withstand much more of this. My people are dying, do something!
-
 
 
 `e_tanWin2023_DefendBase_win`
@@ -4871,34 +4599,27 @@ Tanoch Chicuat, Tanoch Tecuban
 > Commander, we can't repel these raids forever. Like it or not, we'll need to get more involved in this internal dispute within the Empire.
 
 
-
 `e_tanWin2023_DefendBase_fail`
 
 **Joanna**
 > Commander, the station just disintegrated. We've failed... we must withdraw.
 
 
-
 ## Quest: In the Shadows
-
 **Description:**
 
 Intelligence from the Chicuat points to a Tecuban base operating around an uninhabited planet. We must go there and eliminate this base to stop the raids.
 
 **Goals:**
-	* Task 1: Complete mission 'Base Busting T4'
+ * Task 1: Complete mission 'Base Busting T4'
 
-
-
-#### Mission: Base Busting T4
-
+#### Mission: Base Busting
 **Location:**
-
-ACATLA system, Tanoch territory
+* ACATLA system, Tanoch territory
 
 **Factions Involved:**
-
-Tanoch Tecuban, Vaygr
+* Tanoch Tecuban
+* Vaygr
 
 
 `e_tanWin2023_AttackBase_intro`
@@ -4910,12 +4631,10 @@ Tanoch Tecuban, Vaygr
 > This base is larger than I expected, which is troubling. Wipe it from this system to send a message. These raids will no longer be tolerated!
 
 
-
 `e_tanWin2023_AttackBase_alert`
 
 **Joanna**
 > Commander, we're being illuminated by active targeting. Hostile craft approaching.
-
 
 
 `e_tanWin2023_AttackBase_wave`
@@ -4924,19 +4643,16 @@ Tanoch Tecuban, Vaygr
 > More enemy craft emerging from hyperspace.
 
 
-
 `e_tanWin2023_AttackBase_boss`
 
 **Joanna**
 > More enemies... strange... are that Vaygr craft? What are they doing here?
 
 
-
 `e_tanWin2023_AttackBase_vaygr`
 
 **Vaygr Commander**
 > Hiigarans! Eliminate them immediately, there must be no witnesses!
-
 
 
 `e_tanWin2023_AttackBase_win`
@@ -4957,27 +4673,20 @@ Tanoch Tecuban, Vaygr
 > You have powerful allies now as well. If the Vaygr are involved, this is our fight too. Together we'll get to the bottom of this.
 
 
-
 ## Quest: Attack the Vaygr
-
 **Description:**
 
 In our search for the Vaygr involved with the Tecuban, we aquired one of their communication frequencies. If we contact the Vaygr now, we should be able to trace their signal and hyper jump to their exact location.
 
 **Goals:**
-	* Task 1: Complete mission 'Destination T4'
+ * Task 1: Complete mission 'Destination'
 
-
-
-#### Mission: Destination T4
-
+#### Mission: Destination
 **Location:**
-
-CUILCO system, Tanoch territory
+* CUILCO system, Tanoch territory
 
 **Factions Involved:**
-
-Vaygr
+* Vaygr
 
 
 `e_tanWin2023_Relic_intro`
@@ -4992,12 +4701,10 @@ Vaygr
 > To fulfill an ancient prophecy, originally. Like us the Vaygr understand how to use these ancient devices.
 
 
-
 `e_tanWin2023_Relic_contact`
 
 **Vaygr Commander**
 > Hiigarans! You are meddling in affairs that are not of your business. May death be your reward!
-
 
 
 `e_tanWin2023_Relic_wave`
@@ -5006,19 +4713,16 @@ Vaygr
 > More Vaygr are emerging from hyperspace, Commander.
 
 
-
 `e_tanWin2023_Relic_boss`
 
 **Vaygr Commander**
 > You are far from home, Hiigarans! You will die here forgotten!
 
 
-
 `e_tanWin2023_Relic_boss_low`
 
 **Vaygr Commander**
 > Curse you, Hiigarans! You will never spoil the plans of Jochik Kaan, heir to the rightful Saju-ka!
-
 
 
 `e_tanWin2023_Relic_win`
@@ -5033,27 +4737,22 @@ Vaygr
 > We must discover what Jochik Kaan is trying to achieve here. Once we do, we'll put a stop to it.
 
 
-
 ## Quest: Showdown at the Academy
-
 **Description:**
 
 We finally learned Jochik Kaan's intentions. He sparked the flames of war to weaken the Chicuat defenses and steal the Baetyl from Tlapallan Academy, one of their key centers of learning. We must travel there at once, before it is too late.
 
 **Goals:**
-	* Task 1: Complete mission 'Tlapallan Academy T4'
+ * Task 1: Complete mission 'Tlapallan Academy'
 
-
-
-#### Mission: Tlapallan Academy T4
-
+#### Mission: Tlapallan Academy
 **Location:**
-
-TOCHTEOP system, Tanoch territory
+* TOCHTEOP system, Tanoch territory
 
 **Factions Involved:**
-
-Tanoch Chicuat, Tanoch Tecuban, Vaygr
+* Tanoch Chicuat
+* Tanoch Tecuban
+* Vaygr
 
 
 `e_tanWin2023_Academy_intro`
@@ -5062,12 +4761,10 @@ Tanoch Chicuat, Tanoch Tecuban, Vaygr
 > Commander, the Vaygr are already in-system. Are we too late?
 
 
-
 `e_tanWin2023_Academy_heyoka`
 
 **Jochik Kaan**
 > You've obstructed my plans for the last time, Heyoka! I have no use for disobedient fools!
-
 
 
 `e_tanWin2023_Academy_situation`
@@ -5076,12 +4773,10 @@ Tanoch Chicuat, Tanoch Tecuban, Vaygr
 > The Vaygr are attacking the Tecuban? What is happening?
 
 
-
 `e_tanWin2023_Academy_hiigarans`
 
 **Vaygr Commander**
 > My lord, the Hiigarans have arrived. They are approaching for battle.
-
 
 
 `e_tanWin2023_Academy_combat`
@@ -5090,12 +4785,10 @@ Tanoch Chicuat, Tanoch Tecuban, Vaygr
 > All my enemies have gathered... no matter. We will crush them all and take what we came for.
 
 
-
 `e_tanWin2023_Academy_jochikDownA`
 
 **Jochik Kaan**
 > Reposition the flagship. Deploy the reserves. Destroy the Hiigarans!
-
 
 
 `e_tanWin2023_Academy_JochikReturn`
@@ -5104,12 +4797,10 @@ Tanoch Chicuat, Tanoch Tecuban, Vaygr
 > Jochik has returned. All forces, engage his ship immediately!
 
 
-
 `e_tanWin2023_Academy_academyLow`
 
 **Toci Citalicue**
 > The Academy is under attack! Commander, do something!
-
 
 
 `e_tanWin2023_Academy_tepin`
@@ -5118,12 +4809,10 @@ Tanoch Chicuat, Tanoch Tecuban, Vaygr
 > Commander, I've come to assist you! Our people shall not fail today!
 
 
-
 `e_tanWin2023_Academy_jochikDownB`
 
 **Jochik Kaan**
 > Savor your insignificant victory today, Hiigarans! I will crush you the next time we meet. Consider that a promise.
-
 
 
 `e_tanWin2023_Academy_win`
@@ -5144,12 +4833,10 @@ Tanoch Chicuat, Tanoch Tecuban, Vaygr
 > We would be grateful to have you aboard, Toci. Your people are always welcome among us.
 
 
-
 `e_tanWin2023_Academy_failTepin`
 
 **Joanna**
 > Tepin Papan's vessel was destroyed. We can't stop Jochik. All ships, retreat immediately!
-
 
 
 `e_tanWin2023_Academy_failAcademy`
@@ -5158,27 +4845,21 @@ Tanoch Chicuat, Tanoch Tecuban, Vaygr
 > The Academy has fallen... we can't stop Jochik. All ships, retreat immediately!
 
 
-
 ## Quest: The Promised Place
-
 **Description:**
 
 Chocoan has provided the coordinates to the next astral conjunction event. Strong hostile forces are to be expected in this system. Our goal is to both protect the civilian pilgrims and find out more about the suspected secret agenda of the Yaot Elders.
 
 **Goals:**
-	* Task 1: Complete mission 'Conjunction T4'
+ * Task 1: Complete mission 'Conjunction'
 
-
-
-#### Mission: Conjunction T4
-
+#### Mission: Conjunction
 **Location:**
-
-ZE TAVAAN system, Cangacian territory
+* ZE TAVAAN system, Cangacian territory
 
 **Factions Involved:**
-
-Cangacian, Yaot
+* Cangacian
+* Yaot
 
 
 `e_yaoSpr2024_Conjunction_intro`
@@ -5190,12 +4871,10 @@ Cangacian, Yaot
 > Greetings. We are ready to assist the convoy. All ships on full alert, keep your eye out for incoming pirates.
 
 
-
 `e_yaoSpr2024_Conjunction_interlude`
 
 **Chocoan Coatl**
 > Behold the splendor of the Maker's works. We are blessed that they have lasted this long after the cataclysm. Truly a timeless wonder.
-
 
 
 `e_yaoSpr2024_Conjunction_arrival`
@@ -5204,19 +4883,16 @@ Cangacian, Yaot
 > More pilgrim ships have arrived to see the conjuction. Bless the Makers.
 
 
-
 `e_yaoSpr2024_Conjunction_conjunctionA`
 
 **Chocoan Coatl**
 > The Conjunction is the clearest sign that our Makers were powerful and wise. The messages they left in the alignment of the stars are profound, even if their exact meaning is lost.
 
 
-
 `e_yaoSpr2024_Conjunction_conjunctionB`
 
 **Chocoan Coatl**
 > Though there are signs and portents of a great change coming, there is hope also in this change. Yes there is uncertainty, but the signs point to a great relief.
-
 
 
 `e_yaoSpr2024_Conjunction_deviation`
@@ -5228,12 +4904,10 @@ Cangacian, Yaot
 > It must be done. Our ways are... not to be questioned by outsiders. Please, maintain defensive positions.
 
 
-
 `e_yaoSpr2024_Conjunction_attackA`
 
 **Joanna**
 > Hostiles incoming. Protect the pilgrims. Intercept the attackers!
-
 
 
 `e_yaoSpr2024_Conjunction_attackB`
@@ -5245,12 +4919,10 @@ Cangacian, Yaot
 > I... please... I can't.
 
 
-
 `e_yaoSpr2024_Conjunction_catequil`
 
 **Catequil**
 > So we meet again, Hiigarans. You won't stop me this time. I'll have that treasure, even if I have to rip it out of every ship I see! Do not let any of them escape!
-
 
 
 `e_yaoSpr2024_Conjunction_change`
@@ -5262,12 +4934,10 @@ Cangacian, Yaot
 > I... I cannot... do this any longer. We are coming to your aid, and to the hells with the Elders and their ambition!
 
 
-
 `e_yaoSpr2024_Conjunction_catequilLow`
 
 **Catequil**
 > You won't always be so fortunate Hiigarans! A thousand curses upon you and your works!
-
 
 
 `e_yaoSpr2024_Conjunction_win`
@@ -5277,7 +4947,6 @@ Cangacian, Yaot
 
 **Chocoan Coatl**
 > Under the grace of the Makers, the pilgrims are safe with minimal casualties. Thank you, Commander.
-
 
 
 `e_yaoSpr2024_Conjunction_end`
@@ -5296,7 +4965,6 @@ Cangacian, Yaot
 
 **Joanna**
 > You are always welcome among us, Chocoan. The warmth you showed your people could be a great asset to us as an envoy to the Yaot in the future.
-
 
 
 `e_yaoSpr2024_Conjunction_fail`
