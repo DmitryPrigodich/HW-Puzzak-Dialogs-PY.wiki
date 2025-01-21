@@ -35,7 +35,6 @@
 * Free standing artifacts that are gate-like have been identified and known for centuries as ‘gates’, but their purpose wasn’t revealed until Aarran was opened.
 * Few know that the Eye of Aarran is damaged. Karan S’jet is said to be seeking ways to repair it.
 * There are functional hyperspace gate connections not on the network controlled by the Eye of Aarran.
-* **Requirements:** QuestCompleted:qm_t1_facIyatequa
 
 ## Hiigarans
 * One in three Hiigaran expeditions sent through the gates to other galaxies fail to return. Nimbus has an exceptionally poor ratio.
