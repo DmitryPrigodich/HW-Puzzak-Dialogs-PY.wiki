@@ -1,36 +1,45 @@
 # **HIIGARAN MEDEA**
 ## Characters
+### Soban
 * Hector Soban
 * Jassiah Soban
 * Micah Soban
 * Taliah Soban
 * Thaed Soban
 
-* Joshua S'jet
-* Gideon S'jet
-* Kamara S'jet
-
+### Manaan
 * Agnes Manaan
 * Eshim Maanan
 * Mahel Manaan
 
-* Arkon Somtaaw
-* Bela Somtaaw
-* Makhaab Somtaaw
-
+### Paktu
 * Kenan Paktu
 * Reuben Paktu
 * Yoram Paktu
 
+### Somtaaw
+* Arkon Somtaaw
+* Bela Somtaaw
+* Makhaab Somtaaw
+
+### S'jet
+* Joshua S'jet
+* Gideon S'jet
+* Kamara S'jet
+
+### Kaalel
 * Adrian Kaalel
 * Liora Kaalel
 
+### Magann
 * Amaala Magann
 * Esentra Magann
 
+### Matara
 * Pagraan Matara
 * Mehemit Matara
 
+### Others
 * Ada Hraal
 * Elise LiirHra
 * Eve Sagald
@@ -54,7 +63,6 @@ Hraal, Jaraci, Kaalel, Magann, Manaan, Naabal, Paktu, Sagald, S'jet, Soban, Somt
 
 
 # **TANOCH**
-
 ## Characters
 * **Cazoma** - Emperor
 * **Itaca Taot** - High Priest
