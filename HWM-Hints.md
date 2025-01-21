@@ -1,5 +1,3 @@
-# HWM HINTS
-
 ## Iyatequa
 * The Iyatequa traders are not native to this area. They maintain outposts and trading stations but do not have planetary possessions.
 * The Iyatequa have little to no respect for outsiders. Every relationship with them is transactional.
