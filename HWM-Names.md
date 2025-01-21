@@ -103,7 +103,7 @@ Jothru, Kotlan
 
 ## **Family Names:**
 * Nacarid, Sadosar, Shasau, Thant, Vareng (X)
-* Alut, Lyad, Ohau, Omassi, Sulasu, Talot
+* Alut, Lyad, Kakahl, Ohau, Omassi, Sulasu, Talot
 
 
 # **CANGACI**
