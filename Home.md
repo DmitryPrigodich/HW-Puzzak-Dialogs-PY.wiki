@@ -12,3 +12,4 @@ Welcome to the HWM Scenarios!
 * [STRIKE MISSIONS](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/Strike-Missions-Quests)
 
 * [Nimbus Star Systems](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/Nimbus-Star-Systems)
+* [HWM Names](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/HWM-Names)
