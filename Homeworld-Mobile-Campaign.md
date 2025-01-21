@@ -7,11 +7,11 @@
 Our arrival in this galaxy was met with tragedy.
 
 **Goals:**
-	* Task 1: Complete missions:
-		* 'Duzumi Gate'
-		* 'Duzumi Gate'
-	* Task 2: Complete mission 'Wiracoda Gate'
-	* Task 3: Complete mission 'Gulf Taln'
+ * Task 1: Complete missions:
+   * 'Duzumi Gate'
+   * 'Duzumi Gate'
+ * Task 2: Complete mission 'Wiracoda Gate'
+ * Task 3: Complete mission 'Gulf Taln'
 
 
 ### CINEMATIC: INTRO #1
