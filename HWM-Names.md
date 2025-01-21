@@ -25,10 +25,10 @@ LiirHra, Matara, Sasan
 Toci
 
 ## **Male Names:**
-Cazoma, Heyoka, Tepin
+Cazoma, Heyoka, Tepin, Itaca
 
 ## **Family Names:**
-Tecuban, Chicuat, Citalique, Papan, Zatozi
+Tecuban, Chicuat, Citalique, Papan, Zatozi, Taot
 
 
 # **YAOT**
