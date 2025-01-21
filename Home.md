@@ -14,3 +14,4 @@ Welcome to the HWM Scenarios!
 * [Nimbus Star Systems](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/Nimbus-Star-Systems)
 * [HWM Names](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/HWM-Names)
 * [HWM Hints](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/HWM-Hints)
+* [HWM Glossary](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/HWM-Glossary)
