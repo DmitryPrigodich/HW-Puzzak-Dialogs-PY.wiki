@@ -10,3 +10,5 @@ Welcome to the HWM Scenarios!
   * [Tanoch Winter 2023](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/Tanoch-Winter-2023-Event)
   * [Yaot Spring 2024](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/Yaot-Spring-2024-Event)
 * [STRIKE MISSIONS](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/Strike-Missions-Quests)
+
+* [Nimbus Star Systems](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/Nimbus-Star-Systems)
