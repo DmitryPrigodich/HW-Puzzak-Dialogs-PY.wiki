@@ -16,6 +16,8 @@ The third "Day 577" log was found on container's anomalous data disk, containing
 
 **MISSION:**
 
+It appeared that captain Mahel was trapped there, having no chance breakthrough without help: Iyatequa were hunting for him and set a bounty for his head. And Cangacian raiders had accepted the offer. With your unwanted help, the location of Mahel became uncovered so you have to fight with them. And clear the minefield on Palantine Light path, so that Manaani could dock with your flaship and transmit an important information Lazarus. In the last attempt Cangacians stroke with all they had but they failed and retreated. It appeared that Iyatequa have been selling Hiigaran Progenitor control codes, and though your expedition proved that Nimbus Progenitor ships doesn't give a control to those, still it's unclear what effect this event can create.
+
 **EPILOG:**
 
 ## Day 1 Quest
