@@ -1,19 +1,19 @@
-## Iyatequa
+## The Iyatequa
 * The Iyatequa traders are not native to this area. They maintain outposts and trading stations but do not have planetary possessions.
 * The Iyatequa have little to no respect for outsiders. Every relationship with them is transactional.
 * The Iyatequa’s reputation as providers extends nearly to all things, and they have few ethical standards.
 * The Iyatequa can trade in anything, from Progenitor relics to slaves and access to corrupt politicians.
-* The Iyatequa currency database contains thousands of currencies- including many from empires that have gone extinct.
-* It is widely believed the Iyatequa unmask only in front of family-kind, but they do not reveal this information to outsiders.
-* Nobody knows how the Iyatequa can see through their masks.
+* The Iyatequa currency database contains thousands of currencies - including many from empires that have gone extinct.
 * The Iyatequa masks contain highly complex rank ornamentation, based on merit of the trader and accomplishments over their career.
+* Nobody knows how the Iyatequa can see through their masks.
+* It is widely believed the Iyatequa unmask only in front of family-kind, but they do not reveal this information to outsiders.
 * It is rumored that Iyatequa rank-ornamentation displays debts others owe to that particular trader.
 
-## Cangaci
+## Cangacians
 * Many of the Cangacian pirates have ancestry tracing back to the refugees from the ancient Tanoch wars of conquest.
 * The Fleet of Rams is the personal fleet of Supay, Cangacian warlord. His ambition is to unite the fringe and invade the Tanoch Empire.
 
-## Tanoch
+## Tanoch Empire
 * The current Tanoch Empire has existed for over eight thousand years.
 * The Tanoch believe Star Totek, the Holy Star, contains the dead spirit of one of their ancient gods.
 * The Tanoch are a deeply religious people, bound by faith to the Priest class and the Emperor who is descended from the gods.
@@ -26,39 +26,39 @@
 * The centuries-long conflict between the Yaot and the Tanoch is centered on a group of Progenitor relics known as the Five Pillars.
 
 ## Progenitors
-* There are too many conflicting theories behind the fall of the Progenitor empire to ever conclusively establish what destroyed them.
 * Few survive an encounter with a Progenitor keeper. Most that do always accomplish the feat through desperation and outside help.
 * It is widely rumored the Progenitors had weapons capable of stupefying levels of destruction. No Progenitor planets have ever been found.
+* There are too many conflicting theories behind the fall of the Progenitor empire to ever conclusively establish what destroyed them.
 * The Hyperspace Gate network is the most visible and lasting accomplishment of the ancient Progenitor Empire.
 * Free standing artifacts that are gate-like have been identified and known for centuries as ‘gates’, but their purpose wasn’t revealed until Aarran was opened.
 * Few know that the Eye of Aarran is damaged. Karan S’jet is said to be seeking ways to repair it.
 * There are functional hyperspace gate connections not on the network controlled by the Eye of Aarran.
 
 ## Hiigarans
-* One in three Hiigaran expeditions sent through the gates to other galaxies fail to return. Nimbus has an exceptionally poor ratio.
 * The name for the Nimbus Galaxy originates from the Hiigarans. The name was known to the ancients on Hiigara itself.
+* One in three Hiigaran expeditions sent through the gates to other galaxies fail to return. Nimbus has an exceptionally poor ratio.
 * The Lazarus Expedition of 9631 GSY was the largest and best-prepared expedition sent to Nimbus. It was the only time a full mothership ventured there.
 * Joanna Naabal was sixteen when the Vaygr bombarded Hiigara. She lived for several hours in fear that a Vaygr missile would strike her house.
 * Ahab Naabal, father of Joanna, is one of the prominent Hiigaran fleet admirals and proponent for Hiigaran unified expeditions.
 * Joanna chafed against the safe postings given to her by her father. Two rotations in frigate command taught her the vulnerability of these ships.
-* Admiral Enoch S’jet was the captain of a destroyer during the final battle against the Vaygr over Hiigara.
+* Admiral Enoch S'jet was the captain of a destroyer during the final battle against the Vaygr over Hiigara.
 * To this day nobody is certain where the Vaygr acquired the planet killers they used against Hiigara in the final days of the war.
-* Vashti Soban left Kiith S’jet because she disagreed with her Kiith’s disposition after the war. She believes Karan should have done more to unite their people.
+* Vashti Soban left Kiith S'jet because she disagreed with her Kiith’s disposition after the war. She believes Karan should have done more to unite their people.
 
 ## Gameplay
-* Plasma Bombers are perfect for tearing through your enemy's armor.
-* Beam-based weapons have a slow firing rate, but very long range.
 * Strike craft are versatile and fast, perfectly suited for hit and run tactics.
-* Missiles are perfect against strike craft, but ineffective against armored targets.
-* Pulsar and Ion Weapons both deal Beam Damage.
 * Kinetic turrets are classified as a Capital Mass Driver.
-* Missiles and Torpedoes deal Explosive Damage
-* Beam weapons are great for destroying armor, but struggle against hull.
-* Explosive weapons deal the greatest damage against hull but are useless against any armor
 * Kinetic damage is the jack-of-all-trades. It can deal good hull damage and decent armor damage.
-* Missiles are the best weapon against enemy strike crafts - Torpedoes are the strongest against capital ships.
+* Plasma Bombers are perfect for tearing through your enemy's armor.
+* Pulsar and Ion Weapons both deal Beam Damage.
+* Beam-based weapons have a slow firing rate, but very long range.
+* Beam weapons are great for destroying armor, but struggle against hull.
 * Ion Cannons are the perfect counter for enemy capital ships. If you fight against strike crafts, try Pulsars.
 * If you fight against enemies with a lot of armor, try some Plasma Bombers or an Ion Cannon Frigate.
+* Missiles are perfect against strike craft, but ineffective against armored targets.
+* Missiles are the best weapon against enemy strike crafts - Torpedoes are the strongest against capital ships.
+* Missiles and Torpedoes deal Explosive Damage
+* Explosive weapons deal the greatest damage against hull but are useless against any armor
 * Once your enemies' armor is destroyed, Torpedo Frigates can do a lot of hull damage to finish them off.
 * Torpedo and Ion Cannon Frigates do not have a lot of hull and armor, so be careful when using them in your fleet.
 
