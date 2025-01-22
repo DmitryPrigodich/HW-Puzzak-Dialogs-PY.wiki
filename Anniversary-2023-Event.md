@@ -1,5 +1,23 @@
 # Event: Anniversary 2023
 
+**PREMISE:**
+
+Mahel Manaan is known as one of Kiith Manaan’s more capable sons. One of the many who grew up in the deep space trade caravans, Mahel’s early life as a second son in these caravans gave him considerable experience in bookkeeping, etiquette, and communication. During the war with the Vaygr, he was stranded at the breakwaters of Tarsus and Ur, becoming a staff officer and quartermaster for both embattled regions.
+
+At the war’s end, Kiith Manaan arranged for him to receive the Alpha Cross for his service and have a command of his own. In 9635 GSY he was attached to the Leviathan expedition as supply officer, commanding the Palatine Light. Two years later in Nimbus, Mahel elected to embark on a mission to travel with the Iyatequa and learn more about them and Nimbus as a whole. In exchange for the utility of his carrier, he became the travel companion to the Iyatequa Trader Kaulu and ventured into the galaxy. Lazarus Base considers Mahel the leading expert on Iyatequa knowledge among the Hiigarans and have recalled him twice before to gather his insight on security matters.
+
+Mahel has used a complicated system of code transmissions and signals in order to keep Lazarus Base appraised of his position and movements. However, no transmissions have been received from him in the last three months.
+
+**STORY:**
+
+There is information the Palantine Light was often traveling with an Iyatequa ship, the Checkered Mule. To track back Palantine Light it was required to buy out a lot of containers with Palantine Light manifest. Luckily one those contained a "Day 547" log from Mahel Manaan ensuring you are on a correct path. Another message was encoded in one of the Progenitor artifacts, containing "Day 562" log. Suspiciously, the content of both logs was about Ferin Sha - Manaani gathering festival notorious for massacre happened there.
+
+The third "Day 577" log was found on container's anomalous data disk, containing navigational data that required to be decoded with a Progenitor transponder. This time the message was about Kaalel having no true friends, and every one being true friend to Manaani. Still not very clear what's meant by that, and too coincidentally Iyatequa is not having any Progenitor transponder for sale. Well, though it required to get required detail directly from a Progenitor machine, despite the odds Mahel's location was revealed! He was found very close in MITORAI system of Medea hiding on some unnamed asteroid.
+
+**MISSION:**
+
+**EPILOG:**
+
 ## Day 1 
 ### Quest 1A: Research Directive
 **Description:**
