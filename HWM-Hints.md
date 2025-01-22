@@ -21,7 +21,7 @@
 * The Temple forces within the Tanoch Empire answer only to Itaca Taot, High Priest of the Empire.
 * In the Tanoch sky, Star Totek is part of a constellation known as the Eye of Xajaak- a creator deity whose hand is said to shape what is.
 
-## Yaot
+## Yaot Federation
 * The Yaot Federation is a Gerontocracy, ruled by a council of the eldest from every major house. No member is younger than 60.
 * The centuries-long conflict between the Yaot and the Tanoch is centered on a group of Progenitor relics known as the Five Pillars.
 
