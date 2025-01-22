@@ -2,6 +2,8 @@
 
 > Not clear if this event has happened in Summer 2023 or was planned for unlucky Summer 2024 - I've frankensteined it from string pieces and unused Amassari related strike mission, as originally there was feels-like-stub Station Defense mission.
 
+## Brief Summary
+
 **STORY:**
 
 Your flagship is finding and delivering some local relics to establish good relationship with Amassari and prove that you're not those Hiigaran taiidani bastards, Kiithless, that are sneaking in their research of surrounding artifacts. After searching few ruins, you understand that those are not really Progenitor ruins, but of Hagthar Empire, a might ancestors to what Amassari have become. Luckily, despite Amassari in general are not very friendly, one of the Sadosar Amassari, Jothru Omassi, boards your ship to tell things they know about Hagthar, their self-destructive ancient war, and provide some clues where to search for the artifacts, while zealous Kiithless have not found them first. With Jothru mediation we were contacted by more Amassari willing for Hiigaran Kiithid stand against Hiigaran Kiithless and among those are even Sulasu family of ruthless Nacarid Amassari. Provided intel allows to make painful diversions against Kiithless supplies, but it seems that we were a bit late as they managed to save crucial part of their research: it appears that Kiithless managed to piece together Hagthar navigational computer lacking only a rare artifact named "Thassin's Needle" - only three have ever been found, and Amassari store them as a sacred relic. And in Hather Plains Hiigaran Kiithless and Hiigaran Kiithid fought against each other - and your ship was there to win and not let the ancient Hagthar artifact to be collected. 
