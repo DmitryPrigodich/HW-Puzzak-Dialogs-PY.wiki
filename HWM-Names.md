@@ -84,7 +84,7 @@ Cazoma, Cozcaua, Itaca, Heyoka, Tepin
 
 # **YAOT**
 ## Characters
-* **Guahai**
+* **Zaque Guahai** - a commander of Yaot Fleet
 * **Chaquen**
 * **Chocoan Coatl** - Yaot hero
 * **Sagipa Sogamoso** - the Elder of 1 of 8 greatest families of Yaot
