@@ -1,5 +1,7 @@
 # Event: Iyatequa Fall 2023
 
+## Brief Summary
+
 **PREMISE:**
 
 Mahel Manaan is known as one of Kiith Manaan’s more capable sons. One of the many who grew up in the deep space trade caravans, Mahel’s early life as a second son in these caravans gave him considerable experience in bookkeeping, etiquette, and communication. During the war with the Vaygr, he was stranded at the breakwaters of Tarsus and Ur, becoming a staff officer and quartermaster for both embattled regions.
@@ -19,6 +21,8 @@ The third "Day 577" log was found on container's anomalous data disk, containing
 It appeared that captain Mahel was trapped there, having no chance breakthrough without help: Iyatequa were hunting for him and set a bounty for his head. And Cangacian raiders had accepted the offer. With your unwanted help, the location of Mahel became uncovered so you have to fight with them. And clear the minefield on Palantine Light path, so that Manaani could dock with your flaship and transmit an important information Lazarus. In the last attempt Cangacians stroke with all they had but they failed and retreated. It appeared that Iyatequa have been selling Hiigaran Progenitor control codes, and though your expedition proved that Nimbus Progenitor ships doesn't give a control to those, still it's unclear what effect this event can create.
 
 **EPILOG:**
+
+Hiigarans decided to trade out information about the buyers of the command codes: if other powers get the Progenitor codes working, their enemies would be facing Progenitor in droves. Until then Medeans would arm their ships and train their crews to face such a ruthless enemies.
 
 ## Day 1 Quest
 **Goals:**
