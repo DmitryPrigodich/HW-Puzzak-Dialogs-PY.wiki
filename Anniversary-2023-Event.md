@@ -1,5 +1,21 @@
 # Event: Anniversary 2023
 
+## Brief Summary
+**PREMISE:**
+
+Stambha. This Progenitor component is a Deep Space Broadcast antenna, configured to fit a frigate-sized vessel. This Progenitor communications antenna differs from most others used by Progenitor objects due to the difference in materials used in its construction. Though the exact composition is unknown, this Deep Space Phased Antenna can handle traffic of an entire planetary system without difficulty. They are widely sought after by collectors and salvagers wishing to use such powerful antenna.
+
+Because of their unique materials construction, the Stambha are regarded as nearly indestructible and capable of great, passive feats. Since they are attuned to certain radiation frequencies, one use for them in ancient Yaot history was as a kind of dowsing rod to locate active Progenitor relics. It is thought a Stambha allowed the early Yaot to find their first caches of lost Progenitor equipment, giving them an edge over their neighbors, the Tanoch. Stambhas were likely used to locate the Five Pillars bordering space with the Tanoch Empire.
+
+Because every Stambha is attuned slightly differently, it is believed by the Yaot that each Stambha can locate specific objects, and each is to be prized. The Yaot have gone to great lengths to acquire them when they are found.
+
+**STORY:**
+
+Our ship received an encrypted message from Lazarus containing secret information on Progenitor technology concerning Gideon S'jet. Details are classified but he needs quite a lot of Progenitor components: some of them could be harvested directly from Progenitor ships, others like Progenitor Cognition Node, a fragile component, often found floating in free space near ancient wreckages, and few might be found in Iyatequa storages. Their ambassador on our ship, Ekekko, seems to know some specialized Iyatequa trader, and as always with Iyatequa, it always comes with a price, especially when they feel you need it. And there's a few jobs to do to and few funds to give to satisfy them.
+
+As well, Ekekko was able to find more information about the parts Gideon required: one of the searched parts is having cultural significance to the Yaot, and even more a fleet under the command of Zaque Guahai is already looking for it. Following them and scanvenging downed vessels for transmission logs we managed to find out that they are searching for Stambha's, Progenitor Deep Space Broadcast antennas, but first they need to find reconnaissance disk that, as Hiigarans know, is part of a ship's integral data box. We find it and having a lead to Stambha and when Guahai finds out we found it he expresses all his dissappointment in us. However, Gideon S'jet was filled with anticipation for great discoveries, missing only a specific piece of of Progenitor equipment to match it as a receiver, and an adapter.
+
+
 ## Day 1 
 ### Quest 1A: Research Directive
 **Description:**
