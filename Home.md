@@ -2,13 +2,13 @@ Welcome to the HWM Scenarios!
 
 * [HWM CAMPAIGN](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/Homeworld-Mobile-Campaign)
 * EVENTS
-  * [Yaot Spring 2023](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/Yaot-Spring-2023-Event)
-  * [Amassari Summer 2023](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/Amassari-Summer-2023-Event)
-  * [Iyatequa Fall 2023](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/Iyatequa-Fall-2023-Event)
-  * [Anniversary 2023](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/Anniversary-2023-Event)
-  * [Halloween 2023](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/Halloween-2023-Event)
-  * [Tanoch Winter 2023](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/Tanoch-Winter-2023-Event)
-  * [Yaot Spring 2024](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/Yaot-Spring-2024-Event)
+  * [Yaot Spring 2023](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/Event:-2023-Spring-Yaot)
+  * [Amassari Summer 2023](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/Event:-2023-Summer-Amassari)
+  * [Iyatequa Fall 2023](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/Event:-2023-Fall-Iyatequa)
+  * [Anniversary 2023](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/Event:-2023-Anniversary)
+  * [Halloween 2023](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/Event:-2023-Halloween)
+  * [Tanoch Winter 2023](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/Event:-2023-Winter-Tanoch)
+  * [Yaot Spring 2024](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/Event:-2024-Spring-Yaot)
 * [STRIKE MISSIONS](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/Strike-Missions-Quests)
 
 * [Nimbus Star Systems](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/Nimbus-Star-Systems)
