@@ -1,15 +1,24 @@
 # Event: Anniversary 2023
 
 ## Brief Summary
-**PREMISE:**
+### PREMISE
 
-Stambha. This Progenitor component is a Deep Space Broadcast antenna, configured to fit a frigate-sized vessel. This Progenitor communications antenna differs from most others used by Progenitor objects due to the difference in materials used in its construction. Though the exact composition is unknown, this Deep Space Phased Antenna can handle traffic of an entire planetary system without difficulty. They are widely sought after by collectors and salvagers wishing to use such powerful antenna.
+#### Stambha
+> This Progenitor component is a Deep Space Broadcast antenna, configured to fit a frigate-sized vessel. This Progenitor communications antenna differs from most others used by Progenitor objects due to the difference in materials used in its construction. Though the exact composition is unknown, this Deep Space Phased Antenna can handle traffic of an entire planetary system without difficulty. They are widely sought after by collectors and salvagers wishing to use such powerful antenna.
 
-Because of their unique materials construction, the Stambha are regarded as nearly indestructible and capable of great, passive feats. Since they are attuned to certain radiation frequencies, one use for them in ancient Yaot history was as a kind of dowsing rod to locate active Progenitor relics. It is thought a Stambha allowed the early Yaot to find their first caches of lost Progenitor equipment, giving them an edge over their neighbors, the Tanoch. Stambhas were likely used to locate the Five Pillars bordering space with the Tanoch Empire.
+> Because of their unique materials construction, the Stambha are regarded as nearly indestructible and capable of great, passive feats. Since they are attuned to certain radiation frequencies, one use for them in ancient Yaot history was as a kind of dowsing rod to locate active Progenitor relics. It is thought a Stambha allowed the early Yaot to find their first caches of lost Progenitor equipment, giving them an edge over their neighbors, the Tanoch. Stambhas were likely used to locate the Five Pillars bordering space with the Tanoch Empire.
 
-Because every Stambha is attuned slightly differently, it is believed by the Yaot that each Stambha can locate specific objects, and each is to be prized. The Yaot have gone to great lengths to acquire them when they are found.
+> Because every Stambha is attuned slightly differently, it is believed by the Yaot that each Stambha can locate specific objects, and each is to be prized. The Yaot have gone to great lengths to acquire them when they are found.
 
-**STORY:**
+#### Chintamani
+
+> Known to the Cangacian people and the Tanoch Empire which evicted them, a Chintamani is identified as a Progenitor Energy Pattern Sequencer. Physically it is an energy node with a facing grid of circular conductor output faces in several configurations, the most common of which mounts a 15x15 output terminal array. In practice the device is used for sending specific configuration sets of energy pulses, likely as part of an information transmission terminal or large communication array.
+
+> Because these terminals can function at low power levels, it is believed some Cangacian civilizations actually used these in varying capacities, from divination to heavy industry. They were sought after by the Tanoch Empire, which was the cause to invade several planets in search of them. It is not known how many the Tanoch possess, but in the past few centuries they have not gone out of their way to locate more.
+
+> Though the Cangacian people have lost the ability to use a Chintamani, it has become a culturally significant item among them, representing a promise from the makers that they, the Cangacian, would also one day inherit knowledge from the ancients for their benefit. They are venerated as good luck charms, and jealously guarded on the belief that a Chintamani can confer wisdom from the gods.
+
+### STORY
 
 Our ship received an encrypted message from Lazarus containing secret information on Progenitor technology concerning Gideon S'jet. Details are classified but he needs quite a lot of Progenitor components: some of them could be harvested directly from Progenitor ships, others like Progenitor Cognition Node, a fragile component, often found floating in free space near ancient wreckages, and few might be found in Iyatequa storages. Their ambassador on our ship, Ekekko, seems to know some specialized Iyatequa trader, and as always with Iyatequa, it always comes with a price, especially when they feel you need it. And there's a few jobs to do to and few funds to give to satisfy them.
 
