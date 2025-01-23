@@ -1,27 +1,22 @@
 # Event: Iyatequa Fall 2023
 
 ## Brief Summary
+#### PREMISE
+> Mahel Manaan is known as one of Kiith Manaan’s more capable sons. One of the many who grew up in the deep space trade caravans, Mahel’s early life as a second son in these caravans gave him considerable experience in bookkeeping, etiquette, and communication. During the war with the Vaygr, he was stranded at the breakwaters of Tarsus and Ur, becoming a staff officer and quartermaster for both embattled regions.
+> 
+> At the war’s end, Kiith Manaan arranged for him to receive the Alpha Cross for his service and have a command of his own. In 9635 GSY he was attached to the Leviathan expedition as supply officer, commanding the Palatine Light. Two years later in Nimbus, Mahel elected to embark on a mission to travel with the Iyatequa and learn more about them and Nimbus as a whole. In exchange for the utility of his carrier, he became the travel companion to the Iyatequa Trader Kaulu and ventured into the galaxy. Lazarus Base considers Mahel the leading expert on Iyatequa knowledge among the Hiigarans and have recalled him twice before to gather his insight on security matters.
+> 
+> Mahel has used a complicated system of code transmissions and signals in order to keep Lazarus Base appraised of his position and movements. However, no transmissions have been received from him in the last three months.
 
-**PREMISE:**
-
-Mahel Manaan is known as one of Kiith Manaan’s more capable sons. One of the many who grew up in the deep space trade caravans, Mahel’s early life as a second son in these caravans gave him considerable experience in bookkeeping, etiquette, and communication. During the war with the Vaygr, he was stranded at the breakwaters of Tarsus and Ur, becoming a staff officer and quartermaster for both embattled regions.
-
-At the war’s end, Kiith Manaan arranged for him to receive the Alpha Cross for his service and have a command of his own. In 9635 GSY he was attached to the Leviathan expedition as supply officer, commanding the Palatine Light. Two years later in Nimbus, Mahel elected to embark on a mission to travel with the Iyatequa and learn more about them and Nimbus as a whole. In exchange for the utility of his carrier, he became the travel companion to the Iyatequa Trader Kaulu and ventured into the galaxy. Lazarus Base considers Mahel the leading expert on Iyatequa knowledge among the Hiigarans and have recalled him twice before to gather his insight on security matters.
-
-Mahel has used a complicated system of code transmissions and signals in order to keep Lazarus Base appraised of his position and movements. However, no transmissions have been received from him in the last three months.
-
-**STORY:**
-
+#### STORY
 There is information the Palantine Light was often traveling with an Iyatequa ship, the Checkered Mule. To track back Palantine Light it was required to buy out a lot of containers with Palantine Light manifest. Luckily one those contained a "Day 547" log from Mahel Manaan ensuring you are on a correct path. Another message was encoded in one of the Progenitor artifacts, containing "Day 562" log. Suspiciously, the content of both logs was about Ferin Sha - Manaani gathering festival notorious for massacre happened there.
 
 The third "Day 577" log was found on container's anomalous data disk, containing navigational data that required to be decoded with a Progenitor transponder. This time the message was about Kaalel having no true friends, and every one being true friend to Manaani. Still not very clear what's meant by that, and too coincidentally Iyatequa is not having any Progenitor transponder for sale. Well, though it required to get required detail directly from a Progenitor machine, despite the odds Mahel's location was revealed! He was found very close in MITORAI system of Medea hiding on some unnamed asteroid.
 
-**MISSION:**
-
+#### MISSION
 It appeared that captain Mahel was trapped there, having no chance breakthrough without help: Iyatequa were hunting for him and set a bounty for his head. And Cangacian raiders had accepted the offer. With your unwanted help, the location of Mahel became uncovered so you have to fight with them. And clear the minefield on Palantine Light path, so that Manaani could dock with your flaship and transmit an important information Lazarus. In the last attempt Cangacians stroke with all they had but they failed and retreated. It appeared that Iyatequa have been selling Hiigaran Progenitor control codes, and though your expedition proved that Nimbus Progenitor ships doesn't give a control to those, still it's unclear what effect this event can create.
 
-**EPILOG:**
-
+#### EPILOG
 Hiigarans decided to trade out information about the buyers of the command codes: if other powers get the Progenitor codes working, their enemies would be facing Progenitor in droves. Until then Medeans would arm their ships and train their crews to face such a ruthless enemies.
 
 ## Day 1 Quest
