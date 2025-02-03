@@ -29,7 +29,7 @@
 Mineral ore gained from mining operations.
 * 0a: RU Type M Ore
 
-## T1 Unrefined
+## T1-5 Unrefined
 Mineral ore gained from mining operations. Needs to be refined to make it usable for manufacturing! Refining may also yield additional Rare Earth Elements.
 * 1a: RU Type A Ore T1
 * 1b: RU Type B Ore T1
@@ -51,7 +51,7 @@ Mineral ore gained from mining operations. Needs to be refined to make it usable
 * 5c: RU Type C Ore T5
 * 5d: RU Type D Ore T5
 
-## T1 Refined
+## T1-5 Refined
 Refined metal, ready to be used in the factory:
 * 1n: RU Type A Refined T1
 * 1o: RU Type B Refined T1
