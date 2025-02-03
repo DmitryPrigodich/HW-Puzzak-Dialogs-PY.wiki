@@ -1,12 +1,8 @@
 # Event: Amassari Summer 2023
-> Not clear if this event has happened in Summer 2023 or was planned for unlucky Summer 2024 - I've frankensteined it from string pieces and unused Amassari related strike mission, as originally there was feels-like-stub Station Defense mission.
 
 ## Brief Summary
 #### STORY
-Your flagship is finding and delivering some local relics to establish good relationship with Amassari and prove that you're not those Hiigaran Taiidani kiithless bastards, that are sneaking in their research of surrounding artifacts. After searching few ruins, you understand that those are not really Progenitor ruins, but of Hagthar Empire, a might ancestors to what Amassari have become. Luckily, despite Amassari in general are not very friendly, one of the Sadosar Amassari, Jothru Omassi, boards your ship to tell things they know about Hagthar, their self-destructive ancient war, and provide some clues where to search for the artifacts, while zealous Kiithless have not found them first. With Jothru mediation we were contacted by more Amassari willing for Hiigaran Kiithid stand against Hiigaran Kiithless and among those are even Sulasu family of ruthless Nacarid Amassari. Provided intel allows to make painful diversions against Kiithless supplies, but it seems that we were a bit late as they managed to save crucial part of their research: it appears that Kiithless managed to piece together Hagthar navigational computer lacking only a rare artifact named "Thassin's Needle" - only three have ever been found, and Amassari store them as a sacred relic. And in Hather Plains Hiigaran Kiithless and Hiigaran Kiithid fought against each other - and your ship was there to win and not let the ancient Hagthar artifact to be collected. 
-
-#### MISSION
-Amassari ship is stranded beyond the meteor shield, and it's required to be disabled for it to escape. The problem is that there's some unpleasant Kakahl Amassari guys that hold 2 bases  nearby and for sure they are planning for some profit from the situation. After the Gravity Well Generator fields are temporarily down, Amassari ship manages to get through, but their hyperdrives require repair and those Kakahl guys are not sitting silently: after both aggressor bases are destroyed with supporting fleet, we can celebrate successful salvage, as Kushans do!
+Your flagship is finding and delivering some local relics to establish good relationship with Amassari and prove that you're not those Hiigaran Taiidani kiithless bastards, that are sneaking in their research of surrounding artifacts. After searching few ruins, you understand that those are not really Progenitor ruins, but of Hagthar Empire, a might ancestors to what Amassari have become. Luckily, despite Amassari in general are not very friendly, one of the Sadosar Amassari, Jothru Omassi, boards your ship to tell things they know about Hagthar, their self-destructive ancient war, and provide some clues where to search for the artifacts, while zealous Kiithless have not found them first. With Jothru mediation we were contacted by more Amassari willing for Hiigaran Kiithid stand against Hiigaran Kiithless and among those are even Sulasu family of ruthless Nacarid Amassari. Provided intel allows to make painful diversions against Kiithless supplies, but it seems that we were a bit late as they managed to save crucial part of their research: it appears that Kiithless managed to piece together Hagthar navigational computer lacking only a rare artifact named "Thassin's Needle" - only three have ever been found, and Amassari store them as a sacred relic. And in Hather Plains Hiigaran Kiithless and Hiigaran Kiithid fought against each other at Ambadda station - and your ship was there to win and not let the ancient Hagthar artifact to be collected. 
 
 
 ## Day 1 Quest: Provide Parts
@@ -207,97 +203,27 @@ The Kiithless are targeting Ambadda waystation. Thassin's Needle, an artifact, i
 **Goals:**
  * Task 1: Complete mission 'event_04_StationDefense'
 
-#### Mission: Down the Well
-**Description:**
+#### Mission: Station Defense
+**Dialogs:**
 
-A distress call is received from the edge of a hazard zone.
+`defendbase_dialog_intro_ama`
 
-**Location:**
-* YTEP system, Yaot territory
+**Amassari Commander**
+> Thank you for responding to our call, Commander. We expect attacks by hostile Hiigarans! Please assist our defense.
 
+`defendbase_dialog_stationlow_ama`
 
-`Raid005_Landing_dialog`
+**Amassari Commander**
+> We've lost the station's outer habitat pods. Our docking facilities are in disrepair. We can't escape, please help!
 
-**Joanna**
-> Hyperspace jump complete. The distress signal isn't too far away.
+`defendBase_dialog_win_ama`
 
+**Amassari Commander**
+> You prove your nobility over those who would steal your name. We are grateful for your assistance!
 
-`Raid005_Intro_dialog`
-
-**Joanna**
-> The Amassari ships are hailing us
-
-**Amassari**
-> Vessel! We are in need of assistance. Our command ship is stranded beyond the meteor shield. You have to help us, there are civilians onboard!
-
-**Joanna**
-> How do we pass through this shield?
-
-**Amassari**
-> Two pillars generate the meteor shield that keeps the asteroids contained. They will need to be disabled so that you can pass, but the barrier repairs itself quickly. Be warned also, the Kakahl Amassari do not take kindly to interlopers. Please hurry!
-
-**Joanna**
-> If we help them they may be able to give us some assistance in this region. We should split up, one command per each base. We'll have to time our assault to drop both bases at the same time to allow entry.
-
-
-`Raid005_Challenge_dialog`
-
-**Joanna**
-> There it is. The structure is Amassari make, a form of Gravity well Generator used to keep asteroids in place. This was probably a holding area for a large mining operation. We're being contacted.
-
-**Amassari_Evil - speaker name not found**
-> We do not welcome strangers on our mining grounds! Begone! or be destroyed!
-
-**Joanna**
-> We need to rescue the command ship trapped within the field. If you can drop the barrier to rescue the ship, then we have no cause for conflict.
-
-**Amassari_Evil - speaker name not found**
-> Their fate is already sealed. We will not warn you again!
-
-
-`Raid005_Base1_dialog`
-
-**Joanna**
-> The field is disabled! The Amassari are already trying to get it online, move quickly to disable the other!
-
-
-`Raid005_Base2_dialog`
-
-**Joanna**
-> Both bases are down! The gravity field is disabled, we must move in and repair the command ship to escort it out of here!
-
-
-`Raid005_Wreck_dialog`
-
-**Joanna**
-> Vessel, this is the Hiigaran fleet. Standby for assistance.
-
-**Amassari**
-> The creed delivers! We had given up all hope. We stand ready to receive you, Hiigarans.
-
-**Joanna**
-> Their hyperdrives will be repaired momentarily but they need to make it out of the asteroid field to activate them, lets stick around until then.
-
-
-`Raid005_LastBattle_dialog`
-
-**Joanna**
-> A large group of hostile ships is approaching!
-
-
-`Raid005_BossDead_dialog`
-
-**Joanna**
-> I think they can take it from here. Well done!
-
-
-`Raid005_GRepairs_dialog`
-
-**Joanna**
-> We waited too long, the gate node is back online. I'm not certain if we'll be able to disable it again. We'll need to leave the area, there's nothing more we can do.
 
 
 **End-of-day-dialog:**
 > That was the last, desperate reach of the Kiithless. They'll need to regroup for a while before they can challenge the Amassari again.
 
-> It is a thing to raise a hand in defense of another Amassari, but another to respect our herritage. I wish to join your crew commander, I have many talents to offer beyond Amassari space.
+> It is a thing to raise a hand in defense of another Amssari, but another to respect our heritage. I wish to join your crew commander, I have many talents to offer beyond Amassari space.
