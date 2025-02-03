@@ -113,7 +113,7 @@ A rare gas naturally occurring in the atmosphere of jovian planets. Used for adv
 * 5h: GU Type H Gas T5
 
 # Crystals
-# Unrefined Crystals
+## Unrefined Crystals
 Crystals formed by high pressures within planetary bodies. Must be incorporated into metals for advanced fabrications.
 * 4r: CU Type R Crystal T4
 * 4s: CU Type S Crystal T4
