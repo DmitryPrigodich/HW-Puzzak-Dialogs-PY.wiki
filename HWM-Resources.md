@@ -159,3 +159,6 @@ A composite material made from metal laced with a particular type of crystal. Us
   * Fragments of outdated officer codes. While they have no direct use anymore, they do have some values for collectors. Exchange them in the market for up-to-date code fragments.
 * strtoken_research_tx: Antiquated Research Code Fragments
   * Fragments of outdated research codes. While they have no direct use anymore, they do have some values for collectors. Exchange them in the market for up-to-date code fragments.
+
+# Sarassian Coins
+Unused
