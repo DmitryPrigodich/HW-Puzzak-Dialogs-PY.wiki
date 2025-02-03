@@ -49,3 +49,28 @@ Many of the old families in the Yaot Federation have various vices and ambitions
 Recently the Sogamoso have turned their attention to the Sarassian sea. Elder Sagipa has long been fascinated with the region, and now has the political pull within the Federation council to sanction his interest in the region. To save costs and preserve his own military assets, he is offsetting the costs by extending a contract specifically to Hiigaran ship captains to explore and mine the area. Many believe it is to set up future expeditions with the hope of building Yaot-alligned way-stations in the region. Others believe he is acting in the interests of the Federation by establishing bases on the far side of Tanoch space for a strategic advantage.
 
 Because of the reach and breadth of the Sogamoso, they have their own currency and officers. They are one of eight large families within the Yaot Federation, and one of three to issue their own currency. The power of their prestige is large enough that they can elevate themselves above Yaot society in this way, making them a kind of sub-class to the upper classes and elite.
+
+# Task Examples
+## The Sarassian Wars
+The Sarassian Sea is a contested region of space home to three different factions. Each faction aims to control the region and offers rewards to those who help it achieve that goal.
+> Pledge to a Sarassian faction and help it become the dominant faction in a season to gain unique rewards. You can access the Sarassian Wars menu either from the HUD (top left) or at a Sarassian station.
+
+## Signal Emitters
+We have been given a special device that emulates distress signals to lure outlaws out of their hiding spots. We should place it and wait.
+> Complete Sarassian signals in order for the system to gain influence for your pledged faction. If a faction's influence reaches 50%, it gains control over the system.
+
+## Spring the Trap
+The signal emitter has attracted a fleet of outlaws, thinking we are easy prey. If we repel the outlaws, the system's inhabitants will be more inclined to align themselves with our contractor.
+> Complete Sarassian signals in order for the system to gain influence for your pledged faction. If a faction's influence reaches 50%, it gains control of the system.
+
+## Do Your Part
+Our contractor is pleased with our performance and has acknowledged our contribution. They have promised to reward us later based on how well we did.
+> Completing Sarassian missions also grants you contribution points. You receive Sarassian Coins at the end of a cycle dependent on your contribution. Sarassian Coins can be exchanged in the market for resources and items.
+
+## To Victory
+Our contractor has promised us a bonus should we help it become the dominant force in the Sarassian Sea.
+> A cycle lasts for seven days. If your pledged faction is dominant at the end of a cycle, you will receive that cycle's dominance rewards.
+
+## Seasoned Veteran
+We managed to keep our contractor dominant, now we need to make sure it stays this way.
+> Sarassian Wars happens in seasons, with each season being four cycles long. If your pledged faction is dominant at the end of the season, you will receive the season's end reward.
