@@ -1,3 +1,21 @@
+# HWM Factions
+* Hiigaran
+  * Kiithless
+* Vaygr
+* Progenitor
+* Cangacian
+* Iyatequa
+* Tanoch
+  * Temple Forces
+  * Chicuat
+  * Tecuban
+* Yaot
+  * Sapa Yaot
+* Amassari
+  * Sadosar
+  * Nacarid
+
+
 # **HIIGARAN MEDEA**
 ### Characters
 ##### Soban
