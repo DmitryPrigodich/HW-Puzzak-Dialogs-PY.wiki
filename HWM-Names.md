@@ -4,17 +4,20 @@
 * Vaygr
 * Progenitor
 * Cangacian
+  * Fleet of Rams
 * Iyatequa
+  * Guild of Providers
 * Tanoch
   * Temple Forces
   * Chicuat
   * Tecuban
+  * Zatozi Collective
 * Yaot
   * Sapa Yaot
+  * Sogamoso Enterprise
 * Amassari
   * Sadosar
   * Nacarid
-
 
 # **HIIGARAN MEDEA**
 ### Characters
