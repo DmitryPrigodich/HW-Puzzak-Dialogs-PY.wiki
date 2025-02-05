@@ -162,3 +162,60 @@ A composite material made from metal laced with a particular type of crystal. Us
 
 # Sarassian Coins
 Unused
+
+# Artifacts
+### Iyatequa
+* Dead Currency
+	* These ancient coins are no longer in circulation. Their age is impossible to determine, nor are the identities of those depicted on them.
+* Star Pearls
+	* These polished perfect glass spheroids are found across space, their origin unknown. They sell well as an interstellar curiosity.
+* Fortune Box
+	* This box is said to accurately predict the future, but it does so only under specific circumstances. Nobody knows what those are.
+
+### Tanoch
+* Religious Icon
+	* A revered and sacred symbol of the Tanoch Religion. This icon is artfully crafted.
+* House Emblem
+	* Commanding banner of the early houses of the Tanoch Empire.
+* Signet of the Old Empire
+	* An royal icon bearing the sigil of the early conquest years of the Tanoch Empire. This was given to Imperial couriers and officials.
+
+### Yaot
+* Token of the Eldest
+	* Many firstborn sons were given these tokens as sign of their eventual right to rule. Many were lost in ancient wars.
+* Commanding Banner
+	* These banners were given to unit commanders, some of them passed down for generations.
+* Fragment of Heroism
+	* This helmet belonged to one of the Yaot heroes of a previous war, lost in Tanoch Space. They would reward you greatly for its return.
+
+### Cangaci
+* Quilted Cloth
+	* A small, sentimental pattern woven into a complex blanket by a means lost to time. Even after being lost in space, it is warm to the touch.
+* Cultural Icon
+	* This statuette depicts a God whose name is lost to time. The raised hands and angry expression might identify this as a war god.
+* Chronicle of Lament
+	* This primitive ledger was made during and accounts for the flight from space now occupied by the Tanoch. It is priceless cultural information describing a lost people.
+	
+### Amassari
+* Talent Mural
+	* A memento to one’s life accomplishments in the Hagthar Empire. Once prized by the nobility, they are now only curiosities.
+* Imperial Helmet
+	* One of hundreds of ornately decorated helmets from the Hagthar empire. Amassari trace their family lineage through such items.
+* Ancient Voice
+	* This media projection module preserves a piece of culture from the Hagthar Empire. Very few remain intact into this time.
+
+### Kiithless
+* Battle Patch
+	* This seal was taken from a downed Kiithless Hiigaran unit of unknown designation. The Kiith claim them as trophies.
+* Momento of Home
+	* This artwork depicts Hiigara, our home, and the Angel Moon which orbits it. These are rare reminders of the world we are trying to return to.
+* Globe of Hiigara
+	* Our Homeworld depicted in a beautiful glass sphere. Once powered, cloud patterns move realistically across the surface and cities light up in the dark.
+	
+### Progenitors
+* Cognitive Jewel
+	* This Glass node contains iridescent colors when shifted in the hand. It is known to be a critical part of Progenitor AI constructs, but its exact function is uncertain
+* Button Plate
+	* Non-functional interface plate to a Progenitor console, with the beautiful pattern of buttons intact. A rare example of piloted Progenitor ergonomics.
+* Written Slab
+	* This stela is the among the only examples known of Progenitor culture. It is an untranslated poem etched into a metal plate
