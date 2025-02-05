@@ -18,6 +18,9 @@
 * Amassari
   * Sadosar
   * Nacarid
+  * Shasau
+  * Thant
+  * Vareng (X)
 
 # **HIIGARAN MEDEA**
 ### Characters
