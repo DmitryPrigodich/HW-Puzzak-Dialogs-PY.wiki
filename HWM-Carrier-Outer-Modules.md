@@ -402,13 +402,13 @@ Medium repair turret specifically developed for and hard-mounted on the Mohaava 
 
 
 ### YTQ-REPAIR
-### SMALL
-#### Gilded REL-12B Matter Projector
+#### SMALL
+##### Gilded REL-12B Matter Projector
 Small repair turret, improved with Iyatequa utility technology. Fires repairing matter that repairs your and allied ships. Can only repair armor. Has a higher repairing output and produces less threat, but repairing efficiency decreases with range.
 > turret_tr1_repair_fs_s_01_tx
 
-### MEDIUM
-#### Gilded REL-12EX Twin Matter Projector
+#### MEDIUM
+##### Gilded REL-12EX Twin Matter Projector
 Medium repair turret, improved with Iyatequa utility technology. Fires repairing matter that repairs your and allied ships. Can only repair armor. Has a higher repairing output and produces less threat, but repairing efficiency decreases with range.
 > turret_tr1_repair_fs_m_01_tx
 
@@ -421,7 +421,6 @@ Small capital mass driver turret made by the Tanoch. Fires kinetic projectiles t
 ##### Tanoch AX-44 Turret
 Small capital mass driver turret. Fires kinetic projectiles that are effective against Frigate-type ships or larger. Hit chance decreases with range. Modified by Tanoch engineers for more damage against hull, but less against armor.
 > turret_tan_kinetic_fs_s_02_u_tx
-
 
 #### MEDIUM
 ##### Cholula-Class Cannon
@@ -449,7 +448,7 @@ Small pulsar turret. Fires beam projectiles that are effective against all types
 > turret_yao_pulsar_fs_s_03_u_tx
 
 #### MEDIUM
-#### Tenza Repeater
+##### Tenza Repeater
 Medium pulsar turret made by the Yaot. Fires beam projectiles that are effective against all types of ships. Hit chance and damage decrease with range.
 > turret_yao_beam_fs_m_01_tx
 
@@ -458,7 +457,7 @@ Medium pulsar turret. Fires beam projectiles that are effective against all type
 > turret_yao_pulsar_fs_m_03_u_tx
 
 #### LARGE
-#### Mez Tenza Lance
+##### Mez Tenza Lance
 Large pulsar turret made by the Yaot. Fires beam projectiles that are effective against all types of ships. Hit chance and damage decrease with range.
 > turret_yao_beam_fs_l_01_tx
 
@@ -478,6 +477,6 @@ Medium missile turret built by Kiithless weaponsmiths. Fires explosive projectil
 > turret_hgd_missile_fs_m_01_u_tx
 
 #### LARGE
-#### Avarice Class Launch Complex
+##### Avarice Class Launch Complex
 Large missile turret built by Kiithless weaponsmiths. Fires explosive projectiles that are effective against Corvette-type ships or smaller. Hitchance highest at far range. Features specialized sensors for larger firing range.
 > turret_hgd_missile_fs_l_01_u_tx
