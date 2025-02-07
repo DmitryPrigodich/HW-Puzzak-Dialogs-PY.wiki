@@ -360,3 +360,105 @@
 #### Gilded Long-Term Controller
 > tr1_cu_rcon_02_fu_tx
 * Frigate-type remote collection point for lengthy harvesting operations. Incorporates Iyatequa designs that prioritize storage space over mining speed.
+
+## TNH - Tanoch Empire
+### STRIKE CRAFT
+#### Tanoch Interceptor Squadron
+> tan_sf_intc_01_tx
+* Strike craft-type ships. Uses a vulcan gun to fight and destroy other strike craft or corvettes.
+
+#### Tanoch Attack Bomber Squadron
+> tan_sf_plbo_01_tx
+* Strike craft-type attack ships, utilizing plasma bombs for attacks against frigates or larger ships.
+
+#### Tanoch Assault Corvette Squadron
+> tan_sc_assa_01_tx
+* Corvette-type ships designed for anti-capital strike missions. Uses a specialized capital mass driver turret.
+
+#### Tanoch Missile Corvette Squadron
+> tan_sc_miss_01_tx
+* Corvette-type ships designed to combat enemy strike crafts and corvettes. Fires small volleys of missiles.
+
+### CAPITALS
+#### Tanoch Assault Frigate
+> tan_cf_assa_01_tx
+* Frigate-type ship for the Tanoch Empire. Fields several capital mass driver turrets. As the main workhorse of the Tanoch fleet it is deployed in patrol, escort, and assault missions.
+
+#### Tanoch Missile Frigate
+> tan_cf_miss_01_tx
+* Frigate-type ship equipped with large missile banks integrated into the hull. Usually deployed for anti-strike craft and anti-corvette duty. Lighter armored that other frigates.
+
+#### Tanoch Destroyer
+> tan_cd_dest_01_tx
+* Destroyer-type ship, equipped with several capital mass driver turrets and torpedo launch tubes. This anti-capital ship usually serves as the spearhead of any Tanoch assault mission.
+
+#### Tanoch Battlecruiser
+> tan_cc_batt_01_tx
+* Supercapital-type Battlecruiser. Armed with several large capital mass driver turrets as well as internal torpedo and missile launch tubes. Heavily armored and with a lot of hull plating, this massive ship is a dangerous enemy that no fleet commander should take lightly.
+
+### PLATFORMS
+#### Tanoch Turret Platform
+> tan_pf_defe_01_tx
+* 01_tx: Defense platform armed with a large capital mass driver turret. Used for sector defense.
+* 02_tx: Defense platform armed with a large torpedo launch complex. Used for sector defense.
+
+##### Temple Fleet Defense Turret
+> tan_pf_defe_01_t2_temple
+* Defense platform armed with a large capital mass driver turret. Used for sector defense.
+
+### OUTPOSTS
+#### Tanoch Outpost
+> tan_st_outp_01
+* A small outpost overseeing a small sector of a system. Only offers a notice board for liaison assignments.
+
+#### Tanochet Main Station
+> tan_st_orbi_01_tchet
+* Main station of the Tanoch empire. Home to thousands of Tanoch citizen and a hub for commerce and industry. This station has a liaison office, a shipyard and an officer exchange.
+
+#### Tanoch Station
+> tan_st_orbi_02_tchet
+* 02_tchet: Main station of the Tanoch empire. Home to thousands of Tanoch citizen and a hub for commerce and industry. This station has a liaison office, a shipyard and an officer exchange.
+* 02_totek: Main station of the Tanoch empire. Home to thousands of Tanoch citizen and a hub for commerce and industry. This station has a liaison office, a shipyard and an officer exchange.
+* 02_sdefn: Main station of the Tanoch empire. Home to thousands of Tanoch citizen and a hub for commerce and industry. This station has a liaison office, a shipyard and an officer exchange.
+* 02_sdefh: Main station of the Tanoch empire. Home to thousands of Tanoch citizen and a hub for commerce and industry. This station has a liaison office, a shipyard and an officer exchange.
+
+#### Tanoch Station
+> tan_st_defendbase_01_tx
+
+#### Tanoch Observation Station
+> tan_st_orbi_03_tonat
+* A special space station of the Tanoch, sitting above their holy sun. Usually the destionation of Tanoch pilgrimmages.
+
+#### Tanoch Stardock
+> tan_st_dock_01
+* Main station of the Tanoch empire. Home to thousands of Tanoch citizen and a hub for commerce and industry. This station has a liaison office, a shipyard and an officer exchange.
+
+#### Tanoch Academy
+> tan_st_dock_04
+* Academy of the Tanoch Empire. Home to thousands of fleet officers in training to become the next generation of military experts for the Tanoch Defense Forces.
+
+#### Tlapallan Academy
+> tan_st_dock_04_tanwin_tx
+* Academy of the Tanoch Empire. Home to thousands of fleet officers in training to become the next generation of military experts for the Tanoch Defense Forces.
+
+### CIVIL SHIPS
+#### Tanoch Service Ship
+> tan_cf_serv_01_tx
+* 01_tx: Small cilvilian frigate-type service ship of the Tanoch empire. Used for all sorts of maintenance and service tasks due to its versatily extended arm.
+* 02_tx: Small cilvilian frigate-type service ship of the Tanoch empire. Used for all sorts of maintenance and service tasks due to its versatily extended arm.
+
+#### Tanoch Liner
+> tan_cf_line_01_tx
+* Tanoch civilian frigate-type liner. Shuttles civilians from several stations and planets towards their destination. Does not have any defensive capabilities.
+
+#### Tanoch VIP
+> tan_cf_line_01_strikevip_tx
+* Tanoch transport carrying a VIP
+
+#### Tanoch Freighter
+> tan_cf_frei_02_tx
+* Tanoch frigate-type freighter. Essential for the prospering commerce within the Tanoch sector. Does not have any defensive capabilities.
+
+#### Large Tanoch Freighter
+> tan_cf_frei_01_tx
+* Large Tanoch frigate-type freighter. Essential for the prospering commerce within the Tanoch sector. Does not have any defensive capabilities.
