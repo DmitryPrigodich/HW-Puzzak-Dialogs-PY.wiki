@@ -655,3 +655,50 @@
 #### Vaygr Battlecruiser
 > vgr_cc_batt_01_tx
 * A modified Tanoch Battlecruiser, built for the Vaygr Opona fleet.
+
+
+## MSR - Amassari
+### STRIKE CRAFT
+#### Amassari Assault Corvette
+> ama_sc_assa_01_tx
+* Corvette-type ship - half junk and half made of parts of an older empire. Equipped with a turret firing plasma projectiles.
+
+### CAPITALS
+#### Amassari Siege Frigate
+> ama_cf_sieg_01_tx
+* A large frigate-size ship constructed around two massive siege cannons firing kinetic projectiles. Furthermore, it also is equipped with three additional turrets firing plasma projectiles. Devestating frontal damage but can be easily outmaneuvered.
+
+### FLAGSHIPS
+#### Amassari Command Ship
+> ama_cc_comm_01_tx: 
+* Supercapital-type Command Ship built by the Amassari, that can also transport a small squadron of corvettes. Only fields one plasma turret, but has a lot of hull and armor plating.
+
+### PLATFORMS
+#### Amassari Hyperspace Inhibitor
+> ama_pf_inhi_01_tx
+* A structure keeping a energy field up preventing anything from passing.
+
+#### Amassari Grav Field Generator
+> ama_pf_grav_01_tx
+* A structure keeping a energy field up preventing anything from passing.
+
+#### Amassari Turret Platform
+> ama_pf_defe_01_tx
+* A stationary defense platform equipped with energy turrets. Usually used for sector defense.
+
+### STATIONS
+#### Amassari Stardock
+> ama_st_dock_01
+* A space station by the Amassari offering trade, repairing and ship construction services.
+
+#### Amassari Outpost
+> ama_st_outp_01
+* A small outpost overseeing a small sector of a system.
+
+#### Amassari Station
+> ama_st_defendbase_01_tx
+
+### CIVIL SHIPS
+#### Amassari Freighter
+> ama_cf_frei_01_tx
+* Frigate-type freighter built by the Amassari, made out of one half scrap and the other decent parts scavenged from Hagthar ships. Huge belly-mounted cargo containers to transport all sort of goods.
