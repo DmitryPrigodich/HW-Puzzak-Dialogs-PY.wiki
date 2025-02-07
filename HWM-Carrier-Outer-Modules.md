@@ -94,7 +94,6 @@ Enhanced ion engine for a battlecruiser flagship ripping off electrons of xenon 
 #### Hangar
 * hangar_none
 
-### EXPEDITION HANGARS
 #### Basic Expedition Hangar
 Basic hangar for storing your squadrons inside of your flagship
 * hangar_hgn_expedition_01_basic_t1
@@ -113,7 +112,6 @@ Enhanced hangar for storing many of your squadrons inside of your flagship
 
 * hangar_hgn_explorer_02_enhanced_t1
 * hangar_hgn_explorer_02_t1
-
 
 
 #### Advanced Explorer Hangar
@@ -158,34 +156,29 @@ Basic hangar for storing your squadrons inside of your flagship
 > sensor_none
 
 #### Basic Sensor Array
+A basic sensor array used to detect anomalies in space.
 > sensor_hgn_s_01_tx
 
-A basic sensor array used to detect anomalies in space.
-
 #### Enhanced Sensor Array
+An enhanced sensor array used to detect anomalies in space. Slightly upgraded base scanner.
 > sensor_hgn_s_01_u_tx
 
-An enhanced sensor array used to detect anomalies in space. Slightly upgraded base scanner.
-
 #### Advanced Sensor Array
+A advanced sensor array used to detect anomalies in space. Already upgraded with new technologies found in the Nimbus galaxy.
 > sensor_hgn_s_01_r_tx
 
-A advanced sensor array used to detect anomalies in space. Already upgraded with new technologies found in the Nimbus galaxy.
-
 #### Cutting-Edge Sensor Array
+Most powerful sensor array in the galaxy. Based on modern phyiscal theorems, this scanner is the best Nimbus has to offer.
 > sensor_hgn_s_01_e_tx
 
-Most powerful sensor array in the galaxy. Based on modern phyiscal theorems, this scanner is the best Nimbus has to offer.
-
 #### Tiirshak Sensor Array
+Specialized large sensor array for the Seeker Tiirshak. Excellent in detecting space anomalies.
 > sensor_hgn_l_01_v1_t1
 
-Specialized large sensor array for the Seeker Tiirshak. Excellent in detecting space anomalies.
-
 #### Nomad Sensor Array
+Specialized large sensor array for the Explorer Nomad. Excellent in detecting space anomalies.
 > sensor_hgn_l_01_v1_t3
 
-Specialized large sensor array for the Explorer Nomad. Excellent in detecting space anomalies.
 
 ## HWM TURRETS:
 #### K-A3 Turret
