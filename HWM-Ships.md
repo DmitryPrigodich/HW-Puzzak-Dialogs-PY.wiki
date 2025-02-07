@@ -400,6 +400,7 @@
 > tan_cd_dest_01_tx
 * Destroyer-type ship, equipped with several capital mass driver turrets and torpedo launch tubes. This anti-capital ship usually serves as the spearhead of any Tanoch assault mission.
 
+### FLAGSHIPS
 #### Tanoch Battlecruiser
 > tan_cc_batt_01_tx
 * Supercapital-type Battlecruiser. Armed with several large capital mass driver turrets as well as internal torpedo and missile launch tubes. Heavily armored and with a lot of hull plating, this massive ship is a dangerous enemy that no fleet commander should take lightly.
