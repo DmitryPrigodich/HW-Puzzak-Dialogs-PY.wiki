@@ -27,6 +27,7 @@
 
 #### Dominator
 > hgd_fs_kida_01_tx
+> hgn_fs_batt_01_ki_tx
 * Massive battle cruiser that favors a high amount of weapon slots over hangar capacity and speed, commandeered by Kidara
 
 #### Chocoan's Command Ship
@@ -229,10 +230,6 @@
 * t2: Hiigara IV Class - Can mount two large, two medium and two small weapons. A direct improvement of the Veneration class from the Vaygr wars. Easier to manufacture and several automation and power management improvements, making it the most built Battlecruiser.
 * t3: Hiigara IV-N Class - Can mount two large, three medium and two small weapons. Variation of the Hiigara IV class originating from Nimbus. Incorporates several new technologies giving it greater performance over the base class.
 * t4: Absolution Class - Can mount two large and four medium weapons. As a completely new design created by Hiigaran shipwrights in the Nimbus, this Battlecruiser is to be the future of the Hiigaran force in this galaxy. Features several Progenitor-style construction methods, allowing subsections of the ship functioning autonomously.
-
-##### Dominator
-> hgn_fs_batt_01_ki_tx
-* Massive battle cruiser that favors a high amount of weapon slots over hangar capacity and speed, commandeered by Kidara
 
 ##### Juggernaut Jaakul
 > hgn_fs_jugg_01_t4
