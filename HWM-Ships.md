@@ -49,6 +49,15 @@
 > kpr_st_dere_03_tx
 * This active derelict is somehow connected to the Keeper Malik.
 
+#### Progenitor Negotiator
+* hgn_cf_frei_02_device_tx
+* A hiigaran freighter carrying the Progenitor Negotiator constructed by Gideon S'jet.
+
+#### Mahel's Ship
+> hgn_cf_frei_01_mahel_tx
+* A Hiigaran freighter carrying Captain Mahel and important information about the Iyatequa.
+
+
 
 ## HGN - Hiigaran Medea
 ### STRIKE CRAFT
@@ -97,7 +106,8 @@
 ### CAPITAL SHIPS
 #### Repair Frigate
 > hgn_cf_repr_01_tx
-* Chalice class - A recommissioned frigate, modified to attach a repair turret module for fleet-wide maintenance next to the mass driver turret for self-defense. Produces slightly less threat per repaired armor. Though hardly a support frigate, this ad-hoc modification is in use in some fleets to provide combat capable support.
+* 01_tx: Chalice class - A recommissioned frigate, modified to attach a repair turret module for fleet-wide maintenance next to the mass driver turret for self-defense. Produces slightly less threat per repaired armor. Though hardly a support frigate, this ad-hoc modification is in use in some fleets to provide combat capable support.
+* 01_fc_tx: A decomissioned frigate, rebuilt and modified with Iyatequa tech to attach an improved repair turret module for better fleet-wide maintenance.
 
 #### Scouting Frigate
 > hgn_cf_scou_01_tx
@@ -282,6 +292,13 @@
 #### Drones
 > hgn_sf_targ_01_t1
 * t1: Small drone for target practice. Emits target data to appear like a strike craft.
+
+#### Sensor Probe
+> hgn_sensor_probe_01
+
+#### Long Range Sensor Probe
+> hgn_sf_prob_02
+* A long range probe, designed to be fired into deep space for exploration.
 
 ### STATIONS
 #### Hiigaran Outpost
@@ -756,7 +773,6 @@
 #### Iyatequa Outpost
 > tr1_st_outp_01
 * A small outpost overseeing a small sector of a system. Only offers a notice board for liaison assignments.
-
 
 #### Iyatequa Station
 > tr1_st_defendbase_01_tx
