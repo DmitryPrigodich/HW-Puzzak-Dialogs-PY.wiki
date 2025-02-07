@@ -396,7 +396,7 @@ Medium repair turret. Fires repairing matter that repairs your and allied ships.
 Small repair turret specifically developed for and hard-mounted on the Mohaava explorer. Fires repairing matter that repairs your and allied ships. Can only repair armor.
 > turret_hgn_repair_fs_mohaava_01_tx
 
-#### REL-14XF Mohaava Matter Projector
+##### REL-14XF Mohaava Matter Projector
 Medium repair turret specifically developed for and hard-mounted on the Mohaava explorer. Fires repairing matter that repairs your and allied ships. Can only repair armor.
 > turret_hgn_repair_fs_mohaava_02_tx
 
@@ -414,7 +414,7 @@ Medium repair turret, improved with Iyatequa utility technology. Fires repairing
 
 ### TNC-KINETIC
 #### SMALL
-#### Edzna-Class Turret
+##### Edzna-Class Turret
 Small capital mass driver turret made by the Tanoch. Fires kinetic projectiles that are effective against Frigate-type ships or larger. Hit chance decreases with range.
 > turret_tan_kinetic_fs_s_01_tx
 
