@@ -1,5 +1,27 @@
 # HWM Ships
 
+## CAMPAIGN SHIPS
+#### Khar-Kaalad
+> hgn_fs_khar_01_tx
+* The second-in-command flagship of the Duzumi Gate operation. Captained by Captain Vashti Somtaaw.
+
+#### Riif-Sa
+> hgn_fs_riff_01_tx
+* The commanding flagship of the Duzumi Gate operation. Captained by Admiral Enoch S'jet.
+
+#### Akalon
+> hgn_fs_akalon_01_t1
+* Explorer ship that is part of the initial battle at the Wiracoda Gate.
+
+#### Haarsuk
+> hgn_fs_haarsuk_01_t1
+* Explorer ship that is part of the initial battle at the Wiracoda Gate.
+
+#### Dominator
+> hgd_fs_kida_01_tx
+* Massive battle cruiser that favors a high amount of weapon slots over hangar capacity and speed, commandeered by Kidara
+
+
 ## HGN - Hiigaran Medea Fleet
 ### STRIKE CRAFT
 #### Interceptor Squadron
@@ -247,19 +269,79 @@
 * Built by the Lazarus mothership as a de facto home base, this station is the de-facto Capital of the small region call Medea, made up of stranded expeditions and vessels. This station has all amenities imaginable, resembling those of the original mothership.
 
 
-### CAMPAIGN SHIPS
-#### Khar-Kaalad
-> hgn_fs_khar_01_tx
-* The second-in-command flagship of the Duzumi Gate operation. Captained by Captain Vashti Somtaaw.
+## HGD - Hiigaran Kiithless
+### STRIKE CRAFT
+#### Kiithless Interceptor Squadron
+> hgd_sf_intc_01_tx
+* Kiithless strike craft-type interceptor ship. Designed to intercept and destroy other strike crafts and corvettes. Equipped with a vulcan weapon for close quarter combat.
 
-#### Riif-Sa
-> hgn_fs_riff_01_tx
-* The commanding flagship of the Duzumi Gate operation. Captained by Admiral Enoch S'jet.
+#### Kiithless Plasma Bomber Squadron
+> hgd_sf_plbo_01_tx
+* Kiithless strike craft-type heavy attack ship utilizing plasma bomb weapons against frigate-sized ships or larger.
 
-#### Akalon
-> hgn_fs_akalon_01_t1
-* Explorer ship that is part of the initial battle at the Wiracoda Gate.
+#### Kiithless Missile Interceptor Squadron
+> hgd_sf_miss_01_tx
+* Kiithless strike craft-type ship. Designed to intercept and destroy other strike crafts and corvettes. Equipped with missile launchers.
 
-#### Haarsuk
-> hgn_fs_haarsuk_01_t1
-* Explorer ship that is part of the initial battle at the Wiracoda Gate.
+
+#### Kiithless Assault Corvette Squadron
+> hgd_sc_assa_01_tx
+* Kiithless corvette-type ship equipped with a specialized capital mass driver turret. Built for fast attack runs against capital ships.
+
+#### Kiithless Pulsar Corvette Squadron
+> hgd_sc_puls_01_tx
+* Kiithless corvette-type ship equipped with a specialized pulsar turret. Designed as a general attack craft against other strike craft, corvettes and capital ships.
+
+
+### CAPITALS
+#### Kiithless Scouting Frigate
+> hgd_cf_scou_01_tx
+* Kiithless frigate-type ship with light capital mass driver armament. Used for scouting missions rather than combat. Has larger sensor range than other frigates.
+
+#### Kiithless Assault Frigate
+> hgd_cf_assa_01_tx
+* Kiithless frigate-type ship, designed as an allrounder with capital mass driver turrets. As the backbone of most fleets it is average fighting most enemy ship types.
+
+#### Kiithless Ion Frigate
+> hgd_cf_ionc_01_tx
+* Kiithless frigate-type ship that is built around one huge ion cannon. Fires a single devastating beam that tears through the armor of enemy frigate-type or larger ships, while being relatively ineffective against hull.
+
+#### Kiithless Torpedo Frigate
+> hgd_cf_torp_01_tx
+* Kiithless frigate-type ship equipped with big torpedo launch tubes. Fires explosive projectiles which are very effective against hull but are ineffective against enemies with armor.
+
+#### Kiithless Destroyer
+> hgd_cd_dest_01_tx
+* Kiithless destroyer-type capital ship, equipped with capital mass driver turret and another internal weapon. Has a lot of hull and armor, but lacks in damage output. Often used in a defensive manner. Needs two escort slots.
+
+
+### FLAGSHIPS
+#### Kiithless Explorer
+> hgd_fs_expl_01_tx
+* Explorer flagship which offers a great balance of storage and maneuverability.
+
+#### Kiithless Carrier
+> hgd_fs_carr_01_tx
+* Huge carrier flagship offering much space for big hangars that can store many squadrons.
+
+#### Kiithless Battle Cruiser
+> hgd_fs_batt_01_tx
+* desc_hgd_fs_batt_01_tx: Massive battle cruiser that favors a high amount of weapon slots over hangar capacity and speed.
+
+
+### OTHER UNITS
+#### Kiithless Resource Controller
+> hgd_cu_rcon_01_tx
+* Frigate-type ship for harvesting operations.
+
+#### Kiithless Heavy Torpedo
+> hgd_cf_homi_01_tx
+* Heavy Torpedo developed and constructed by the Kiithless to execute heavy bombing missions.
+
+#### Kiithless Station
+> hgd_st_dock_01
+* This large station servers as the main base of operations and fleet headquarters of the Kiithless.
+
+#### Kiithless Turret Platform
+> hgd_pf_defe_01_tx
+* This stationary platform is equipped with two kinetic turrets and thick armor plating.
