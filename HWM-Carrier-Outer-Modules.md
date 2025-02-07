@@ -2,7 +2,7 @@
 
 ## HWM ENGINES
 #### Engine
-> engine_none
+* engine_none
 
 #### Basic Expedition Ion Engine
 Small engine for an expedition flagship ripping off electrons of xenon gas to create a stream of charged particles.
@@ -92,88 +92,66 @@ Enhanced ion engine for a battlecruiser flagship ripping off electrons of xenon 
 
 ## HWM HANGARS
 #### Hangar
-> hangar_none
+* hangar_none
 
-
-#### Basic Explorer Hangar
-> hangar_hgn_explorer_02_basic_t1
-
+### EXPEDITION HANGARS
+#### Basic Expedition Hangar
 Basic hangar for storing your squadrons inside of your flagship
+* hangar_hgn_expedition_01_basic_t1
+* hangar_hgn_expedition_01_t0
+
+### EXPLORER HANGARS
+#### Basic Explorer Hangar
+Basic hangar for storing your squadrons inside of your flagship
+
+* hangar_hgn_explorer_02_basic_t1
+* hangar_hgn_explorer_01_t1
+
 
 #### Enhanced Explorer Hangar
-> hangar_hgn_explorer_02_enhanced_t1
-
 Enhanced hangar for storing many of your squadrons inside of your flagship
+
+* hangar_hgn_explorer_02_enhanced_t1
+* hangar_hgn_explorer_02_t1
+
+
 
 #### Advanced Explorer Hangar
-> hangar_hgn_explorer_02_advanced_t1
-
 Advanced hangar for storing many of your squadrons inside of your flagship
 
-#### Basic Carrier Hangar
-> hangar_hgn_carrier_01_basic_t1
+* hangar_hgn_explorer_02_advanced_t1
+* hangar_hgn_explorer_03_t1
 
+
+### CARRIER HANGARS
+#### Basic Carrier Hangar
 Basic hangar for storing your squadrons inside of your flagship
+
+* hangar_hgn_carrier_01_basic_t1
+* hangar_hgn_carrier_01_t2
+
 
 #### Enhanced Carrier Hangar
-> hangar_hgn_carrier_01_enhanced_t1
-
 Enhanced hangar for storing many of your squadrons inside of your flagship
+
+* hangar_hgn_carrier_01_enhanced_t1
+* hangar_hgn_carrier_02_t2
+
 
 #### Advanced Carrier Hangar
-> hangar_hgn_carrier_01_advanced_t1
-
 Huge, advanced hangar for storing even more of your squadrons inside of your flagship
 
+* hangar_hgn_carrier_01_advanced_t1
+* hangar_hgn_carrier_03_t2
+
+
+### BATTLECRUISER HANGARS
 #### Basic Battlecruiser Hangar
-> hangar_hgn_battlecruiser_01_basic_t1
-
 Basic hangar for storing your squadrons inside of your flagship
 
-#### Basic Expedition Hangar
-> hangar_hgn_expedition_01_basic_t1
+* hangar_hgn_battlecruiser_01_basic_t1
+* hangar_hgn_battlecruiser_01_t2
 
-Basic hangar for storing your squadrons inside of your flagship
-
-#### Basic Expedition Hangar
-> hangar_hgn_expedition_01_t0
-
-Basic hangar for storing your squadrons inside of your flagship
-
-#### Basic Battlecruiser Hangar
-> hangar_hgn_battlecruiser_01_t2
-
-Basic hangar for storing your squadrons inside of your flagship
-
-#### Basic Carrier Hangar
-> hangar_hgn_carrier_01_t2
-
-Basic hangar for storing your squadrons inside of your flagship
-
-#### Enhanced Carrier Hangar
-> hangar_hgn_carrier_02_t2
-
-Enhanced hangar for storing many of your squadrons inside of your flagship
-
-#### Advanced Carrier Hangar
-> hangar_hgn_carrier_03_t2
-
-Huge, advanced hangar for storing even more of your squadrons inside of your flagship
-
-#### Basic Explorer Hangar
-> hangar_hgn_explorer_01_t1
-
-Basic hangar for storing your squadrons inside of your flagship
-
-#### Enhanced Explorer Hangar
-> hangar_hgn_explorer_02_t1
-
-Enhanced hangar for storing many of your squadrons inside of your flagship
-
-#### Advanced Explorer Hangar
-> hangar_hgn_explorer_03_t1
-
-Advanced hangar for storing many of your squadrons inside of your flagship
 
 ## HWM SENSORS
 #### Sensor
