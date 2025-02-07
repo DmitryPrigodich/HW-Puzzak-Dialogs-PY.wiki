@@ -35,7 +35,7 @@
 * t4: Fervent-A class - Corvette-type ships equipped with a specialized capital mass driver turret. Built for fast attack runs against capital ships. Last in the Torrent-class line, Fervent began as a heavy version of the Apex. Much greater hull capacity than older corvettes.
 * t5: Fervent-B class - Corvette-type ships equipped with a specialized capital mass driver turret. Built for fast attack runs against capital ships. B-model upgrade includes new armor composites and avionics from the Yaot.
 
-##### Heavy Assault Corvette Squadron
+###### Heavy Assault Corvette Squadron
 > hgn_sc_assa_02_r_t3
 * An advanced version of the regular assault corvette, equipped with more powerful systems and armor modules.
 
