@@ -17,6 +17,10 @@
 > hgn_fs_haarsuk_01_t1
 * Explorer ship that is part of the initial battle at the Wiracoda Gate.
 
+#### Meropis Station
+> tr1_st_outp_01_merop
+* A small station functioning as a transmission node for FTL transmissions.
+
 #### Jochik's Flagship
 > vgr_cc_batt_01_t3_jochik
 * A modified Tanoch Battlecruiser, suited for Jochik's Flagship.
@@ -28,6 +32,22 @@
 #### Chocoan's Command Ship
 > yao_cc_comm_01_chocoan_tx
 * Massive supercapital-ship. This heavily armored ship only possess light armament, whoever it never travels alone.
+
+#### Ancient Hagthar Ship
+> ama_cf_anci_01_tx
+* Relic from another time. An ancient ship build by the old Hagthar Empire - the predecessor of the Amassari.
+
+#### Progenitor Observer
+> kpr_cc_obvr_01_tx
+* A massive ship of the Progenitors, guarding the Lighthouse.
+
+#### Keeper Malik
+> kpr_cd_keep_02_tx 
+* Destroyer-type Guardian of Progenitor ruins and installations. Full capabilities unknown.
+
+#### Corrupted Progenitor Derelict
+> kpr_st_dere_03_tx
+* This active derelict is somehow connected to the Keeper Malik.
 
 
 ## HGN - Hiigaran Medea
@@ -354,20 +374,6 @@
 > hgd_pf_defe_01_tx
 * This stationary platform is equipped with two kinetic turrets and thick armor plating.
 
-
-## YTQ - Iyatequa
-### SUPPORT UNITS
-#### Gilded Resource Collector
-> tr1_su_rcol_01_fu_tx
-* Mining ship for collecting resources from asteroids. Utilizes Iyatequa technology that speeds up asteroid mining at the cost of durability.
-
-#### Gilded Short-Term Controller
-> tr1_cu_rcon_01_fu_tx
-* Frigate-type remote collection point for quick harvesting operations. Incorporates Iyatequa designs that prioritize mining speed over storage space.
-
-#### Gilded Long-Term Controller
-> tr1_cu_rcon_02_fu_tx
-* Frigate-type remote collection point for lengthy harvesting operations. Incorporates Iyatequa designs that prioritize storage space over mining speed.
 
 ## TNH - Tanoch Empire
 ### STRIKE CRAFT
@@ -702,3 +708,55 @@
 #### Amassari Freighter
 > ama_cf_frei_01_tx
 * Frigate-type freighter built by the Amassari, made out of one half scrap and the other decent parts scavenged from Hagthar ships. Huge belly-mounted cargo containers to transport all sort of goods.
+
+
+## YTQ - Iyatequa
+### SUPPORT UNITS
+#### Gilded Resource Collector
+> tr1_su_rcol_01_fu_tx
+* Mining ship for collecting resources from asteroids. Utilizes Iyatequa technology that speeds up asteroid mining at the cost of durability.
+
+#### Gilded Short-Term Controller
+> tr1_cu_rcon_01_fu_tx
+* Frigate-type remote collection point for quick harvesting operations. Incorporates Iyatequa designs that prioritize mining speed over storage space.
+
+#### Gilded Long-Term Controller
+> tr1_cu_rcon_02_fu_tx
+* Frigate-type remote collection point for lengthy harvesting operations. Incorporates Iyatequa designs that prioritize storage space over mining speed.
+
+### CIVIL SHIPS
+#### Iyatequa Trading Ship
+> tr1_cf_frei_01_tx
+* 01_tx: A large frigate-sized trading ship of the Iyatequa. The backbone of the Iyatequa merchant fleet.
+* 03_tx: A small frigate-sized trading ship of the Iyatequa. Used for short-distance cargo ferrying service.
+
+### PLATFORMS
+#### Hyperspace Beacon
+> tr1_pf_beac_01
+> tr1_pf_beac_01_tx
+* A navigation beacon aiding hyperspace travel.
+
+#### Hyperspace Transmitter
+> tr1_pf_beac_01_merop
+* Quantum wave powered communication device.
+
+### STATIONS
+#### Traveling Trader
+> tr1_st_mrkt_01: 
+* desc_tr1_st_mrkt_01: This massive ship was built for one purpose alone: Being a central hub, traveling around the galaxy for commerce.
+
+#### Asteroid Station
+> tr1_st_aste_01_tx
+* A station built into massive asteroids, usually inhabited by all kinds of spacefaring people.
+
+#### Iyatequa Stardock
+> tr1_st_dock_01
+* A Iyatequa owned space station offering trade, repairing and ship construction services. Also has a liaison office and an officer exchange.
+
+#### Iyatequa Outpost
+> tr1_st_outp_01
+* A small outpost overseeing a small sector of a system. Only offers a notice board for liaison assignments.
+
+
+#### Iyatequa Station
+> tr1_st_defendbase_01_tx
