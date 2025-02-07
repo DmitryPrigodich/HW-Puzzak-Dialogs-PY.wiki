@@ -3,8 +3,6 @@
 #### Engine
 > engine_none
 
-
-
 #### Basic Explorer Ion Engine
 > engine_hgn_explorer_01_ion_01_t1
 
