@@ -221,35 +221,10 @@ Medium capital mass driver turret. Fires kinetic projectiles that are effective 
 Large capital mass driver turret. Fires kinetic projectiles that are effective against Frigate-type ships or larger. Hit chance decreases with range.
 > turret_hgn_kinetic_fs_l_01_tx
 
-#### Hailstorm Battery
+##### Hailstorm Battery
 Large capital mass driver turret. Fires kinetic projectiles that are effective against Frigate-type ships or larger. Extremely accurate at close range, but fair drop-off in accuracy beyond medium weapon range.
 > turret_hgn_kinetic_fs_l_02_tx
 
-
-### TNC-KINETIC
-#### SMALL
-#### Edzna-Class Turret
-Small capital mass driver turret made by the Tanoch. Fires kinetic projectiles that are effective against Frigate-type ships or larger. Hit chance decreases with range.
-> turret_tan_kinetic_fs_s_01_tx
-
-##### Tanoch AX-44 Turret
-Small capital mass driver turret. Fires kinetic projectiles that are effective against Frigate-type ships or larger. Hit chance decreases with range. Modified by Tanoch engineers for more damage against hull, but less against armor.
-> turret_tan_kinetic_fs_s_02_u_tx
-
-
-#### MEDIUM
-##### Cholula-Class Cannon
-Medium capital mass driver turret made by the Tanoch. Fires kinetic projectiles that are effective against Frigate-type ships or larger. Hit chance decreases with range.
-> turret_tan_kinetic_fs_m_01_tx
-
-##### Tanoch AX-48 Cannon
-Medium capital mass driver turret. Fires kinetic projectiles that are effective against Frigate-type ships or larger. Hit chance decreases with range. Modified by Tanoch engineers for longer range while dealing less damage overall.
-> turret_tan_kinetic_fs_m_02_u_tx
-
-#### LARGE
-##### Uxmal-Class Battery
-Large capital mass driver turret made by the Tanoch. Fires kinetic projectiles that are effective against Frigate-type ships or larger. Hit chance decreases with range.
-> turret_tan_kinetic_fs_l_01_tx
 
 ### HGN-ION
 #### MEDIUM
@@ -303,35 +278,6 @@ Large ion cannon turret. Fires beam projectiles that are effective against Friga
 > turret_hgn_ion_fs_l_06_tx
 
 
-### YAO-ION
-#### SMALL
-##### Zeah Pointer
-Small pulsar turret made by the Yaot. Fires beam projectiles that are effective against all types of ships. Hit chance and damage decrease with range. Specialized crystal for extreme close range precision and damage.
-> turret_yao_beam_fs_s_01_tx
-
-##### Yaot SSL Pointer
-Small pulsar turret. Fires beam projectiles that are effective against all types of ships. Hit chance and damage decrease with range. Modified by Yaot specialists for a faster rate of fire but lesser hull and armor damage.
-> turret_yao_pulsar_fs_s_03_u_tx
-
-#### MEDIUM
-#### Tenza Repeater
-Medium pulsar turret made by the Yaot. Fires beam projectiles that are effective against all types of ships. Hit chance and damage decrease with range.
-> turret_yao_beam_fs_m_01_tx
-
-##### Yaot SSV Repeater
-Medium pulsar turret. Fires beam projectiles that are effective against all types of ships. Hit chance and damage decrease with range. Modified by Yaot specialists for a faster rate of fire but lesser hull and armor damage.
-> turret_yao_pulsar_fs_m_03_u_tx
-
-#### LARGE
-#### Mez Tenza Lance
-Large pulsar turret made by the Yaot. Fires beam projectiles that are effective against all types of ships. Hit chance and damage decrease with range.
-> turret_yao_beam_fs_l_01_tx
-
-##### Yaot MAAR Battery
-Large ion cannon turret. Fires beam projectiles that are effective against Frigate-type ships or larger. Hit chance and damage decrease with range. Modified by the Yaot.
-> turret_yao_ion_fs_l_04_u_tx
-
-
 ### HGN-PULSAR
 #### SMALL
 ##### LT-4 Mag Pointer
@@ -368,9 +314,10 @@ Large pulsar turret. Fires beam projectiles that are effective against all types
 Large pulsar turret. Fires beam projectiles that are effective against all types of ships. Hit chance and damage decrease with range.
 > turret_hgn_pulsar_fs_l_02_tx
 
-#### Twin NK-X5 Mag Lance
+##### Twin NK-X5 Mag Lance
 Large pulsar turret. Fires beam projectiles that are effective against all types of ships. Hit chance and damage decrease with range.
 > turret_hgn_pulsar_fs_l_03_tx
+
 
 ### HGN-MISSILE
 #### SMALL
@@ -399,7 +346,6 @@ Medium missile turret. Fires explosive projectiles that are ineffective against 
 Medium missile turret. Fires explosive projectiles that are ineffective against armored ships. Hitchance highest at medium to far range.
 > turret_hgn_missile_fs_m_03_tx
 
-
 #### LARGE
 ##### Hiver Launch Complex
 Large missile turret. Fires explosive projectiles that are effective against Corvette-type ships or smaller. Hitchance highest at far range.
@@ -413,25 +359,9 @@ Large missile turret. Fires explosive projectiles that are effective against Cor
 Large missile turret. Fires explosive projectiles that are effective against Corvette-type ships or smaller. Hitchance highest at far range.
 > turret_hgn_missile_fs_l_03_tx
 
-#### Sandstorm Launch Complex
+##### Sandstorm Launch Complex
 Large missile turret. Fires explosive projectiles that are effective against Corvette-type ships or smaller. Hitchance highest at far range.
 > turret_hgn_missile_fs_l_04_tx
-
-### HGD-MISSILE
-#### SMALL
-##### Type ER-SD13 Launch Pad
-Small missile turret built by Kiithless weaponsmiths. Fires explosive projectiles that are effective against Corvette-type ships or smaller. Hitchance higher at close to medium range. Features specialized sensors for larger firing range.
-> turret_hgd_missile_fs_s_01_u_tx
-
-#### MIDDLE
-##### MX-4-R Extended Launch Cluster
-Medium missile turret built by Kiithless weaponsmiths. Fires explosive projectiles that are effective against Corvette-type ships or smaller. Hitchance highest at medium to far range. Features specialized sensors for larger firing range.
-> turret_hgd_missile_fs_m_01_u_tx
-
-#### LARGE
-#### Avarice Class Launch Complex
-Large missile turret built by Kiithless weaponsmiths. Fires explosive projectiles that are effective against Corvette-type ships or smaller. Hitchance highest at far range. Features specialized sensors for larger firing range.
-> turret_hgd_missile_fs_l_01_u_tx
 
 
 ### HGN-TORPEDO
@@ -481,3 +411,73 @@ Small repair turret, improved with Iyatequa utility technology. Fires repairing 
 #### Gilded REL-12EX Twin Matter Projector
 Medium repair turret, improved with Iyatequa utility technology. Fires repairing matter that repairs your and allied ships. Can only repair armor. Has a higher repairing output and produces less threat, but repairing efficiency decreases with range.
 > turret_tr1_repair_fs_m_01_tx
+
+### TNC-KINETIC
+#### SMALL
+#### Edzna-Class Turret
+Small capital mass driver turret made by the Tanoch. Fires kinetic projectiles that are effective against Frigate-type ships or larger. Hit chance decreases with range.
+> turret_tan_kinetic_fs_s_01_tx
+
+##### Tanoch AX-44 Turret
+Small capital mass driver turret. Fires kinetic projectiles that are effective against Frigate-type ships or larger. Hit chance decreases with range. Modified by Tanoch engineers for more damage against hull, but less against armor.
+> turret_tan_kinetic_fs_s_02_u_tx
+
+
+#### MEDIUM
+##### Cholula-Class Cannon
+Medium capital mass driver turret made by the Tanoch. Fires kinetic projectiles that are effective against Frigate-type ships or larger. Hit chance decreases with range.
+> turret_tan_kinetic_fs_m_01_tx
+
+##### Tanoch AX-48 Cannon
+Medium capital mass driver turret. Fires kinetic projectiles that are effective against Frigate-type ships or larger. Hit chance decreases with range. Modified by Tanoch engineers for longer range while dealing less damage overall.
+> turret_tan_kinetic_fs_m_02_u_tx
+
+#### LARGE
+##### Uxmal-Class Battery
+Large capital mass driver turret made by the Tanoch. Fires kinetic projectiles that are effective against Frigate-type ships or larger. Hit chance decreases with range.
+> turret_tan_kinetic_fs_l_01_tx
+
+
+### YAO-ION
+#### SMALL
+##### Zeah Pointer
+Small pulsar turret made by the Yaot. Fires beam projectiles that are effective against all types of ships. Hit chance and damage decrease with range. Specialized crystal for extreme close range precision and damage.
+> turret_yao_beam_fs_s_01_tx
+
+##### Yaot SSL Pointer
+Small pulsar turret. Fires beam projectiles that are effective against all types of ships. Hit chance and damage decrease with range. Modified by Yaot specialists for a faster rate of fire but lesser hull and armor damage.
+> turret_yao_pulsar_fs_s_03_u_tx
+
+#### MEDIUM
+#### Tenza Repeater
+Medium pulsar turret made by the Yaot. Fires beam projectiles that are effective against all types of ships. Hit chance and damage decrease with range.
+> turret_yao_beam_fs_m_01_tx
+
+##### Yaot SSV Repeater
+Medium pulsar turret. Fires beam projectiles that are effective against all types of ships. Hit chance and damage decrease with range. Modified by Yaot specialists for a faster rate of fire but lesser hull and armor damage.
+> turret_yao_pulsar_fs_m_03_u_tx
+
+#### LARGE
+#### Mez Tenza Lance
+Large pulsar turret made by the Yaot. Fires beam projectiles that are effective against all types of ships. Hit chance and damage decrease with range.
+> turret_yao_beam_fs_l_01_tx
+
+##### Yaot MAAR Battery
+Large ion cannon turret. Fires beam projectiles that are effective against Frigate-type ships or larger. Hit chance and damage decrease with range. Modified by the Yaot.
+> turret_yao_ion_fs_l_04_u_tx
+
+### HGD-MISSILE
+#### SMALL
+##### Type ER-SD13 Launch Pad
+Small missile turret built by Kiithless weaponsmiths. Fires explosive projectiles that are effective against Corvette-type ships or smaller. Hitchance higher at close to medium range. Features specialized sensors for larger firing range.
+> turret_hgd_missile_fs_s_01_u_tx
+
+#### MIDDLE
+##### MX-4-R Extended Launch Cluster
+Medium missile turret built by Kiithless weaponsmiths. Fires explosive projectiles that are effective against Corvette-type ships or smaller. Hitchance highest at medium to far range. Features specialized sensors for larger firing range.
+> turret_hgd_missile_fs_m_01_u_tx
+
+#### LARGE
+#### Avarice Class Launch Complex
+Large missile turret built by Kiithless weaponsmiths. Fires explosive projectiles that are effective against Corvette-type ships or smaller. Hitchance highest at far range. Features specialized sensors for larger firing range.
+> turret_hgd_missile_fs_l_01_u_tx
