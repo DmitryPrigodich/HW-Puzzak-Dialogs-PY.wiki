@@ -26,7 +26,7 @@
 * Massive supercapital-ship. This heavily armored ship only possess light armament, whoever it never travels alone.
 
 
-## HGN - Hiigaran Medea Fleet
+## HGN - Hiigaran Medea
 ### STRIKE CRAFT
 #### Interceptor Squadron
 > hgn_sf_intc_01_tx
@@ -259,7 +259,7 @@
 > hgn_sf_targ_01_t1
 * t1: Small drone for target practice. Emits target data to appear like a strike craft.
 
-### OUTPOSTS
+### STATIONS
 #### Hiigaran Outpost
 > hgn_st_outp_01
 * A small outpost overseeing a small sector of a system.
@@ -351,7 +351,7 @@
 * This stationary platform is equipped with two kinetic turrets and thick armor plating.
 
 
-## YTQ - IYATEQUA FLEET
+## YTQ - Iyatequa
 ### SUPPORT UNITS
 #### Gilded Resource Collector
 > tr1_su_rcol_01_fu_tx
@@ -410,7 +410,11 @@
 > tan_pf_defe_01_t2_temple
 * Defense platform armed with a large capital mass driver turret. Used for sector defense.
 
-### OUTPOSTS
+#### Temple Fleet Defense Turret
+> p1_pf_defe_01_t2_temple
+* A highly armed stationary defense platform equipped with kinetic turrets.
+
+### STATIONS
 #### Tanoch Outpost
 > tan_st_outp_01
 * A small outpost overseeing a small sector of a system. Only offers a notice board for liaison assignments.
@@ -513,7 +517,7 @@
 > yao_pf_defe_01_tx
 * A stationary defense platform by the Yaot armed with a pulsar weapon system. Usually used for sector defense.
 
-### OUTPOSTS
+### STATIONS
 #### Yaot Outpost
 > yao_st_outp_01
 * A small outpost overseeing a small sector of a system. Only offers a notice board for liaison assignments.
@@ -532,3 +536,73 @@
 #### Yaot Pilgrim Ship
 > yao_cf_frei_01_pilgrim_tx
 * Civilian frigate-type freighter carrying Yaot pilgims.
+
+## CGN - Cangacian Raiders
+### STRIKE CRAFT
+#### Cangacian Scout Squadron
+> p1_sf_scou_01_tx
+* Cangacian strike craft-type ships with a small vulcan kinetic gun. Used to seek out potential raiding targets due to the large sensor array, but otherwise an easy foe.
+
+#### Cangacian Interceptor Squadron
+> p1_sf_intc_01_tx
+* Cangacian strike-craft class ships with a vulcan weapon. Used by Cangacian pirates to hunt other strike crafts or corvettes.
+
+#### Cangacian Assault Corvette Squadron
+> p1_sc_assa_01_tx
+* Cangacian corvette-type ships equipped with a capital mass driver weapon. Designed for quick raiding sorties.
+
+#### Cangacian Missile Corvette Squadron
+> p1_sc_miss_01_tx
+* Cangacian corvette-type ships equipped with a capital mass driver weapon. Designed for quick raiding sorties to destroy other strike crafts or corvettes.
+
+#### Cangacian Torpedo Corvette Squadron
+> p1_sc_torp_01_tx
+* Corvette-type ship carrying torpedoes under the bow. If not dealt with quickly, these tiny ships can be a massive threat to capital or supercapital ships.
+
+### CAPITALS
+#### Cangacian Assault Frigate
+> p1_cf_assa_01_tx
+* Cangacian frigate-type assault ship equipped with capital mass driver turrets and in later variants plasma bomb launchers. The backbone of a Cangacian raiding party.
+
+#### Cangacian Missile Frigate
+> p1_cf_miss_01_tx
+* Cangacian frigate-type assault ship equipped with missile launcher turrets and in later variants plasma bomb launchers to defend the raiding fleets against enemy strike crafts and corvettes.
+
+### FLAGSHIPS
+#### Cangacian Command Ship
+> p1_cc_comm_01_tx
+* Cangacian supercapital-ship. Serves as the command center of any Cangacian pirate fleet. Does not look intimidating, but the capital mass driver turrets can deal a lot of damage.
+
+### STATIONS
+#### Cangacian Base
+> p1_st_aste_01_tx
+> p1_st_aste_01_t2_pahras
+> p1_st_aste_01_t3_pahras
+* An abandoned asteroid mine, now infested with pirates.
+
+#### Cangacian Outpost
+> p1_st_outp_01
+> p1_st_defendbase_01_tx
+* A space station used by pirates to harass the local area.
+
+### PLATFORMS
+#### Cangacian Defense Platform
+> p1_pf_defe_01_tx
+> p1_pf_defe_01_t2_pahras
+> p1_pf_defe_01_t3_pahras
+* A stationary defense platform equipped with kinetic turrets.
+
+#### Cangacian Missile Platform
+> p1_pf_defe_02_tx
+> p1_pf_defe_02_t2_pahras
+> p1_pf_defe_02_t3_pahras
+* A stationary defense platform equipped with missile launchers.
+
+#### Cangacian Mine
+> p1_pf_mine_01_tx
+* A mine based on Progenitor technology.
+
+### SUPPORT UNITS
+#### Cangacian Resource Controller
+> p1_cu_rcon_01_tx
+* Frigate-type ship for harvesting operations.
