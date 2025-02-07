@@ -1,132 +1,98 @@
-# HWM OUTER MODULES:
+# HWM OUTER MODULES
+
 ## HWM ENGINES
 #### Engine
 > engine_none
 
-#### Basic Explorer Ion Engine
-> engine_hgn_explorer_01_ion_01_t1
+#### Basic Expedition Ion Engine
+Small engine for an expedition flagship ripping off electrons of xenon gas to create a stream of charged particles.
+* engine_hgn_expedition_01_ion_01_t1
+* engine_hgn_expedition_01_t0
 
+
+### EXPLORER ENGINES
+#### Basic Explorer Ion Engine
 Small engine for an explorer flagship ripping off electrons of xenon gas to create a stream of charged particles.
 
-#### Explorer Ion Engine
-> engine_hgn_explorer_01_ion_02_t1
+* engine_hgn_explorer_01_ion_01_t1
+* engine_hgn_explorer_01_t2
 
-Engine for an explorer flagship ripping off electrons of xenon gas to create a stream of charged particles.
-
-#### Enhanced Explorer Ion Engine
-> engine_hgn_explorer_01_ion_03_t1
-
-Enhanced ion engine for an explorer flagship ripping off electrons of xenon gas to create a stream of charged particles.
-
-#### Advanced Explorer Ion Engine
-> engine_hgn_explorer_01_ion_04_t1
-
-Advanced ion engine for an explorer flagship ripping off electrons of xenon gas to create a stream of charged particles.
-
-#### Basic Carrier Ion Engine
-> engine_hgn_carrier_01_ion_01_t1
-
-Basic ion engine for an carrier flagship ripping off electrons of xenon gas to create a stream of charged particles.
-
-#### Carrier Ion Engine
-> engine_hgn_carrier_01_ion_02_t1
-
-Ion engine for an carrier flagship ripping off electrons of xenon gas to create a stream of charged particles.
-
-#### Enhanced Carrier Ion Engine
-> engine_hgn_carrier_01_ion_03_t1
-
-Enhanced ion engine for an carrier flagship ripping off electrons of xenon gas to create a stream of charged particles.
-
-#### Advanced Carrier Ion Engine
-> engine_hgn_carrier_01_ion_04_t1
-
-Advanced ion engine for an carrier flagship ripping off electrons of xenon gas to create a stream of charged particles.
-
-#### Basic Battlecruiser Ion Engine
-> engine_hgn_battlecruiser_01_ion_01_t1
-
-Basic ion engine for an battlecruiser flagship ripping off electrons of xenon gas to create a stream of charged particles.
-
-#### Battlecruiser Ion Engine
-> engine_hgn_battlecruiser_01_ion_02_t1
-
-Engine for a battlecruiser flagship ripping off electrons of xenon gas to create a stream of charged particles.
-
-#### Enhanced Battlecruiser Ion Engine
-> engine_hgn_battlecruiser_01_ion_03_t1
-
-Enhanced ion engine for a battlecruiser flagship ripping off electrons of xenon gas to create a stream of charged particles.
-
-#### Basic Expedition Ion Engine
-> engine_hgn_expedition_01_ion_01_t1
-
-Small engine for an expedition flagship ripping off electrons of xenon gas to create a stream of charged particles.
-
-#### Basic Explorer Ion Engine
-> engine_hgn_explorer_01_t2
-
-Small engine for an explorer flagship ripping off electrons of xenon gas to create a stream of charged particles.
 
 #### Explorer Ion Engine
-> engine_hgn_explorer_02_t2
-
 Engine for an explorer flagship ripping off electrons of xenon gas to create a stream of charged particles.
+* engine_hgn_explorer_01_ion_02_t1
+* engine_hgn_explorer_02_t2
+
 
 #### Enhanced Explorer Ion Engine
-> engine_hgn_explorer_03_t2
-
 Enhanced ion engine for an explorer flagship ripping off electrons of xenon gas to create a stream of charged particles.
 
-#### Advanced Explorer Ion Engine
-> engine_hgn_explorer_04_t2
+* engine_hgn_explorer_01_ion_03_t1
+* engine_hgn_explorer_03_t2
 
+
+#### Advanced Explorer Ion Engine
 Advanced ion engine for an explorer flagship ripping off electrons of xenon gas to create a stream of charged particles.
 
-#### Basic Carrier Ion Engine
-> engine_hgn_carrier_01_t2
+* engine_hgn_explorer_01_ion_04_t1
+* engine_hgn_explorer_04_t2
 
+
+### CARRIER ENGINES
+#### Basic Carrier Ion Engine
 Basic ion engine for an carrier flagship ripping off electrons of xenon gas to create a stream of charged particles.
 
-#### Carrier Ion Engine
-> engine_hgn_carrier_02_t2
+* engine_hgn_carrier_01_ion_01_t1
+* engine_hgn_carrier_01_t2
 
+
+#### Carrier Ion Engine
 Ion engine for an carrier flagship ripping off electrons of xenon gas to create a stream of charged particles.
 
-#### Enhanced Carrier Ion Engine
-> engine_hgn_carrier_03_t2
+* engine_hgn_carrier_01_ion_02_t1
+* engine_hgn_carrier_02_t2
 
+
+#### Enhanced Carrier Ion Engine
 Enhanced ion engine for an carrier flagship ripping off electrons of xenon gas to create a stream of charged particles.
 
-#### Advanced Carrier Ion Engine
-> engine_hgn_carrier_04_t2
+* engine_hgn_carrier_01_ion_03_t1
+* engine_hgn_carrier_03_t2
 
+
+#### Advanced Carrier Ion Engine
 Advanced ion engine for an carrier flagship ripping off electrons of xenon gas to create a stream of charged particles.
 
-#### Basic Battlecruiser Ion Engine
-> engine_hgn_battlecruiser_01_t2
+* engine_hgn_carrier_01_ion_04_t1
+* engine_hgn_carrier_04_t2
 
+
+### BATTLECRUISER ENGINES
+#### Basic Battlecruiser Ion Engine
 Basic ion engine for an battlecruiser flagship ripping off electrons of xenon gas to create a stream of charged particles.
 
-#### Battlecruiser Ion Engine
-> engine_hgn_battlecruiser_02_t2
+* engine_hgn_battlecruiser_01_ion_01_t1
+* engine_hgn_battlecruiser_01_t2
 
+
+#### Battlecruiser Ion Engine
 Engine for a battlecruiser flagship ripping off electrons of xenon gas to create a stream of charged particles.
 
-#### Enhanced Battlecruiser Ion Engine
-> engine_hgn_battlecruiser_03_t2
+* engine_hgn_battlecruiser_01_ion_02_t1
+* engine_hgn_battlecruiser_02_t2
 
+
+#### Enhanced Battlecruiser Ion Engine
 Enhanced ion engine for a battlecruiser flagship ripping off electrons of xenon gas to create a stream of charged particles.
 
-#### Basic Expedition Ion Engine
-> engine_hgn_expedition_01_t0
+* engine_hgn_battlecruiser_01_ion_03_t1
+* engine_hgn_battlecruiser_03_t2
 
-Small engine for an expedition flagship ripping off electrons of xenon gas to create a stream of charged particles.
+
 
 ## HWM HANGARS
 #### Hangar
 > hangar_none
-
 
 
 #### Basic Explorer Hangar
@@ -212,8 +178,6 @@ Advanced hangar for storing many of your squadrons inside of your flagship
 ## HWM SENSORS
 #### Sensor
 > sensor_none
-
-
 
 #### Basic Sensor Array
 > sensor_hgn_s_01_tx
