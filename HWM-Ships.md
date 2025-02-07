@@ -17,6 +17,10 @@
 > hgn_fs_haarsuk_01_t1
 * Explorer ship that is part of the initial battle at the Wiracoda Gate.
 
+#### Jochik's Flagship
+> vgr_cc_batt_01_t3_jochik
+* A modified Tanoch Battlecruiser, suited for Jochik's Flagship.
+
 #### Dominator
 > hgd_fs_kida_01_tx
 * Massive battle cruiser that favors a high amount of weapon slots over hangar capacity and speed, commandeered by Kidara
@@ -606,3 +610,47 @@
 #### Cangacian Resource Controller
 > p1_cu_rcon_01_tx
 * Frigate-type ship for harvesting operations.
+
+## VGR - Vaygr Opona
+### STRIKE CRAFT
+#### Vaygr Scout Squadron
+> vgr_sf_scou_01_tx
+* Neo-Vaygr strike craft-class scout, enhanced with Tanoch technology. Designed for scouting missions due to the large sensor array. Only lightly armed with a small vulcan gun.
+
+#### Vaygr Interceptor Squadron
+> vgr_sf_intc_01_tx
+* Neo-Vaygr strike craft-class interceptor, enhanced with Tanoch technology. Designed for patrol and escort duties. Fields a vulcan gun to hunt and destroy enemy strike crafts and corvettes.
+
+#### Vaygr Lance Fighter Squadron
+> vgr_sf_lanc_01_tx
+* Neo-Vaygr strike craft-class ships, enhanced with Tanoch technology. Fast fingters with a powerful lance pulsar weapon that is devestating against most ships.
+
+#### Vaygr Plasma Bomber Squadron
+> vgr_sf_plbo_01_tx
+* Neo-Vaygr strike craft plasma Bomber, enhanced with Tanoch technology. Fields two large plasma bomb launchers in the side pods to wreak havoc against enemy capital and supercapital ships.
+
+#### Vaygr Missile Corvette Squadron
+> vgr_sc_miss_01_tx
+* Neo-Vaygr Corvette-type ships, enhanced with Tanoch technology. These ships have big missile banks mounted on the side to destroy enemy strike crafts and corvettes.
+
+#### Vaygr Laser Corvette Squadron
+> vgr_sc_lase_01_tx
+* Neo-Vaygr Corvette-type ships, enhanced with Tanoch technology and uses two powerful recoiling laser guns to destroy strike crafts, corvettes and even capital ships.
+
+### CAPITALS
+#### Vaygr Assault Frigate
+> vgr_cf_assa_01_tx
+* Neo-Vaygr Frigate-type ship upgraded with Tanoch technology. Mainstay attack vessel and escort, equipped with capital mass driver turrets.
+
+#### Vaygr Destroyer
+> tan_cd_dest_01_t2_vaygr_temp
+* Neo-generation Vaygr destroyer. Improved with Tanoch technology.
+
+#### Vaygr Destroyer
+> vgr_cd_dest_01_tx
+* A modified Tanoch Destroyer, built for the Vaygr Opona fleet.
+
+### FLAGSHIPS
+#### Vaygr Battlecruiser
+> vgr_cc_batt_01_tx
+* A modified Tanoch Battlecruiser, built for the Vaygr Opona fleet.
