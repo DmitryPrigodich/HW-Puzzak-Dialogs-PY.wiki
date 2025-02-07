@@ -345,3 +345,18 @@
 #### Kiithless Turret Platform
 > hgd_pf_defe_01_tx
 * This stationary platform is equipped with two kinetic turrets and thick armor plating.
+
+
+## YTQ - IYATEQUA FLEET
+### SUPPORT UNITS
+#### Gilded Resource Collector
+> tr1_su_rcol_01_fu_tx
+* Mining ship for collecting resources from asteroids. Utilizes Iyatequa technology that speeds up asteroid mining at the cost of durability.
+
+#### Gilded Short-Term Controller
+> tr1_cu_rcon_01_fu_tx
+* Frigate-type remote collection point for quick harvesting operations. Incorporates Iyatequa designs that prioritize mining speed over storage space.
+
+#### Gilded Long-Term Controller
+> tr1_cu_rcon_02_fu_tx
+* Frigate-type remote collection point for lengthy harvesting operations. Incorporates Iyatequa designs that prioritize storage space over mining speed.
