@@ -21,6 +21,10 @@
 > hgd_fs_kida_01_tx
 * Massive battle cruiser that favors a high amount of weapon slots over hangar capacity and speed, commandeered by Kidara
 
+#### Chocoan's Command Ship
+> yao_cc_comm_01_chocoan_tx
+* Massive supercapital-ship. This heavily armored ship only possess light armament, whoever it never travels alone.
+
 
 ## HGN - Hiigaran Medea Fleet
 ### STRIKE CRAFT
@@ -462,3 +466,69 @@
 #### Large Tanoch Freighter
 > tan_cf_frei_01_tx
 * Large Tanoch frigate-type freighter. Essential for the prospering commerce within the Tanoch sector. Does not have any defensive capabilities.
+
+
+## YAO - Yaot Federation
+### STRIKE CRAFT
+#### Yaot Scout Squadron
+> yao_sf_scou_01_tx
+* Strike craft-type ships. These lightly armed crafts are used for scouting missions ahead of Yaot military engagements.
+
+#### Yaot Pulsar Fighter Squadron
+> yao_sf_pufi_01_tx
+* Strike craft-type ships equipped with internal pulsar weapon systems. Main ship type of the Yaot anti-strike craft forces. Usually deployed to intercept enemy strike crafts and corvettes.
+
+#### Yaot Assault Corvette Squadron
+> yao_sc_assa_01_tx
+* Corvette-type ships equpped with large pulsar weapon system tuned for standard attack missions. Very effective against capital and supercapital ships, but also can defend against other strike crafts or corvettes.
+
+### CAPITALS
+#### Yaot Deep Space Torpedo
+> yao_cf_homi_01_tx
+* Hyperspace-equipped long range strike torpedo. Designed to strike stationary targets. When destroyed creates a huge explosion that can damage nearby ships.
+
+#### Yaot Assault Frigate
+> yao_cf_assa_01_tx
+* Frigate-type ship of the Yaot empire. Armed with forward mounted pulsar beams and equipped with heavy armor plating, this is the backbone of any Yaot fleet.
+
+#### Yaot Destroyer
+> yao_cd_dest_01_tx
+* Destroyer-type ship of the Yaot empire. Equipped with heavy pulsar repeaters as well as ion cannons, this heavily armored ship is one to be careful of.
+
+### FLAGSHIPS
+#### Yaot Command Ship
+> yao_cc_comm_01_tx
+* Massive supercapital-ship. This heavily armored ship only possess light armament, whoever it never travels alone.
+
+#### Yaot Carrier
+> yao_cc_carr_01_tx
+* Supercapital-type carrier of the Yaot military force. Only fields medium armor and light weaponry, but it never travels alone and is usually part of a carrier strike group with several squadrons and frigates.
+
+#### Yaot Battlecruiser
+> yao_cc_batt_01_tx
+* Supercapital-type ship of the Yaot military force. Very heavily armored and equipped with powerful pulsar and ion weaponry, this ship is a force to behold and should be attacked only with good reason.
+
+### PLATFORMS
+#### Yaot Defense Platform
+> yao_pf_defe_01_tx
+* A stationary defense platform by the Yaot armed with a pulsar weapon system. Usually used for sector defense.
+
+### OUTPOSTS
+#### Yaot Outpost
+> yao_st_outp_01
+* A small outpost overseeing a small sector of a system. Only offers a notice board for liaison assignments.
+
+#### Yaot Station
+> yao_st_dock_01 
+> yao_st_defendbase_01_tx
+* Main station of the Yaot federation. Home to thousands of Yaot citizen and a center for federal trade and industry. This station has a liaison office, a shipyard and an officer exchange.
+
+
+### CIVIL SHIPS
+#### Yaot Freighter
+> yao_cf_frei_01_tx
+* Civilian frigate-type freighter. Due to the special mounting system the cargo capacity is nearly unlimited.
+
+#### Yaot Pilgrim Ship
+> yao_cf_frei_01_pilgrim_tx
+* Civilian frigate-type freighter carrying Yaot pilgims.
