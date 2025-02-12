@@ -1,4 +1,5 @@
 # HWM FLEET SCHEMES
+![daniel-graffenberger-hgn-skins-01](https://github.com/user-attachments/assets/26ad497e-4879-4e29-8292-a7c763ab9a4b)
 
 #### Watcher from the Dark
 > c_fleet_000_devskin
