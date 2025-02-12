@@ -1,4 +1,5 @@
 # Event: Amassari Summer 2023
+![WebView_Banner_1920x1080_summer_event2](https://github.com/user-attachments/assets/32dc9f9e-424e-432d-9d43-145168bc6499)
 
 ## Brief Summary
 #### STORY
