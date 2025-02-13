@@ -155,6 +155,7 @@ This scheme is used in Valhalla for their elite units. Their expeditionary force
 `c_fleet_023_huntingeye`
 
 The Hunting Eye is a secretive group in Yaot society. Thought by many to be a cult of strange and zealous astrologers, they are in fact one of the deadliest assassins on hire within the Federation. Their services are contracted on the black market, and there are disturbing rumors of the rituals one undertakes to serve in their order.
+<img width="1077" alt="HWM_Pattern_TheHuntingEye" src="https://github.com/user-attachments/assets/120cec58-f348-48ce-8ad7-c90eef9bcb9e" />
 
 
 ## Sentinel Pact
@@ -189,10 +190,6 @@ This scheme is an approximate recreation of the Iyatequa trader’s main ship li
 
 Deep space crystal mining is a delicate task due to the engineering involved and the volatile, fragile nature of the crystals being collected. This livery was once used by Araraye Corporation, initially the most successful crystal harvesting and processing enterprise within the Yaot Federation. Once the process was perfected, Araraye went out of business.
 <img width="1080" alt="HWM_Pattern_028_DazzleStripe" src="https://github.com/user-attachments/assets/5eecd243-afae-4eed-b940-739ec37223ac" />
-
-## The Hunting Eye
-The Hunting Eye is a secretive group in Yaot society. Thought by many to be a cult of strange and zealous astrologers, they are in fact one of the dealiest assassins on hire within the Federation. Their services are contracted on the black market, and there are disturbing rumors of the rituals one undertakes to serve in their order.
-<img width="1077" alt="HWM_Pattern_TheHuntingEye" src="https://github.com/user-attachments/assets/120cec58-f348-48ce-8ad7-c90eef9bcb9e" />
 
 
 ![Homeworld_Faction_Schemes](https://github.com/user-attachments/assets/fb3fb90d-d719-44fd-b29c-710ef790c5e7)
