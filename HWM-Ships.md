@@ -64,11 +64,11 @@
 #### Interceptor Squadron
 `hgn_sf_intc_01_tx`
 
-<img src="https://github.com/user-attachments/assets/a6f912c9-9e1a-477b-8b47-96f375fa3958" width="200">
-<img src="https://github.com/user-attachments/assets/c22be45b-6233-4645-889f-c6e872f38f70" width="200">
-<img src="https://github.com/user-attachments/assets/0c15f766-e63b-464f-91a1-1f191f3627f3" width="200">
-<img src="https://github.com/user-attachments/assets/b4cb3fe8-bdbb-47ac-af38-36f0229f69a4" width="200">
-<img src="https://github.com/user-attachments/assets/c3841276-464a-408f-beae-c4835ad36707" width="200">
+<img src="https://github.com/user-attachments/assets/a6f912c9-9e1a-477b-8b47-96f375fa3958" width="150">
+<img src="https://github.com/user-attachments/assets/c22be45b-6233-4645-889f-c6e872f38f70" width="150">
+<img src="https://github.com/user-attachments/assets/0c15f766-e63b-464f-91a1-1f191f3627f3" width="150">
+<img src="https://github.com/user-attachments/assets/b4cb3fe8-bdbb-47ac-af38-36f0229f69a4" width="150">
+<img src="https://github.com/user-attachments/assets/c3841276-464a-408f-beae-c4835ad36707" width="150">
 
 * Strike craft-type interceptor ships. Designed to intercept and destroy other strike crafts and corvettes. Equipped with a vulcan weapon for close quarter combat.
 * **T1: Blade MK.33 class** - Strike craft-type interceptor ships. Designed to intercept and destroy other strike crafts and corvettes. Equipped with a vulcan weapon for close quarter combat. Variant of the older Mk31 used in the Homeworld war.
