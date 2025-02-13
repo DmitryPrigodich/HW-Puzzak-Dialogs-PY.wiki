@@ -62,19 +62,20 @@
 ## HGN - Hiigaran Medea
 ### STRIKE CRAFT
 #### Interceptor Squadron
-![ui_3d_item_hgn_interceptor_01](https://github.com/user-attachments/assets/a6f912c9-9e1a-477b-8b47-96f375fa3958)
-![ui_3d_item_hgn_interceptor_02](https://github.com/user-attachments/assets/c22be45b-6233-4645-889f-c6e872f38f70)
-![ui_3d_item_hgn_interceptor_03](https://github.com/user-attachments/assets/0c15f766-e63b-464f-91a1-1f191f3627f3)
-![ui_3d_item_hgn_interceptor_04](https://github.com/user-attachments/assets/b4cb3fe8-bdbb-47ac-af38-36f0229f69a4)
-![ui_3d_item_hgn_interceptor_05](https://github.com/user-attachments/assets/c3841276-464a-408f-beae-c4835ad36707)
-> hgn_sf_intc_01_tx
-* Strike craft-type interceptor ships. Designed to intercept and destroy other strike crafts and corvettes. Equipped with a vulcan weapon for close quarter combat.
-* t1: Blade MK.33 class - Strike craft-type interceptor ships. Designed to intercept and destroy other strike crafts and corvettes. Equipped with a vulcan weapon for close quarter combat. Variant of the older Mk31 used in the Homeworld war.
+`hgn_sf_intc_01_tx`
 
-* t2: Blade Mk.33A class - Strike craft-type interceptor ships. Designed to intercept and destroy other strike crafts and corvettes. Equipped with a vulcan weapon for close quarter combat. Slightly upgraded variant with alloys from the Nimbus galaxy.
-* t3: Blade MK.33X class - Strike craft-type interceptor ships. Designed to intercept and destroy other strike crafts and corvettes. Equipped with a vulcan weapon for close quarter combat. Improved version with better targeting system acquired from the Tanoch and Yaot.
-* t4: Saber Mk.1 class - Strike craft-type interceptor ships. Designed to intercept and destroy other strike crafts and corvettes. Equipped with a vulcan weapon for close quarter combat. New design native to the Nimbus Hiigarans. Utilizes technical advancements from other Nimbus ships.
-* t5: Saber MK.1A class - Strike craft-type interceptor ships. Designed to intercept and destroy other strike crafts and corvettes. Equipped with a vulcan weapon for close quarter combat. Iteration of the Mk.1 Saber with better targeting and avionics system based on Progenitor technology.
+<img src="https://github.com/user-attachments/assets/a6f912c9-9e1a-477b-8b47-96f375fa3958" width="200">
+<img src="https://github.com/user-attachments/assets/c22be45b-6233-4645-889f-c6e872f38f70" width="200">
+<img src="https://github.com/user-attachments/assets/0c15f766-e63b-464f-91a1-1f191f3627f3" width="200">
+<img src="https://github.com/user-attachments/assets/b4cb3fe8-bdbb-47ac-af38-36f0229f69a4" width="200">
+<img src="https://github.com/user-attachments/assets/c3841276-464a-408f-beae-c4835ad36707" width="200">
+
+* Strike craft-type interceptor ships. Designed to intercept and destroy other strike crafts and corvettes. Equipped with a vulcan weapon for close quarter combat.
+* **T1: Blade MK.33 class** - Strike craft-type interceptor ships. Designed to intercept and destroy other strike crafts and corvettes. Equipped with a vulcan weapon for close quarter combat. Variant of the older Mk31 used in the Homeworld war.
+* **T2: Blade Mk.33A class** - Strike craft-type interceptor ships. Designed to intercept and destroy other strike crafts and corvettes. Equipped with a vulcan weapon for close quarter combat. Slightly upgraded variant with alloys from the Nimbus galaxy.
+* **T3: Blade MK.33X class** - Strike craft-type interceptor ships. Designed to intercept and destroy other strike crafts and corvettes. Equipped with a vulcan weapon for close quarter combat. Improved version with better targeting system acquired from the Tanoch and Yaot.
+* **T4: Saber Mk.1 class** - Strike craft-type interceptor ships. Designed to intercept and destroy other strike crafts and corvettes. Equipped with a vulcan weapon for close quarter combat. New design native to the Nimbus Hiigarans. Utilizes technical advancements from other Nimbus ships.
+* **T5: Saber MK.1A class** - Strike craft-type interceptor ships. Designed to intercept and destroy other strike crafts and corvettes. Equipped with a vulcan weapon for close quarter combat. Iteration of the Mk.1 Saber with better targeting and avionics system based on Progenitor technology.
 
 #### Plasma Bomber Squadron
 > hgn_sf_plbo_01_tx
