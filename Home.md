@@ -15,4 +15,4 @@ Welcome to the HWM Scenarios!
 * [HWM Names](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/HWM-Names)
 * [HWM Hints](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/HWM-Hints)
 * [HWM Glossary](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/HWM-Glossary)
-* [HWM The Sarassian Wars](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/The-Sarassian-Wars)
+  * [HWM The Sarassian Wars](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/The-Sarassian-Wars)
