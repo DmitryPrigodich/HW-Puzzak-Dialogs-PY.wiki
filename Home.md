@@ -11,8 +11,9 @@ Welcome to the HWM Scenarios!
   * [Yaot Spring 2024](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/Event:-2024-Spring-Yaot)
 * [STRIKE MISSIONS](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/Strike-Missions-Quests)
 
-* [Nimbus Star Systems](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/Nimbus-Star-Systems)
-* [HWM Names](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/HWM-Names)
-* [HWM Hints](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/HWM-Hints)
-* [HWM Glossary](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/HWM-Glossary)
-  * [HWM The Sarassian Wars](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/The-Sarassian-Wars)
+* DATA
+  * [Nimbus Star Systems](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/Nimbus-Star-Systems)
+  * [HWM Names](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/HWM-Names)
+  * [HWM Hints](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/HWM-Hints)
+  * [HWM Glossary](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/HWM-Glossary)
+    * [HWM The Sarassian Wars](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/The-Sarassian-Wars)
