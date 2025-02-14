@@ -10,6 +10,7 @@ Welcome to the HWM Scenarios!
     * [Halloween 2023](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/Event:-2023-Halloween)
     * [Tanoch Winter 2023](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/Event:-2023-Winter-Tanoch)
     * [Yaot Spring 2024](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/Event:-2024-Spring-Yaot)
+    * [Nightmare Stories](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/HWM-NIGHTMARES-EVENTS)
   * [STRIKE MISSIONS](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/Strike-Missions-Quests)
 
 * DATA
