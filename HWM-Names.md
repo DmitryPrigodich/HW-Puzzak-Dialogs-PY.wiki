@@ -21,6 +21,7 @@
   * Shasau
   * Thant
   * Vareng (X)
+* Davochi (Edowana, eliminated by Tanoch)
 
 # **HIIGARAN MEDEA**
 ### Characters
