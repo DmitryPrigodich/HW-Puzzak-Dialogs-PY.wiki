@@ -17,6 +17,18 @@
 > hgn_fs_haarsuk_01_t1
 * Explorer ship that is part of the initial battle at the Wiracoda Gate.
 
+#### Seeker Tiirshak
+> hgn_fs_seek_01_t2
+* Has greater sensor & system scanning capabilities. Launched 9629 as one of the first Explorer ships, Hull No. 7 was selected for greater exploration beyond the Progenitor Gates. This ship was a valuable asset for the Expedition to the Lost Coast.
+
+#### Seeker Nomad
+> hgn_fs_seek_01_t3
+* Has greater sensor & system scanning capabilities. The Nomad was one of the first four Tiir class Explorers to be produced at Nimbus. Shortly after she was completed she was procured for special assignments and fitted with an advanced sensor array suite procured from the Iyatequa. She now serves on long-range deployments operating far from charted territory. It is rumored she is searching for the Somtaaw flagship Gaal-Ten, now missing for two years on a classified assignment.
+
+##### Repair Ship Mohaava
+> hgn_fs_heal_01_t2
+* As an older Explorer model, the Mohaava was retrofitted with improved energy generation to power the new repairing facilities. Mohaava has three hard mounted repair turrets that offer improved repairing power. Served during Operation Sonasaad in the Withering Gulf.
+
 #### Meropis Station
 > tr1_st_outp_01_merop
 * A small station functioning as a transmission node for FTL transmissions.
@@ -209,18 +221,6 @@
 * t3: Tiir Class - Can mount two medium and four small weapons. Entirely designed in the Nimbus galaxy with learnings from years of exploration. One of the most capable exploration ships and exceeded all expectations in ship trials.
 * t4: Oracle Class - Can mount four medium and two small weapons. With learnings from Progenitor, Yaot and Tanoch, this Explorer class is one of the most advanced ships in the Nimbus galaxy, incorporating new technology wherever possible.
 * t5: Dominion Class - Can mount four medium and two small weapons. One of the largest vessels constructed in Nimbus, this is the most capable starship designed by the Hiigarans in this galaxy. Built for long-distance first contact missions.
-
-##### Seeker Tiirshak
-> hgn_fs_seek_01_t2
-* Has greater sensor & system scanning capabilities. Launched 9629 as one of the first Explorer ships, Hull No. 7 was selected for greater exploration beyond the Progenitor Gates. This ship was a valuable asset for the Expedition to the Lost Coast.
-
-##### Seeker Nomad
-> hgn_fs_seek_01_t3
-* Has greater sensor & system scanning capabilities. The Nomad was one of the first four Tiir class Explorers to be produced at Nimbus. Shortly after she was completed she was procured for special assignments and fitted with an advanced sensor array suite procured from the Iyatequa. She now serves on long-range deployments operating far from charted territory. It is rumored she is searching for the Somtaaw flagship Gaal-Ten, now missing for two years on a classified assignment.
-
-##### Repair Ship Mohaava
-> hgn_fs_heal_01_t2
-* As an older Explorer model, the Mohaava was retrofitted with improved energy generation to power the new repairing facilities. Mohaava has three hard mounted repair turrets that offer improved repairing power. Served during Operation Sonasaad in the Withering Gulf.
 
 #### Carrier
 > hgn_fs_carr_01_tx
