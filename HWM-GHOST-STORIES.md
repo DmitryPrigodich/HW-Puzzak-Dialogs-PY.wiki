@@ -11,7 +11,7 @@ His deals are fantastic on the surface- promising riches and wealth to those who
 ## THE GOLD FLEET
 ![the_gold_fleet](https://github.com/user-attachments/assets/9f54113f-03b5-46c2-a862-5a027177e32f)
 
-There is a legend among the Tanoch from the old days of conquest, about the Golden fleet and the Emperor of the time: Altozac the radiant. It is said that before he bombarded Taldonac VI, the wizard-king of that world put a curse on Altozac and his fleet. After the surface of Taldonac was turned to molten glass, the gold fleet jumped to hyperspace and never returned home.
+There is a legend among the Tanoch from the old days of conquest, about the Golden fleet and the Emperor of the time: Altozac the Radiant. It is said that before he bombarded Taldonac VI, the wizard-king of that world put a curse on Altozac and his fleet. After the surface of Taldonac was turned to molten glass, the gold fleet jumped to hyperspace and never returned home.
 
 Sightings of the gold fleet have been reported through the millennia, mostly from a distance. They never respond to hails and they don’t always appear on sensors, but they are reported as always moving towards Tanochet broadcasting strange signals. Attempts have been made to discern the fleet’s fate, but no concrete evidence has ever been found. The only thing that remains of the Gold Fleet are rumors and sightings across Tanoch space.
 
@@ -21,7 +21,7 @@ Sightings of the gold fleet have been reported through the millennia, mostly fro
 
 There are sightings around the Empty Quarter and into Tanoch space of a large vessel of unknown design, about the size of a destroyer. It shows signs of damage from a space battle long ago, with the cargo bays breached and the fuel bays long emptied. Boarding the ship reveals the presence of the long-dead crew, a sealed compartment impervious to all attempts to breach it, and a low-level energy signature of indeterminate location. The logs are too jumbled to read clearly, but it can be learned the ship’s name is the Israfil, it was bound for a planet called Erarat with a cargo of Raw materials some one million years ago.
 
-There are hundreds of encounters with this ship but never in the same place- sometimes many thousands of light years from its last reported location. Crews attempting to salvage the ship often report odd and unsettling occurrences ultimately driving them from the derelict. The ship has claimed the lives of over forty salvagers who have vanished when exploring the ship.
+There are hundreds of encounters with this ship but never in the same place - sometimes many thousands of light years from its last reported location. Crews attempting to salvage the ship often report odd and unsettling occurrences ultimately driving them from the derelict. The ship has claimed the lives of over forty salvagers who have vanished when exploring the ship.
 
 
 ## WHISPER PEARLS
