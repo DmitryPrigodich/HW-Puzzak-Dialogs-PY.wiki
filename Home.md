@@ -27,3 +27,7 @@ Welcome to the HWM Scenarios!
   * [HWM Fleet Schemes](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/HWM-Fleet-Schemes)
   * [HWM Outer Modules](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/HWM-Carrier-Outer-Modules)
   * [HWM Inner Modules](https://github.com/DmitryPrigodich/HW-Puzzak-Dialogs-PY/wiki/HWM-Carrier-Inner-Modules)
+
+
+ЛИЧНЫЕ СТАТЬИ
+ * [[HOMEWORLD: НАЗВАНИЯ КОРАБЛЕЙ]]
