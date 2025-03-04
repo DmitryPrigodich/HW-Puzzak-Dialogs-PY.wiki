@@ -7,6 +7,7 @@
 ### HW1
 * **Khar-Toba** / **Кхар-Тоба** - корабль Изгнанников, найденный на Кхараке
 * **Khar-Selim** / **Кхар-Селим** - корабль кхаракидов с досветовыми движками, не переживший встречу с инопланетянами
+* 
 
 ### HWC
 * **Clee-San** / **Клии-Сан** - Научный фрегат Сомтаау
@@ -22,7 +23,27 @@
 * **Gren-Shto / Грен-Што** - один из новых кораблей Храал из апокрифов про Лиир-Хра
 * **Steelweaver / Плетущий Сталь** - один из новых кораблей Храал из апокрифов про Лиир-Хра
 
+
+* **Naggarok / Наггарок** - заражённый корабль из соседней галактики
+
+### HW2
+* Pride of Hiigara - головной корабль Хиигарянского Флота
+
 ### HWDOK
+Ifriit Naabal - Northern Coalition Nabaal heavy carrier
+Sakala - Northern Coalition Siidim desert carrier
+Kapisi - Northern Coalition S'jet desert carrier
+Akalon - Northern Coalition desert carrier
+Fiiskire - Northern Coalition desert carrier
+Amida - Northern Coalition desert carrier
+
+
+Ashinta - Gaalsien desert carrier
+Ashoka - Gaalsien desert carrier
+Renza - Gaalsien desert carrier
+K'Had Retribution - Elite Gaalsien desert carrier
+K'Had Sunder - Elite Gaalsien desert carrier
+"Satuuk Conquers" - Gaalsien flagship, desert super-carrier, led by K'had Sajuuk
 
 ### HWR
 * **Sadaar / Садаар** - космолёт Лиир-Хра, совершивший первый полёт в 1106 году по КЛИ
