@@ -22,20 +22,36 @@
   * Thant
   * Vareng (X)
 * Davochi (Edowana, eliminated by Tanoch)
+* Aialu (eliminated by Tanoch)
+
 
 # **HIIGARAN MEDEA**
 ### Characters
 ##### Soban
+* Vashti Soban
 * Hector Soban
 * Jassiah Soban
 * Micah Soban
 * Taliah Soban
 * Thaed Soban
 
+##### S'jet
+* Joshua S'jet
+* Gideon S'jet
+* Kamara S'jet
+* Enoch S'jet
+* Baaekh S’jet
+
+##### Naabal
+* Joanna Naabal
+* Ahab Naabal
+* Ben Naabal
+
 ##### Manaan
 * Agnes Manaan
 * Eshim Maanan
 * Mahel Manaan
+* Sirocco Manaan
 
 ##### Paktu
 * Kenan Paktu
@@ -46,11 +62,7 @@
 * Arkon Somtaaw
 * Bela Somtaaw
 * Makhaab Somtaaw
-
-##### S'jet
-* Joshua S'jet
-* Gideon S'jet
-* Kamara S'jet
+* Hyeaa Somtaaw
 
 ##### Kaalel
 * Adrian Kaalel
@@ -65,13 +77,14 @@
 * Mehemit Matara
 
 ##### Others
-* Ben Naabal
 * Ada Hraal
 * Elise LiirHra
 * Eve Sagald
+* Kidara Sasan
+* Marie Thassan
 
 ### **Female Names:**
-Kidara, Vashti, Joanna, Kamara, Bela, Esentra, Amaala, Agnes, Elise, Jassiah, Baaekh
+Kidara, Vashti, Joanna, Kamara, Bela, Esentra, Amaala, Agnes, Elise, Jassiah
 
 Aadah, Aalma, Aarava, Aaya, Ada, Adarah, Adiel, Adina, Agaam, Ahuuva, Amna, Amunaa, Anna, Annat, Ataal, Atarah, Atarai, Avia, Avigar, Avinoaam, Avisag, Avisal, Avitaal, Ayaala, Ayelet, Baareket, Batel, Berenice, Beth, Bethanna, Bethula, Bethulia, Bosmaat, Cadence, Carmel, Chava, Cryssal, Daafna, Daana, Daanit, Damaria, Damaris, Deborah, Dellah, Diiklah, Dinah, Dinatalyah, Dvura, Edna, Einaav, Eliana, Eliinor, Elisag, Elisheva, Elizabeth, Elizah, Emuna, Ephinah, Ephraath, Esthel, Esther, Eve, Gaaya, Gadya, Gefen, Geula, Haada, Hadar, Hadarah, Hadasah, Hagar, Hagayil, Hannah, Hannat, Hefziba, Heraara, Hiila, Hodaya, Huldah, Ilaana, Inbal, Iris, Iscah, Izaabel, Jemma, Jerusha, Judith, Julia, Julizaa, Juun, Kariin, Karmiya, Keren, Keturah, Leah, Levana, Leviaa, Liian, Liiat, Liihi, Liila, Liinor, Liinoy, Liital, Liiza, Liora, Liya, Lydia, Maargalit, Mahlah, Martha, Matara, Meiraa, Meraav, Merai, Meredeith, Merisheva, Merusheva, Meshii, Michal, Mikha, Miklah, Mirah, Miriam, Mirit, Miriya, Miriyah, Myra, Naamah, Naomi, Naomit, Narine, Nediva, Niili, Noa, Noamaan, Noya, Opaal, Ophira, Ophrael, Ophrah, Orpaaz, Ortaal, Osnaat, Peninnah, Persis, Raakefet, Raavit, Rachel, Refaela, Renaana, Reuut, Rinaat, Rinah, Rivqah, Ruhama, Ruuth, Saarai, Saphinah, Saphraah, Sapphira, Sarine, Shaan, Shaani, Shaaron, Shalhevet, Sheeba, Sheraav, Sherai, Shifra, Shiir, Shimrit, Shlomit, Shovaal, Shulammite, Shulizaah, Shushanna, Shusheva, Smadaar, Staav, Taliah, Tamaaris, Tamar, Tehila, Tikva, Tirzabeth, Tirzah, Tuvaal, Tziphinna, Tzlil, Tzphira, Tzvia, Vaashti, Vered, Yaael, Yaamit, Yaana, Yaarah, Yaaria, Yafit, Yakira, Yehudiya, Yemima, Yeredith, Yerenice, Yohebed, Yonaat, Yoniit, Zaara, Zarata, Zehaava, Zemira, Zillah, Zipporah
 
