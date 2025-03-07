@@ -27,7 +27,7 @@
 * **Naggarok / Наггарок** - заражённый корабль из соседней галактики
 
 ### HW2
-* Pride of Hiigara - головной корабль Хиигарянского Флота
+* **Pride of Hiigara / Гордость Хиигары** - головной корабль Хиигарянского Флота
 
 ### HWDOK
 Ifriit Naabal - Northern Coalition Nabaal heavy carrier
