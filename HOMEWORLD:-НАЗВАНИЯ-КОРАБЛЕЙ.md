@@ -31,20 +31,20 @@
 
 ### HWDOK
 ##### Коалиция
-* **Ifriit Naabal** - Northern Coalition Nabaal heavy carrier
-* **Sakala** - Northern Coalition Siidim desert carrier
-* **Kapisi** - Northern Coalition S'jet desert carrier
-* **Akalon** - Northern Coalition desert carrier
-* **Fiiskire** - Northern Coalition desert carrier
-* **Amida** - Northern Coalition desert carrier
+* **Ifriit Naabal / Ифриит Наабал** - Northern Coalition Nabaal heavy carrier
+* **Sakala / Сакала** - Northern Coalition Siidim desert carrier
+* **Kapisi / Каписи** - Northern Coalition S'jet desert carrier
+* **Akalon / Акалон** - Northern Coalition desert carrier
+* **Fiiskire / Фиискире** - Northern Coalition desert carrier
+* **Amida / Амида** - Northern Coalition desert carrier
 
 ##### Гаалсиен
-* **Ashinta** - Gaalsien desert carrier
-* **Ashoka** - Gaalsien desert carrier
-* **Renza** - Gaalsien desert carrier
-* **K'Had Retribution** - Elite Gaalsien desert carrier
-* **K'Had Sunder** - Elite Gaalsien desert carrier
-* **"Satuuk Conquers"** - Gaalsien flagship, desert super-carrier, led by K'had Sajuuk
+* **Ashinta / Ашинта** - Gaalsien desert carrier
+* **Ashoka / Ашока** - Gaalsien desert carrier
+* **Renza / Ренза** - Gaalsien desert carrier
+* **K'Had Retribution / ** - Elite Gaalsien desert carrier
+* **K'Had Sunder / ** - Elite Gaalsien desert carrier
+* **Satuuk Conquers / Саджжук Захватывает** - Gaalsien flagship, desert super-carrier, led by K'had Sajuuk
 
 ### HWR
 * **Sadaar / Садаар** - космолёт Лиир-Хра, совершивший первый полёт в 1106 году по КЛИ
