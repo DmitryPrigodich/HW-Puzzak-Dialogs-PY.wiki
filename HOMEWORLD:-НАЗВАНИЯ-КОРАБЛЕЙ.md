@@ -30,20 +30,20 @@
 * **Pride of Hiigara / Гордость Хиигары** - головной корабль Хиигарянского Флота
 
 ### HWDOK
-Ifriit Naabal - Northern Coalition Nabaal heavy carrier
-Sakala - Northern Coalition Siidim desert carrier
-Kapisi - Northern Coalition S'jet desert carrier
-Akalon - Northern Coalition desert carrier
-Fiiskire - Northern Coalition desert carrier
-Amida - Northern Coalition desert carrier
+* **Ifriit Naabal** - Northern Coalition Nabaal heavy carrier
+* **Sakala** - Northern Coalition Siidim desert carrier
+* **Kapisi** - Northern Coalition S'jet desert carrier
+* **Akalon** - Northern Coalition desert carrier
+* **Fiiskire** - Northern Coalition desert carrier
+* **Amida** - Northern Coalition desert carrier
 
 
-Ashinta - Gaalsien desert carrier
-Ashoka - Gaalsien desert carrier
-Renza - Gaalsien desert carrier
-K'Had Retribution - Elite Gaalsien desert carrier
-K'Had Sunder - Elite Gaalsien desert carrier
-"Satuuk Conquers" - Gaalsien flagship, desert super-carrier, led by K'had Sajuuk
+* **Ashinta** - Gaalsien desert carrier
+* **Ashoka** - Gaalsien desert carrier
+* **Renza** - Gaalsien desert carrier
+* **K'Had Retribution** - Elite Gaalsien desert carrier
+* **K'Had Sunder** - Elite Gaalsien desert carrier
+* **"Satuuk Conquers"** - Gaalsien flagship, desert super-carrier, led by K'had Sajuuk
 
 ### HWR
 * **Sadaar / Садаар** - космолёт Лиир-Хра, совершивший первый полёт в 1106 году по КЛИ
