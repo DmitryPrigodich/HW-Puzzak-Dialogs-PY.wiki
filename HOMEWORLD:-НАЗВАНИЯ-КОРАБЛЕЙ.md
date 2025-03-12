@@ -30,6 +30,7 @@
 * **Pride of Hiigara / Гордость Хиигары** - головной корабль Хиигарянского Флота
 
 ### HWDOK
+##### Коалиция
 * **Ifriit Naabal** - Northern Coalition Nabaal heavy carrier
 * **Sakala** - Northern Coalition Siidim desert carrier
 * **Kapisi** - Northern Coalition S'jet desert carrier
@@ -37,7 +38,7 @@
 * **Fiiskire** - Northern Coalition desert carrier
 * **Amida** - Northern Coalition desert carrier
 
-
+##### Гаалсиен
 * **Ashinta** - Gaalsien desert carrier
 * **Ashoka** - Gaalsien desert carrier
 * **Renza** - Gaalsien desert carrier
