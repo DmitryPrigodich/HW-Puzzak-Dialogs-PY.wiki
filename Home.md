@@ -31,3 +31,5 @@ Welcome to the HWM Scenarios!
 
 ЛИЧНЫЕ СТАТЬИ
  * [[HOMEWORLD: НАЗВАНИЯ КОРАБЛЕЙ]]
+ * [[HWM: Notes]]
+ * [[HWVR: Notes]]
