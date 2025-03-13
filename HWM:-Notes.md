@@ -1,4 +1,7 @@
 # IYATEQUA
+
+***
+
 * **SkyDaGuy:** <br> be a shame if a heavily armed fleet goes for revenge
 * **Norsehound:** <br> That's why the Iyatequa have super fast instant jump hyperdrives that are impossible to interdict. They'll even strand customers mid-sale by jumping. Anyone shopping inside is trapped and taken for a ride. The game gives them space stations, which wasn't worked into the concept, but they'll probably ditch the base and leave everyone to their fates. Then later blackmailed assassins kill their families while they're deployed.
 * **SkyDaGuy:** <br> be a shame if someone planted a nuke inside
@@ -14,8 +17,10 @@ They just keep up selling you and demeaning what you have.
 * **Norsehound:** <br> Probably, if you really want one, they can tell you how to get it. They'd also try side-selling you stuff that's also deadly but not as big. Hyper viruses, remote weapons, chained progenitor killer drones... You name it. So long as they are steering your attention and your wallet, you're under their power. And even if you back out, nobody else can offer what the Iyatequa can.
 * **SkyDaGuy:** <br> The technology level of the ruined Progenitor, but no space conquest. All you got to do is destroy the local star and force them to rely on your own artificial sun. Being the only supplier to all of their infrastructure = total domination. And for some reason I feel like destroying a sun is super easy in HW universe.
 * **Norsehound:** <br> Military conquest is wasteful and destructive. They've won if they are the only supplier of some critical part of your infrastructure. That's how the Iyatequa keep their power, by being super evil Amazon.
+***
 
-# TANOCH 
+# TANOCH
+***
 * **Norsehound:** <br> Only reason the Iyatequa aren't dominating the Tanoch is because the Tanoch citizenry is 1. Dominated by the Temple guardian elites, who know better and 2. They are not technologically savvy enough to seek out the kinds of enticements the Iyatequa use to hook their victims. Present a Tanoch citizen with a progenitor artifact and they will venerate it as a product of the Makers, but will never seek to find out what it does. They've been sort of diluted to think advanced technology is magic, and only those who serve the temples understand it. Meanwhile, temple fleet ships are armed with advanced tech and other gear they've looted from the progenitor sites they protect.
 * **Kkharak:** <br> They hate technological innovation, according to their bio.
 * **Norsehound:** <br> Less hate and more their religion discouraged the proliferation of technology. At least as I recall, I forget what I wrote precisely. Yeah, religion telling them not to trust technology. It's elaborating out of one idea from their original, original pitch where they know what advanced technology is, but chose not to use it. So I elaborated that idea into its present form.
@@ -36,8 +41,9 @@ They just keep up selling you and demeaning what you have.
 <br> The Yaot actually appreciate the Hiigarans' understanding of progenitor objects, but that doesn't come up until the lost last three missions.
 * **Wedgetail:** <br> A ruling strata that has a vague idea of what things do and why but in order to retain individual power they secret that knowledge at the cost of causing thier entire society to lose the ability to innovate _technologically_. (in some species cases they never developed the ability to begin with).
 * **Norsehound:** <br> Similar... The organized religion of the Tanoch don't officially rule, but it's been a thing over time that they've eroded the nation's desire for technological innovation over a long period through influencing the culture. I imagined the theocracy always had "_a seat at the table_" of Tanoch Rule, but this is a period where the theocracy is close to completely choking the government. Itaca Taot suspected of assassinating King Tanzoat to install his easily manipulated son is a power move. The only one to possibly oppose this is the (_sadly offscreen_) military leader Yaquica Yarem, but she can't prove anything and a military coup wouldn't look good to the people without cause.
-
+***
 # Progenitors
+***
 ![image](https://github.com/user-attachments/assets/5d40a9a5-e624-4930-8a80-2df7b2b854b4)
 
 * **Norsehound:** <br> The Observer is one of the rare ships I did the concept work for. Talros might have done a pass to clean it up, and the game files seem to call the model temporary. But I wanted to stick close to progenitor craft design of that scale and function, so the parallels are similar. Keeper capability but with exaggerated observation capabilities.
@@ -53,3 +59,5 @@ It's strictly Nimbus, to the degree that Hiigaran/Medea intelligence is concerne
 * **Norsehound:** <br> 
 Star Totek, which this orbits, is an artificial Star and the Tanoch don't realize it. It's a major power source for progenitor objects.
 <br> Power transmission array, Jochik was caught looting one of the fuses out of it.
+
+***
