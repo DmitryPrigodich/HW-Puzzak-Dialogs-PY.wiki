@@ -36,3 +36,20 @@ They just keep up selling you and demeaning what you have.
 <br> The Yaot actually appreciate the Hiigarans' understanding of progenitor objects, but that doesn't come up until the lost last three missions.
 * **Wedgetail:** <br> A ruling strata that has a vague idea of what things do and why but in order to retain individual power they secret that knowledge at the cost of causing thier entire society to lose the ability to innovate _technologically_. (in some species cases they never developed the ability to begin with).
 * **Norsehound:** <br> Similar... The organized religion of the Tanoch don't officially rule, but it's been a thing over time that they've eroded the nation's desire for technological innovation over a long period through influencing the culture. I imagined the theocracy always had "_a seat at the table_" of Tanoch Rule, but this is a period where the theocracy is close to completely choking the government. Itaca Taot suspected of assassinating King Tanzoat to install his easily manipulated son is a power move. The only one to possibly oppose this is the (_sadly offscreen_) military leader Yaquica Yarem, but she can't prove anything and a military coup wouldn't look good to the people without cause.
+
+# Progenitors
+![image](https://github.com/user-attachments/assets/5d40a9a5-e624-4930-8a80-2df7b2b854b4)
+
+* **Norsehound:** <br> The Observer is one of the rare ships I did the concept work for. Talros might have done a pass to clean it up, and the game files seem to call the model temporary. But I wanted to stick close to progenitor craft design of that scale and function, so the parallels are similar. Keeper capability but with exaggerated observation capabilities.
+It's strictly Nimbus, to the degree that Hiigaran/Medea intelligence is concerned that there is no recollection of the craft or anything like it in recovered progenitor archives. It may have originated after the fall, and that could mean a lot of things. So either the galaxies and progenitor designs are different between them, there's some force of the progenitors still innovating and making, both, or something else entirely.
+* **Kkharak:** <br> Considering there’s a “black” named progenitor roaming that seems to overpower other prog artifacts seems like an internal divide happened.
+* **Norsehound:** <br> It malfunctioned or was working off some ancient order with no countermand. Not clear. But it's the only indicator of what went on back then.
+* **Kkharak:** <br> Despite it being non-hostile towards the Hiigarans and not really meeting them directly until Nimbus, it recognizes their intentions and directly tells them where to go next.
+[23:19]Norsehound: There's an intelligence behind it, and it's the only time a Progenitor device speaks to the Hiigarans. But I think I wrote someplace that the Observer is nothing but a sensor and transmitter - the cognitive processor is no larger than a keeper's, I think. So it's more of a remote appendage for a larger object. What that is, is unknown. 
+<br> _(there would have been a more conclusive piece of info regarding the Observer's purpose had the original campaign been completed)_
+
+![image](https://github.com/user-attachments/assets/53533471-b57d-44d0-b742-f7e57972efb2)
+
+* **Norsehound:** <br> 
+Star Totek, which this orbits, is an artificial Star and the Tanoch don't realize it. It's a major power source for progenitor objects.
+<br> Power transmission array, Jochik was caught looting one of the fuses out of it.
