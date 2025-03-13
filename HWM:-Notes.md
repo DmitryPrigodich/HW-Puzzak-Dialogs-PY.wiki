@@ -1,0 +1,3 @@
+# IYATEQUA
+* **SkyDaGuy:** <br> be a shame if a heavily armed fleet goes for revenge
+* **Norsehound:** <br> That's why the Iyatequa have super fast instant jump hyperdrives that are impossible to interdict. They'll even strand customers mid-sale by jumping. Anyone shopping inside is trapped and taken for a ride. The game gives them space stations, which wasn't worked into the concept, but they'll probably ditch the base and leave everyone to their fates. Then later blackmailed assassins kill their families while they're deployed.
