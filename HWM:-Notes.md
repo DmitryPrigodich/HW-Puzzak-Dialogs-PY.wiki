@@ -51,7 +51,7 @@ It's strictly Nimbus, to the degree that Hiigaran/Medea intelligence is concerne
 * **Kkharak:** <br> Considering there’s a “black” named progenitor roaming that seems to overpower other prog artifacts seems like an internal divide happened.
 * **Norsehound:** <br> It malfunctioned or was working off some ancient order with no countermand. Not clear. But it's the only indicator of what went on back then.
 * **Kkharak:** <br> Despite it being non-hostile towards the Hiigarans and not really meeting them directly until Nimbus, it recognizes their intentions and directly tells them where to go next.
-[23:19]Norsehound: There's an intelligence behind it, and it's the only time a Progenitor device speaks to the Hiigarans. But I think I wrote someplace that the Observer is nothing but a sensor and transmitter - the cognitive processor is no larger than a keeper's, I think. So it's more of a remote appendage for a larger object. What that is, is unknown. 
+* **Norsehound:** <br> There's an intelligence behind it, and it's the only time a Progenitor device speaks to the Hiigarans. But I think I wrote someplace that the Observer is nothing but a sensor and transmitter - the cognitive processor is no larger than a keeper's, I think. So it's more of a remote appendage for a larger object. What that is, is unknown. 
 <br> _(there would have been a more conclusive piece of info regarding the Observer's purpose had the original campaign been completed)_
 
 ![image](https://github.com/user-attachments/assets/53533471-b57d-44d0-b742-f7e57972efb2)
