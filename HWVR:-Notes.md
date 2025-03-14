@@ -1,6 +1,6 @@
 # Homeworld Vast Reaches
 
-## Team
+## FarBridge Team
 * Engineering Leads - Damon Chandler, Adam Leslie
 * Design Lead - Albert Chen
 * Art Lead - Sandra Lanz
