@@ -1,3 +1,12 @@
+# HWM MAIN PLOT
+* **Norsehound:** <br>
+I do have thoughts on what the "main plot" could look like and where it could pick up after HWM ended. Joanna essentially gets promoted to become the commander of the expedition, and a few of the named characters that players were given could become major characters. I'd be looking forward to writing Ekekko the most though- imagine a cross between Hondo and Han from Star Wars, and you have Ekekko. Smooth-talking snarker.
+<br>
+Thing is as I filled out the cast list, everyone turned out to be some manner of grim asshole. The sisters are kind of terse, the brothers are terrible, the only somewhat happy people I made in the cast are Ekekko and the Nimbus' Base commander. So if I write something I'll have to navigate all of that.
+<br>
+Joanna was supposed to be our version of the Rachel/Karan stereotype, so another thing I would need to do is find a way to distinguish her while staying far the hell away from HW3's solution of "distinguished characters".
+
+
 # IYATEQUA
 
 ***
@@ -61,3 +70,24 @@ Star Totek, which this orbits, is an artificial Star and the Tanoch don't realiz
 <br> Power transmission array, Jochik was caught looting one of the fuses out of it.
 
 ***
+
+![image](https://github.com/user-attachments/assets/1c7c08e9-d132-48b3-93a8-560e90175e80)
+* **Norsehound:** <br> 
+Oh hey, ran into my original concept art for the Progenitor Observer.
+<br>
+So slightly different from the Keeper, but it's similar enough to the original Keeper that the placeholder model which ended up in-game was used.
+Makes sense now why the ingame model is a temporary one; it can still be this with repurposing assets.
+<br>
+I never knew specifics, but I remember asset crunching was always a problem. We couldn't do bespoke campaign missions on the regular that I thought we could initially, which is why most of the story turned into side quests near the end.
+<br>
+The only thought I brought to the design was trying to keep it close to the last remaining functional genetic Progenitor capital-ish ship we see in the game. Also, one run purely on AI. I thought the Dreadnought and Sajuuk were more special purpose.
+<br>
+I had no objection to the Tormentor. The Game designers I think felt a little constrained by the really small number of ships that populated the Progenitor inventory, but I was the school of thought that wanted to, dunno, stick to what was canonical instead of BS'ing a whole bunch of stuff that we didn't see in HW2 without explanation.
+<br>
+Yeah I could have gotten away with it, but I didn't have to.
+
+* **Darth Soban:** <br> 
+We still know nothing or next to nothing about progenitor military doctrine though. Presumably the humanoid progenitors were more militaristic than the AI that’s just sitting around guarding their bones. Or if the AI turned on their creators and are just watching the wrecks to make sure they don’t suddenly move.
+
+* **Norsehound:** <br> 
+I never wanted this to have a clear answer in my tenure of Homeworld lore responsibility. But I did want to use the idea that the progenitor weapons were still enacting their aggressive orders millennia later, even if we don't know what they were and why they were issued. The mystery is one of the big draws of Homeworld, and where the Progenitors were concerned I wanted to keep to that.
