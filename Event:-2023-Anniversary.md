@@ -19,8 +19,16 @@
 
 ### STORY
 Our ship received an encrypted message from Lazarus containing secret information on Progenitor technology concerning Gideon S'jet. Details are classified but he needs quite a lot of Progenitor components: some of them could be harvested directly from Progenitor ships, others like Progenitor Cognition Node, a fragile component, often found floating in free space near ancient wreckages, and few might be found in Iyatequa storages. Their ambassador on our ship, Ekekko, seems to know some specialized Iyatequa trader, and as always with Iyatequa, it always comes with a price, especially when they feel you need it. And there's a few jobs to do to and few funds to give to satisfy them.
-
+<br>
 As well, Ekekko was able to find more information about the parts Gideon required: one of the searched parts is having cultural significance to the Yaot, and even more a fleet under the command of Zaque Guahai is already looking for it. Following them and scanvenging downed vessels for transmission logs we managed to find out that they are searching for Stambha's, Progenitor Deep Space Broadcast antennas, but first they need to find reconnaissance disk that, as Hiigarans know, is part of a ship's integral data box. We find it and having a lead to Stambha and when Guahai finds out we found it he expresses all his disappointment in us. However, Gideon S'jet was filled with anticipation for great discoveries, missing only a specific piece of of Progenitor equipment to match it as a receiver, and an adapter.
+
+### STORY-RU
+Наш корабль получил зашифрованное сообщение из Лазаруса, содержащее секретную информацию для Гидеона Сджета о технологиях Предтечей. Он не раскрывает детали, но для него нужно добыть весьма специфические компоненты: некоторые можно собрать непосредственно из кораблей Предтечей, другие, как Когнитивный Модуль Предтеч, хрупкий элемент, часто находят в космосе рядом с древними руинами, и явно их можно найти на складах Ийатекуа. Их представитель на нашем корабле, Экекко, похоже знает такого специализированного торговца, и как это обычно бывает с Ийатекуа, дефицитный товар в особой цене, тем более, когда они чувствуют вашу нужду в нём… Но несколько выполненных поручений и заполненный склад ресурсов помогут вам договориться.
+<br>
+Кроме того, Экекко смог найти больше информации о деталях, которые нужны Гидеону: одна из них является значимым культурным объектом для Яот, и, более того, флот под командованием Закуэ Гуахая как раз разыскивает такие штуки.
+<br> Мы последовали за его экспедицией, и, втихую уничтожив несколько поисковых патрулей, обнаружили ценную информацию: Гуахай ищет Стамбху, иными словами, Широковещательную Антенну Дальнего Космоса Предтеч, но прежде ему надо найти разведывательный диск, который, как уже знают Медеане, обычно является частью корабельного встроенного блока данных. Идея поспрашивать местных контрабандистов увенчивается успехом, так что Гидеон получает желаемое, но, таким образом, мы раскрыли, что нас тоже интересуют артефакты Предтечей, и вот уже Гуахай по междусистеме выражает нам своё негодование.
+<br>
+Гидеон же в полном восторге, ему кажется, что он вот-вот построит устройство, которое изменит судьбы Медеан. Вот только надо добыть самый-самый последний компонент, который будет работать как приёмник. И да, также необходимо построить адаптер для их соединения.
 
 
 ## Day 1 
