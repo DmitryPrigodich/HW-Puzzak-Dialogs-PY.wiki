@@ -3,6 +3,10 @@
 I do have thoughts on what the "main plot" could look like and where it could pick up after HWM ended. Joanna essentially gets promoted to become the commander of the expedition, and a few of the named characters that players were given could become major characters. I'd be looking forward to writing Ekekko the most though- imagine a cross between Hondo and Han from Star Wars, and you have Ekekko. Smooth-talking snarker.
 <br> Thing is as I filled out the cast list, everyone turned out to be some manner of grim asshole. The sisters are kind of terse, the brothers are terrible, the only somewhat happy people I made in the cast are Ekekko and the Nimbus' Base commander. So if I write something I'll have to navigate all of that.
 <br> Joanna was supposed to be our version of the Rachel/Karan stereotype, so another thing I would need to do is find a way to distinguish her while staying far the hell away from HW3's solution of "distinguished characters".
+* **Norsehound:**<br>
+Kiithless is an old concept from the Relic News days of the early 00s, trying to find a way to make the situation regarding the Hiigarans more nuanced.  It was part of a concept where the POV would jump between the Hiigarans / Taiidan / Karan.<br>
+There would be a fight over the progenitor legacy but there's something deeper unearthed about it until all three sides converge as protagonists.<br>
+I thought adding a little desperation to the Hiigaran 's presence in Nimbus was an interesting motivation. They would have been off-screen still if I was allowed to use the Taiidan in their place during the Amassari arc, but that idea got nixed from a few different directions
 
 
 # IYATEQUA
