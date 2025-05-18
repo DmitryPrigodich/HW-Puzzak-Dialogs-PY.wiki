@@ -1,6 +1,6 @@
 # HWM 
 * **Norsehound:** <br>
-I was the only writer for much of the project. Though some dialogue and minor lines were covered by the mission creators and our strings table guy. SSG did have a contract writer for the very first pitch but I picked up from her during early development. sSG's understanding of Homeworld came from Talros and I, at least. In the end everything was run by me on story issues.
+I was the only writer for much of the project. Though some dialogue and minor lines were covered by the mission creators and our strings table guy. SSG did have a contract writer for the very first pitch but I picked up from her during early development. SSG's understanding of Homeworld came from Talros and I, at least. In the end everything was run by me on story issues.
 <br> Very very late in the games life GBX started to have more input into building up for Hw3's release, but almost nothing came of it other than the final Yaot campaign. Some of the odd things from concept art, like the subspace alien ship, are from this period.
 
 # MAIN PLOT
