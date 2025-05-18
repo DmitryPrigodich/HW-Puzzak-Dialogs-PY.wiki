@@ -1,4 +1,9 @@
-# HWM MAIN PLOT
+# HWM 
+* **Norsehound:** <br>
+I was the only writer for much of the project. Though some dialogue and minor lines were covered by the mission creators and our strings table guy. SSG did have a contract writer for the very first pitch but I picked up from her during early development. sSG's understanding of Homeworld came from Talros and I, at least. In the end everything was run by me on story issues.
+<br> Very very late in the games life GBX started to have more input into building up for Hw3's release, but almost nothing came of it other than the final Yaot campaign. Some of the odd things from concept art, like the subspace alien ship, are from this period.
+
+# MAIN PLOT
 * **Norsehound:** <br>
 I do have thoughts on what the "main plot" could look like and where it could pick up after HWM ended. Joanna essentially gets promoted to become the commander of the expedition, and a few of the named characters that players were given could become major characters. I'd be looking forward to writing Ekekko the most though- imagine a cross between Hondo and Han from Star Wars, and you have Ekekko. Smooth-talking snarker.
 <br> Thing is as I filled out the cast list, everyone turned out to be some manner of grim asshole. The sisters are kind of terse, the brothers are terrible, the only somewhat happy people I made in the cast are Ekekko and the Nimbus' Base commander. So if I write something I'll have to navigate all of that.
