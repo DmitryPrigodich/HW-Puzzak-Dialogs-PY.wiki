@@ -6,7 +6,9 @@ I do have thoughts on what the "main plot" could look like and where it could pi
 * **Norsehound:**<br>
 Kiithless is an old concept from the Relic News days of the early 00s, trying to find a way to make the situation regarding the Hiigarans more nuanced.  It was part of a concept where the POV would jump between the Hiigarans / Taiidan / Karan.<br>
 There would be a fight over the progenitor legacy but there's something deeper unearthed about it until all three sides converge as protagonists.<br>
-I thought adding a little desperation to the Hiigaran 's presence in Nimbus was an interesting motivation. They would have been off-screen still if I was allowed to use the Taiidan in their place during the Amassari arc, but that idea got nixed from a few different directions
+I thought adding a little desperation to the Hiigaran 's presence in Nimbus was an interesting motivation. They would have been off-screen still if I was allowed to use the Taiidan in their place during the Amassari arc, but that idea got nixed from a few different directions.
+<br> Kidara ended up being one of my favorite characters to write for, and finally a voice to level criticism against the Hiigarans' actions of the past.
+<br> The thematic purpose of the Kiithless was to challenge the Hiigaran 's responsibility with power, because we knew from the past that they misused the second core when they found it initially. Now the Kiithless are threatening to repeat the pattern, but it's up to the Hiigaran Kiithid to stop their ambition.
 
 
 # IYATEQUA
