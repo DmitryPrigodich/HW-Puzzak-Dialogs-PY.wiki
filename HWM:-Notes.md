@@ -2,6 +2,11 @@
 * **Norsehound:** <br>
 I was the only writer for much of the project. Though some dialogue and minor lines were covered by the mission creators and our strings table guy. SSG did have a contract writer for the very first pitch but I picked up from her during early development. SSG's understanding of Homeworld came from Talros and I, at least. In the end everything was run by me on story issues.
 <br> Very very late in the games life GBX started to have more input into building up for Hw3's release, but almost nothing came of it other than the final Yaot campaign. Some of the odd things from concept art, like the subspace alien ship, are from this period.
+* **Norsehound:** <br>
+Fleet 12C I don't recall as a deliberate reach to those units specifically, but I freely found areas to expand past Homeworld lore where I could. It was an open canvas, and I wanted to put more things into the Homeworld universe for things to spring off from.
+<br> I was a little selfish adding a couple of things from my own canon- like Jack Jaws referencing the Taurus and Ur breakeaters from my Homeworld map and Delta Nixe talking about Valhalla. But I thought these little additive things didn't hurt anything
+<br> Our T2 roster being almost literal hw2 ships (mods of the wartime class but...) is kind of a giant nod. Some of the unit descriptions retroactively give names to Homeworld 2 craft.
+<br> Talros tried designing iterative Hiigaran ships to be drifting closer to hw3 designs, but in retrospect they beautifully define the Nimbus Hiigaran fleets.
 
 # MAIN PLOT
 * **Norsehound:** <br>
