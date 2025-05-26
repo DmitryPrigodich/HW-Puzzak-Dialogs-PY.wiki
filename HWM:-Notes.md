@@ -54,13 +54,13 @@ That's why they keep their helmets isn't it?
 Yes, so you can't read their expressions or know what they're thinking.
 <br> They're supposed to have only their eyes covered, but their mouth and nose are still exposed. I don't think much of the official art carried this over though.
 <br> Only one character portrait did, and he's supposed to be Ekekko himself.
-![image](https://github.com/user-attachments/assets/7aada33f-6091-4180-84a8-b02df5f51b77)
+<br> ![image](https://github.com/user-attachments/assets/7aada33f-6091-4180-84a8-b02df5f51b77)
 <br> All iyatequa should have looked similar to this, an unnerving lack of eyes while they speak to you like a normal person. No visor or anything.
 * **Oisin Somtaaw:** <br>
 Oisin Somtaaw: as far as I remember no they had full helmets
-![image](https://github.com/user-attachments/assets/403fcace-bdfa-4765-b894-930980809392)
-![image](https://github.com/user-attachments/assets/86a65acb-b7e0-4480-8438-035ce340cfbd)
-![image](https://github.com/user-attachments/assets/ca45e792-a8fa-4cc4-9727-c245385a5201)
+<br> ![image](https://github.com/user-attachments/assets/403fcace-bdfa-4765-b894-930980809392)![image](https://github.com/user-attachments/assets/86a65acb-b7e0-4480-8438-035ce340cfbd)
+<br> ![image](https://github.com/user-attachments/assets/ca45e792-a8fa-4cc4-9727-c245385a5201)
+
 * **Norsehound:** <br>
 I got a look at the asset recently and yeah, the other NPCs did. I intended that they didn't, but I can only affect so much. I did have an ocean between me and the team though, a part of me is always going to regret a little not being in the office to have more of an oversight over the game.
 <br>but I'm also happy with doing what I was able to do. It was a joy and privaledge to have as much say on Homeworld something as I did. I just hope it's a long lasting and memorable mark
