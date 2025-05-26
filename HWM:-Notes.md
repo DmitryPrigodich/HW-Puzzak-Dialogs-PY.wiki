@@ -44,6 +44,10 @@ They just keep up selling you and demeaning what you have.
 * **SkyDaGuy:** <br> The technology level of the ruined Progenitor, but no space conquest. All you got to do is destroy the local star and force them to rely on your own artificial sun. Being the only supplier to all of their infrastructure = total domination. And for some reason I feel like destroying a sun is super easy in HW universe.
 * **Norsehound:** <br> Military conquest is wasteful and destructive. They've won if they are the only supplier of some critical part of your infrastructure. That's how the Iyatequa keep their power, by being super evil Amazon.
 ***
+* **Norsehound:** <br>
+The Iyatequa are ruthless capitalist opportunists of the universe. You could almost call them the mirror universe Bentusi.
+<br> Where the Bentusi help you because it's the right thing to do, the Iyatequa use your precarious position to scalp you. Knowing them is dangerous and ill-advised, best keep your transactions at a professional minimum.
+<br> So it (was supposed to) courts disaster that I put one of them as an NPC on your ship. Ekekko is an eccentric in comparison to the rest of his people, he's less likely to use you but (was supposed to be) more likely to attract disaster because of past dealings he's running away from.
 
 # TANOCH
 ***
