@@ -48,6 +48,14 @@ They just keep up selling you and demeaning what you have.
 The Iyatequa are ruthless capitalist opportunists of the universe. You could almost call them the mirror universe Bentusi.
 <br> Where the Bentusi help you because it's the right thing to do, the Iyatequa use your precarious position to scalp you. Knowing them is dangerous and ill-advised, best keep your transactions at a professional minimum.
 <br> So it (was supposed to) courts disaster that I put one of them as an NPC on your ship. Ekekko is an eccentric in comparison to the rest of his people, he's less likely to use you but (was supposed to be) more likely to attract disaster because of past dealings he's running away from.
+* **Oisin Somtaaw:** <br>
+That's why they keep their helmets isn't it?
+* **Norsehound:** <br>
+Yes, so you can't read their expressions or know what they're thinking.
+<br> They're supposed to have only their eyes covered, but their mouth and nose are still exposed. I don't think much of the official art carried this over though.
+<br> Only one character portrait did, and he's supposed to be Ekekko himself.
+![image](https://github.com/user-attachments/assets/7aada33f-6091-4180-84a8-b02df5f51b77)
+
 
 # TANOCH
 ***
