@@ -55,6 +55,27 @@ Yes, so you can't read their expressions or know what they're thinking.
 <br> They're supposed to have only their eyes covered, but their mouth and nose are still exposed. I don't think much of the official art carried this over though.
 <br> Only one character portrait did, and he's supposed to be Ekekko himself.
 ![image](https://github.com/user-attachments/assets/7aada33f-6091-4180-84a8-b02df5f51b77)
+<br> All iyatequa should have looked similar to this, an unnerving lack of eyes while they speak to you like a normal person. No visor or anything.
+* **Oisin Somtaaw:** <br>
+Oisin Somtaaw: as far as I remember no they had full helmets
+![image](https://github.com/user-attachments/assets/403fcace-bdfa-4765-b894-930980809392)
+![image](https://github.com/user-attachments/assets/86a65acb-b7e0-4480-8438-035ce340cfbd)
+![image](https://github.com/user-attachments/assets/ca45e792-a8fa-4cc4-9727-c245385a5201)
+* **Norsehound:** <br>
+I got a look at the asset recently and yeah, the other NPCs did. I intended that they didn't, but I can only affect so much. I did have an ocean between me and the team though, a part of me is always going to regret a little not being in the office to have more of an oversight over the game.
+<br>but I'm also happy with doing what I was able to do. It was a joy and privaledge to have as much say on Homeworld something as I did. I just hope it's a long lasting and memorable mark
+* **Norsehound:** <br>
+The primary driver was to make them not the Bentusi. At their worst they're farfarfar less comical and bumbling than the Ferengi.
+<br> The Iyatequa will straight up leave you high and dry if a raiding fleet shows up to pillage them, even if you're mid-transaction. You pay first and didn't get your goods? tough. It's in the contact you sign to do business with them. But they're the only providers of certain goods.
+<br> Ekekko himself is kind of in the direction of Han Solo or Hondo Okhana if you know him from Star Wars. Less swagger and shooting and more smooth talker with a bunch of debt. Boarding the Hiigaran ship is a change of fortune for him
+<br> I didn't get the chance to really lean into the charm and smart-talking I imagine him doing, seeing the window through a mobile screen.
+The Iyatequa are sort of masters at manipulating incentives. Ekekko is also this, but without some forethought, or just assuming he would outmanuever his enemies.
+<br> Getting on the Hiigaran ship is kind of like seals jumping on a boat to escape killer whales.
+<br> If you pay attention, the Cangacian pirates that attack you and the traders in mission 03 are looking for him.
+<br> Then he boards your ship as soon as you get to Lazarus Base 
+<br> The only side quest I preplanned but we never did sees Ekekko getting you into even more trouble with the Cangacians by way of the disobedient daughter of the group's leader. If you remember Saffron from Firefly, she's kinda like that.
+<br> I imagined doing more chaos and uncertainty with this crew but never got the chance.
+<br> In the end there's not much new under the sun. Homeworld itself is a mash of classic Battlestar Galactica and scifi paintings from the 70s Terran trade authority
 
 
 # TANOCH
