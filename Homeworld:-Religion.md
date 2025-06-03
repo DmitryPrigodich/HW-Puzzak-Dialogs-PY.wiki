@@ -127,6 +127,16 @@
 Первое место заседания Дайамида находилось в здании, которое ранее было храмом, посвящённым богу согласия и торговли — Джаанаху.
 (с) HWR
 ```
+### Артефакты
+```
+До открытия Кхар-Тобы большинство серьёзных кхаракианских учёных считали Cвитки из Звёздного Металла Сомтаау всего лишь мифом — в одном ряду с их Чашей Жизни или прочими мистическими отбросами кхаракианских легенд. До находки Путеводного Камня Свитки относили к той же категории, что и меч Собана Каалибурнос или Пылающее Копьё Гаалси.
+(c) HWC
+```
+```
+В 15 П.Х. группа инженеров из киита Наабал выковала новый Меч, созданный из руды с Хиигары и Кхарака, а также из металлолома, снятого с Материнского корабля. Это лезвие, выкованное из стали всех трёх кушанских родин за всю их историю, было названо Каалибурносом в честь древнего оружия.
+(c) HWR
+```
+
 
 # Quotes
 ```
@@ -145,9 +155,9 @@ During the beginning of the Heresy Wars, Manaani still living in the north suffe
 The code of behavior the Gaalsien followed to find approval in the eyes of Sajuuk was called the Decree of Kah’a.
 (c) HWR
 ```
+```
 There is a powerful streak of atheism within Kiith Paktu, and a general distrust of organized religion as a tool for oppression. Though worship of Sajuuk is not discouraged among the Paktu, there is no organization for worship of the gods, and it is mostly a private affair.
-Kiith Paktu shared the southern continent with very few Kiithid, the largest of which were Kiith Atarad and Kiith Naael. Overall the culture in the south was more relaxed and agnostic than the Sajuuk-worshipping religions of the northern Kiithid. Laws were more relaxed and tended to be decided more by local governments than the central authority at Majiir. Many small sects and
-minor cults found a home in the southern continents, though they tended not to last long.
+Kiith Paktu shared the southern continent with very few Kiithid, the largest of which were Kiith Atarad and Kiith Naael. Overall the culture in the south was more relaxed and agnostic than the Sajuuk-worshipping religions of the northern Kiithid. Laws were more relaxed and tended to be decided more by local governments than the central authority at Majiir. Many small sects and minor cults found a home in the southern continents, though they tended not to last long.
 (c) HWR
 ```
 ```
@@ -182,6 +192,11 @@ Caaw Duuk, the ancient spirit of the Harvest
 The Daiamid’s first meeting place was in a building that had once been a temple dedicated to the god of accord and trade, Jaanah.
 (c) HWR
 ```
-
-
-
+```
+Up until the discovery of Khar Toba, most serious Kharakian scholars had assumed that the Somtaaw’s Star Metal Scrolls were just a myth, very much like their Chalice of Life or any other mystical refuse from Kharakian legend. Before the discovery of the Guidestone, the Star-Metal Scrolls were put into the same category as Soban’s sword Caaliburnos, or the Burning Spear of Gaalsi.
+(c) HWC
+```
+```
+In the fifteenth year AHL, a group of engineers from Kiith Naabal forged a new Sword, made of ore from both Hiigara and Kharak, as well as scrap metal taken from the Mothership. This blade, made from the steel of all three Kushan homes across its history, was named Caaliburnous in honor of the ancient weapon
+(c) HWR
+```
