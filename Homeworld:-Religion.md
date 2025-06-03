@@ -60,3 +60,88 @@
 9. Ферин-Ша - этому сакральному событию посвящён ежегодный праздник Манаан, где ночью, в свете костров, через оргиастические обряды посвящения, девушки и юноши ищут баланс и множат тени
 10. Надо сказать, что, чисто теоретически, с Джаанахом всегда можно было сторговаться и договориться
 11. Обычно Кваар-Джета сразу же и представляют архангелом с мечом
+
+# Цитаты из
+Historically, while minor cults have come and gone, the majority of Kharaki have always believed in the Great Maker Sajuuk, whose Hand Shapes What Is. The majority of religious sects differ not over whether Sajuuk exists, but in what His nature may be, and His reasons for bringing us to Kharak. The majority view until the Time of Reason was some variation on the theme of punishment; the logic being that no just God would leave His people on such an inhospitable world if they had not done something to earn this fate.
+(c) HW1
+
+Generally, how wrathful one believed Sajuuk to be tended to dictate how wary one was of cultural and technological advances. Of the three major religious kiithid, Gaalsien, Ferriil, and Somtaaw, it was Gaalsien that preached the strongest message of punishment. The dogma of righteous suffering and humility held that Sajuuk had cast our people down to Kharak from some celestial paradise to pay for our arrogance.
+(c) HW1
+
+During the beginning of the Heresy Wars, Manaani still living in the north suffered badly under the rule of Siidim and Gaalsi; their freewheeling and joyous attitude was anathema to both of the great kiith, and one of the few points of doctrine that both parties could agree on was that Manaani were abominations before the eyes of Sajuuk.
+(c) HW1
+
+The code of behavior the Gaalsien followed to find approval in the eyes of Sajuuk was called the Decree of Kah’a.
+(c) HWR
+
+There is a powerful streak of atheism within Kiith Paktu, and a general distrust of organized religion as a tool for oppression. Though worship of Sajuuk is not discouraged among the Paktu, there is no organization for worship of the gods, and it is mostly a private affair.
+Kiith Paktu shared the southern continent with very few Kiithid, the largest of which were Kiith Atarad and Kiith Naael. Overall the culture in the south was more relaxed and agnostic than the Sajuuk-worshipping religions of the northern Kiithid. Laws were more relaxed and tended to be decided more by local governments than the central authority at Majiir. Many small sects and
+minor cults found a home in the southern continents, though they tended not to last long.
+(c) HWR
+
+Kuura had seen the image of the god Sajuuk, driving a great red sword into the earth in the Khontala mountains, in a seldom-visited region far from the main roads.
+(c) HWC
+
+Koshiir Ra was an ancient god of protection in the ancient days of the Taidani people and many of defense fighter pilots carry his symbol, a shield crossed by broken swords, on their person when entering combat.
+(c) HW1
+
+The Naabal had been keeping the secrets of explosives, steam and refining for more than a hundred years, and when they rose, they swept out of their hidden city of Tiir like the gleaming servants of Jaakul himself.
+(c) HW1
+
+According to legend, the most sacred relics of the Somtaaw were kept on the altar of this temple, and any pilgrim who made the journey on foot was permitted to touch them: the famed Star-Metal Scrolls, which were alleged to have been written by the hand of Jakuul Himself, in a language which no living man could read.
+(c) HWC
+
+During the dark days of ancient Kharak, Qwaar-Jet was the ancient God of Pain and Enslavement on Kharak, and so it was only fitting that Hiigaran Fleet Intelligence give this code-name to the most powerful warship currently used by Taiidani forces, both Republican and Imperial.
+(c) HWC
+
+As a result, in 1100, Kiith S'jet instituted a new sensor system called Project Viin Cal, after the ancient God of the hunters.
+(c) HWDOK
+
+Caaw Duuk, the ancient spirit of the Harvest
+(c) HWDOK
+
+The Daiamid’s first meeting place was in a building that had once been a temple dedicated to the god of accord and trade, Jaanah.
+(c) HWR
+
+
+Исторически, хотя малые культы приходили и уходили, большинство кхаракидов всегда верило в Великого Творца Саджуука, Чья Рука Формирует Всё Существующее.
+Большинство религиозных сект спорили не о существовании Саджуука, а о Его природе и причинах, по которым Он привёл нас на Кхарак. Распространённой точкой зрения до Эпохи Разума была идея наказания — логика такова: никакой справедливый Бог не оставил бы Свой народ на столь негостеприимной планете, если бы они не заслужили эту участь.
+(с) HW1
+
+Как правило, то, насколько гневным человек считал Саджуука, определяло его настороженность к культурному и технологическому прогрессу.
+Из трёх крупнейших религиозных киитов — Гаалсиен, Ферриил и Сомтаау — именно Гаалсиен проповедовали наиболее жёсткую доктрину наказания. Их догма праведных страданий и смирения утверждала, что Саджуук низверг наш народ с небесного рая на Кхарак в наказание за гордыню.
+(с) HW1
+
+В начале Войн Ереси манаани, ещё жившие на севере, сильно пострадали под властью Сиидим и Гаалси; их вольный и радостный образ жизни был ересью в глазах обоих великих киитов, и одной из немногих догм, в которых обе стороны соглашались, было то, что манаани — мерзость в глазах Саджуука.
+(с) HW1
+
+Кодекс поведения, которому следовали Гаалсиен, чтобы заслужить благоволение Саджуука, назывался Указом Ках’а.
+(с) HWR
+
+В Киит Пакту сильна линия атеизма и общее недоверие к организованной религии как инструменту угнетения.
+Хотя поклонение Саджууку среди Пакту не запрещено, у них нет религиозных организаций — это, в основном, личное дело. Киит Пакту делил южный континент лишь с немногими киитами, крупнейшими из которых были Киит Атaрад и Киит Нааэл. В целом, культура юга была более свободной и агностической по сравнению с религиями северных киитов, поклоняющихся Саджууку. Законы были менее строгими и чаще устанавливались местными правительствами, а не центральной властью в Маджии́ре. Многие мелкие секты и культы находили приют на юге, хотя обычно надолго они не задерживались.
+(с) HWR
+
+Куура виделa образ бога Саджуука, вонзающего великий красный меч в землю в горах Кхонтала, в малоизвестном регионе, далёком от основных дорог.
+(с) HWC
+
+Кошиир Ра был древним богом-защитником в стародавние времена народа Таиидан, и многие пилоты истребителей-истребителей носят его символ — щит, перечёркнутый сломанными мечами — с собой в бою.
+(с) HW1
+
+Наабал хранили в секрете знания о взрывчатке, паре и переработке более ста лет, и когда они поднялись, то вырвались из своего скрытого города Тиир, словно сверкающие слуги самого Джаакула.
+(с) HW1
+
+Согласно легенде, самые священные реликвии Сомтаау хранились на алтаре этого храма, и каждому паломнику, совершившему путь пешком, позволялось прикоснуться к ним: к знаменитым Свиткам Звёздного Металла, которые, как утверждают, были написаны рукой самого Джакуула — на языке, которого не может прочесть ни один живущий человек.
+(с) HWC
+
+Во времена мрака древнего Кхарака Кваар-Джет был богом боли и порабощения, и именно поэтому разведка флота Хиигары присвоила это имя самому мощному боевому кораблю, используемому силами Таиидана — как Республикой, так и Империей.
+(с) HWC
+
+В 1100 году Киит С’джет инициировал новый сенсорный проект под названием Viin Cal — в честь древнего бога-охотника.
+(с) HWDOK
+
+Каау Дуук, древний дух жатвы.
+(с) HWDOK
+
+Первое место заседания Дайамида находилось в здании, которое ранее было храмом, посвящённым богу согласия и торговли — Джаанаху.
+(с) HWR
