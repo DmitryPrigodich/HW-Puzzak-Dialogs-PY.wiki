@@ -50,7 +50,10 @@
 И среди этих богов был такой хромой пес Пиздец с пятью лапами. В древних грамотах его обозначали большой буквой «П» с двумя запятыми. По преданию, он спит где-то в снегах, и, пока он спит, жизнь идет более-менее нормально. А когда он просыпается, он наступает. 
 (с) Generation П
 ```
-
+```
+'No,' he said, 'about Russian swear words. It said swear words only became obscenities under Christianity, but before that they had an entirely different meaning and they signified incredibly ancient pagan gods. One of these gods was the lame dog Phukkup with five legs. In the ancient chronicles he was indicated by a large letter 'P' with two commas. Tradition says he sleeps somewhere among the snow, and while he sleeps, life goes along more or less OK; but when he wakes up, he attacks. When that happens, the land won't yield crops, you get Yeltsin for president, and all that kind of stuff. Of course, they didn't actually know anything about Yeltsin, but overall it's pretty similar.'
+(c) Victor Pelevin, Homo Zapiens
+```
 
 ### Джакуул
 ```
@@ -63,6 +66,8 @@
 ```
 
 Казалось бы, особых отсылок здесь не наблюдаётся, но ниточки контекста могут привести к неожиданным выводам.
+
+Митра
 
 
 ### Кошиир-Ра
