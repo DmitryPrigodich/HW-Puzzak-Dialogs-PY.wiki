@@ -75,6 +75,58 @@ But now, O Lord, thou art our father; we are the clay, and thou our potter; and 
 When your Lord said to the angels, ‘I am creating a human being from clay. When I have shaped him and breathed My spirit into him, bow down before him.’
 ```
 
+Хотя, конечно, самоформирование - это удел и других богов, вот, к примеру, гимн Птаху:
+
+```
+Нет отца, породившего тебя,
+и нет матери, давшей тебе рождение.
+
+Ты создал самого себя по воле своей.
+Ты утвердил свои члены,
+Ты расчертил своё тело,
+Ты построил кости свои до времени начала.
+
+Прежде не было неба, и земля не поднялась.
+Не были рождены воды,
+но ты уже был.
+
+Ты помыслил — и бытие возникло.
+Ты изрёк — и всё обрело форму.
+
+Ты — сердце, что рождает помыслы,
+Ты — язык, что творит имена.
+
+Ты установил Маат в её месте,
+Ты поставил богов на их пути.
+
+Ты дал дыхание жизни ноздрям всех живущих.
+```
+```
+No father begot you,
+no mother bore you.
+
+You created yourself by your own will.
+You shaped your limbs,
+measured your body,
+built your bones before time began.
+
+Before the sky had risen,
+before the earth had formed,
+before the waters had come to be —
+you were.
+
+You thought, and Being emerged.
+You spoke, and Form was born.
+
+You are the Heart that conceives intention,
+the Tongue that speaks the Name.
+
+You placed Maat in her station,
+You set the gods on their paths.
+
+You gave the breath of life
+to the nostrils of all who live.
+```
 
 ### Джакуул
 ```
@@ -170,6 +222,56 @@ C этим товарищем и просто - потому что его фу�
 ## Неявные
 ### Троица Саджуук-Кхаров
 ### Безымянная Богиня
+```
+Ты — Великая Мать,
+Ты была, когда ещё не было никого.
+Не было неба и не было земли,
+не было света — но Ты уже была.
+
+Ты соткала небо своими руками,
+ты натянула Нун как шатёр,
+ты запеленала мир, как мать младенца.
+
+Ты родила солнце,
+и с твоей груди капли молока стали звёздами.
+
+Ты — лук, и ты — цель,
+ты — война, но ты — и мир.
+
+Ты без имени, но носишь их все.
+Ты без формы, но из тебя исходят все формы.
+
+В тебе Маат и Ка,
+в тебе свет и время.
+
+Ты — Нейт. Та, что была прежде богов.
+```
+
+```
+You are the Great Mother,
+you were before all came to be.
+Before sky was stretched, before earth was shaped,
+before light had stirred — you were.
+
+You wove the sky with your own hands,
+you stretched Nun like a veil,
+you wrapped the world as a mother swaddles her child.
+
+You gave birth to the sun,
+and from your breast the stars were milk.
+
+You are the bow, and you are the aim.
+You are the war, and you are the peace.
+
+You are without name, yet bear all names.
+Without form, and yet all forms flow from you.
+
+Within you is Maat and Ka,
+within you is light and time.
+
+You are Neith — she who was before the gods.
+```
+
 ### Архангелы
 
 Но, кстати говоря, классический образ Ахуры Мазды, кольцо в крыльями, очень сильно что-то напоминает: словно Таиидане потеряли свой Фарр, а вот Кушане его приобрели…
