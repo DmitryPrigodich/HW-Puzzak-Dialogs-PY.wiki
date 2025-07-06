@@ -22,6 +22,14 @@ There would be a fight over the progenitor legacy but there's something deeper u
 I thought adding a little desperation to the Hiigaran 's presence in Nimbus was an interesting motivation. They would have been off-screen still if I was allowed to use the Taiidan in their place during the Amassari arc, but that idea got nixed from a few different directions.
 <br> Kidara ended up being one of my favorite characters to write for, and finally a voice to level criticism against the Hiigarans' actions of the past.
 <br> The thematic purpose of the Kiithless was to challenge the Hiigaran 's responsibility with power, because we knew from the past that they misused the second core when they found it initially. Now the Kiithless are threatening to repeat the pattern, but it's up to the Hiigaran Kiithid to stop their ambition.
+* **Norsehound:**<br>
+<br>They're Hiigarans not from Kharak. It's the population that lived on Hiigara before the exiles arrived.
+<br>Thought I could make something out of that plot hole into a group of Hiigarans prone to being power thirsty and vengeful about their fate with access to Progenitor technology.
+<br>Also, them being the bad guys to steal control of Hiigara from you was a way to turn the central conflict into ultimately, y'know, the Homeworld.
+<br>Much of the Kiithless were the servants and underclass of the elite left behind there deliberately to give the exiles headaches. A few lesser nobles couldn't escape, and a generation later those dudes are the leaders of the Kiithless movement.
+<br>I think they're implied in the intro but revisions dropped their name. When I introduced them in the Amassari arc I heard the higher ups liked the idea, but I'm sorta surprised yet not Mobile was not mentioned at all in 3.
+<br>Originally I wanted the Taiidan to be in their spot. I got outvoted by a few higher ups, with one comparing their return to Palpatine in RoS.
+<br>But me, staring at the backstory lore for HW2, saw the Taiidan and Hiigarans as mortal enemies and it's premature to call the conflict over by the first game. Especially as every game since has name dropped them.
 
 
 # IYATEQUA
