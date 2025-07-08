@@ -329,19 +329,96 @@ C этим товарищем и просто - потому что его фу�
 
 ### Артефакты - Свитки, Чаша, Копьё и Меч
 ```
-До открытия Кхар-Тобы большинство серьёзных кхаракианских учёных считали Cвитки из Звёздного Металла Сомтааў всего лишь мифом — в одном ряду с их Чашей Жизни или прочими мистическими отбросами кхаракианских легенд. До находки Путеводного Камня Свитки относили к той же категории, что и меч Собана Каалибурнос или Пылающее Копьё Гаалси.
+До открытия Кхар-Тобы большинство серьёзных кхаракианских учёных считали Cвитки из Звёздного Металла Сомтааў всего лишь мифом — в одном ряду с их Чашей Жизни или прочими мистическими отбросами кхаракианских легенд. До находки Путеводного Камня Свитки относили к той же категории, что и меч Собан Каалибурнос или Пылающее Копьё Гаалси.
 (c) HWC
 ```
 ```
 В 15 П.Х. группа инженеров из киита Наабал выковала новый Меч, созданный из руды с Хиигары и Кхарака, а также из металлолома, снятого с Материнского корабля. Это лезвие, выкованное из стали всех трёх кушанских родин за всю их историю, было названо Каалибурносом в честь древнего оружия.
 (c) HWR
 ```
+* Cвитки из Звёздного Металла Сомтааў
+* Чаша Жизни
+* Меч Собан Каалибурнос
+* Пылающее Копьё Гаалси
 
 ## Неявные
 ### Троица Саджуук-Кхаров
+I was thinking about how can actually Makaan cult save itself?
 
+I believe, quite easily: a new paradigm would be accepted that Makaan, the Sajuuk-Khar, forced the events triggering Bentusi to reveal the [Khar-Sajuuk](https://www.moddb.com/members/amddred/blogs/homeworld-the-meaning-of-khar). Thus Makaan was the actor of Sajuuk, somewhat of Islam's [Mahdi](https://en.wikipedia.org/wiki/Mahdi) or Buddhism's [Bodhisattva](https://en.wikipedia.org/wiki/Bodhisattva), who’s actions cannot be judged by usual people. Especially, as we don't know how Makaan was accepted by people: he might have been very popular among his people, like Alexander The Great or some of the god-like Roman Emperors. Who knows? - we've seen only Hiigaran side of the story…
+
+Karan and Makaan could be accepted as Ying-Yang thing: Shiva, The Destroyer, The Great Beginning, He, Makaan,- and Vishnu, The Savior, The Great Continua, She, Karan. Maybe, in the HW Universe these might be Qwaar-Jet & Koshiir-Ra avatars, like seraphim of Sajuuk or His qualities personifications, the Sajuuk-Khars.
+
+And Bentusi is Brahma of this [Trimurti](https://en.wikipedia.org/wiki/Trimurti): drifting in the world of hyperspace songs, [half-cyberpunk dream](https://www.moddb.com/members/amddred/blogs/homeworld-bentusi), until it is awaken by Makaan to find out that everything was just a dream of [Zhuangzi](https://en.wikipedia.org/wiki/Zhuangzi_(book)#.22The_Butterfly_Dream.22).
+
+```
+- Eh, Petka, Petka - said Chapaev - I knew a Chinese communist named Jie Chuang. He often had one dream - that he was a red butterfly flying among the grass. And when he woke up, he often could not understand whether the butterfly dreamed that she was engaged in revolutionary work, or whether it was an underground worker who had a dream in which he fluttered among the flowers. So, when this Jie Zhuang was arrested in Mongolia for sabotage, he said during interrogation that he was actually a butterfly dreaming of all this. Since he was interrogated by Baron Jungern himself, and he is a man with great understanding, the next question was why this butterfly is for the Communists. And he said that she was not at all for the communists. Then he was asked why, in this case, the butterfly is engaged in subversive activities. And he replied that everything that people do is so ugly that it makes no difference which side you are on.
+- And what happened to him?
+- Nothing. They put him against the wall and woke him up.
+- And he?
+Chapaev shrugged his shoulders.
+- Then he flew, I suppose.
+
+(c) ["Chapaev and the Void" by Viktor Pelevin](https://ik-ptz.ru/en/matematika/viktor-pelevin-chapaev-i-pustota-citaty-iz-knigi-citaty-iz-romana-chapaev-i.html)
+```
+
+As well, [Ganesha](https://en.wikipedia.org/wiki/Ganesha)-like Bentusi could have a brother, warmongering [Skanda](https://en.wikipedia.org/wiki/Kartikeya), to explain Vaygr tripods... And both are Shiva's sons, and GHC holder is somewhat of avatar of Trimurti will.. There's a lot of ways to create proper mythology.
+
+As well I'd add the Beast the Unifier to the cult divinities list...
 
 ### Безымянная Богиня
+```
+Во время старости Соломона жены его склонили сердце его к иным богам, и … стал Соломон служить Астарте, божеству Сидонскому, и … Молоху, мерзости Аммонитской.
+(с) 3-я Царств 11
+```
+
+Концепция наказания предполагает, что есть какой-то закон, за преступление которого оно полагается. Или хотя бы проступок, значащий, что есть некие негласные законы, неосознанные преступником. И это свидетельствует о том, что есть некий верховный судья, арбитр, который решает, что есть хорошо, что есть плохо, и, в целом, создаёт мораль. И чтобы суд работал, требуется некая вертикаль власти - ибо если закон может переназначить другой бог/судья, то оно просто не работает так, как надо. И вертикаль власти - это принцип доминантности и иерархичности, который больше присущ самцам, а вследствии - качество скорее мужских богов, нежели женских. И в этом смысле интересно, что при том, что общество кхаракидов скорее матриархально - в текстах гораздо больше упоминания того, что киит-са - это женщина, чем мужчина, главный бог у них - Саджуук, Он. А что там с богинями?
+
+THIRD, isolated space with limited resources, established and for centuries non-changing greenhouse would turn the society into ["Universe-25"](https://www.the-scientist.com/foundations/universe-25-1968-1973-69941) experiment. According to some theories males are an evolution's experimental field passing the successors genes to a female stabilization fund in a whole Species survival adaptation cycle to outer space changing environment, and if the environment doesn't change, a lot of evolutionary mechanisms would be broken, or to be better said - retuned. Natural male instincts of competitive fertilization, that are the same aggression/ expansion/ exploration / pioneering, would be reduced. Especially among those who had lost the war. In Jungian terms, I guess, it's like the Anima's supremacy over the Animus. And the society would become pretty much conservative - which comes close to the restrictive religiosity.
+
+A porn might be a solution here, but it negatively affects the healthy physical and psychological attitude towards sex-relations, and probably it's not the best option in a conditions when we still want to reproduce the next generation and next and so on, so we cannot avoid intergender relationships. It's like giving a child a mobile device to play with instead of playing with him, raising communication skills. The whole situation may lead to a polyandry system as a natural way to control the birth rate in a condition of limited resources, thus making a women a head of a family, The Great Mother (and somewhat antagonizing Shadow figure of The Great Father Sajuuk who came and gone, who was mentioned in HWDOK as a sleeping god that awakened would judge people sins), which is pretty interesting, as the Jewish culture, that biblically affected HW storyline, has a tradition of the nationality to be received by a mother.
+
+Fun fact is that if we take that there are [feminatives in Kushan](https://www.moddb.com/members/amddred/blogs/homeworld-xenolanguage-ii), then the word meaning a leader would be a feminative one - Kiith-S[a].
+
+Adm. Riif-Sa: …Your Kiith Matron!
+(c) HW1, p.39, Excerpts from fleet tactical debate 7.12.1302
+
+Of course, after the Heresy Wars, Ifriit Naabal glorious appearance, and AHL Somtaaw lack of women, the situation seems to be in a gender equilibrium, but S'jet line of Rachel - Karan - Imogen shows that this scientific kiith is kind of a very traditionalistic one.
+
+Or it's just sequel's "Ellen Ripley" syndrome.
+
+As well, HW1 Sleepers having lost their relatives, would find one in [Karan S'jet](https://www.moddb.com/members/amddred/blogs/homeworld-karan-sjet), making an idol of her, creating almost the unconscious cult of [The Great Mother](https://www.moddb.com/members/amddred/blogs/homeworld-sajuuk-khar), especially having those [traits](https://www.moddb.com/members/amddred/blogs/homeworld-the-stranger-things-ii) she gained thanks to HWU writers.
+
+For example, no persons under the age of 17 or over the age of 50 were accepted; <…> There were no children aboard the Mothership, nor any of our elders. When Kharak burned, the majority of Sleepers lost their blood links to both past and future;
+(c) HWC, p.6, Historical Briefing, The Rude Awakening
+
+So, theoretically speaking, Karan S'jet is somewhat of a Jesus Christ of HWU universe, creating a foundation for a fundamentalism of the prophet-warrior "Sajuuk-Khar" Makaan.
+
+But of course, this topic is pretty much discussible.
+
+В общем, подумалось тут, что Сджет, хоть и заявляются научным киитом, тем не менее, есть жирный намёк на то, что и их можно привязать к религиозной тематике.
+
+Ну вот посмотрите на их символ - это же затмение луны. А что такое Луна? Во-первых, это не только спутник, но и средство календарного отсчёта. Если мы возьмём Землю - а Хиигара с Ангельской Луной явно списаны с неё - то у нас, что неудивительно для синхронизированной системы из двух планеты, чёткие 29.5 дней.
+
+А то, как уже давно заметили древние, в общем и целом, совпадает с женским циклом (интересно, кстати, как это на Кхараке работало - но это уже вопрос для будущего человечества), что автомагически предполагает, что луна - это богиня. И таких богинь вагон и маленькая тележка. Это два.
+Три, луна - светило ночи, а ночь темна и полна ужасов (с), и во тьме всякое творится, колдовство, злодейства всякие, включая всякую магию. А магия - это обычно всё, что выходит за пределы обычного знания, эксперименты непонятного толка.
+
+Вот и получается, что Сджет, с их сильными и независимыми лидерами - те ещё ведьмы, и есть где-то там есть у них культ Великой Матери, что-то вроде Исиды, Иштар-Астарты, а она ведь жена Баала, если помните, был такой  - киит Наабал, с его огненным демоном Ифриитом Наабалом, с динамитом и паровыми танками, выступившие словно светоносные аки люциферы слуги Джакуула, он же шакал-Сет, бог смерти, против праведных Гаалсиен, живущих как заповедовал солнцеликий Саджуук!
+
+```
+Устроили капища Ваалу в долине сыновей Енномовых, чтобы проводить через огонь сыновей своих и дочерей своих в честь Молоху, чего Я не повелевал им, и Мне на ум не приходило, чтобы они делали эту мерзость, вводя в грех Иуду.
+Иер. 32:35
+```
+
+Но мы знаем, что луны-то у Кхарака не было, а вот на гербе - была. Так что, полагаю, и богиня у Сджет была скрытной, которую надо было искать, помните, как в том анекдоте - "Зачем вам трёхметровая ночнушка? - У меня муж, учёный, для него главное - поиск!", что естественным образом подстёгивало научный интерес Сджет. Однако, скрытность - это секреты, и Каалел, зашедшие актёрами, а вышедшие из вассалитета Сджет ассасинами и шпионами, приоткрывают тёмную сторону этого киита. Возможно, Сджет и стремятся к правде, но скажут ли вам они её? А если скажут, не будет ли это лишь технически правдой, но не той, что вам требовалось?..
+
+Ну и напоследок - ходят слухи, что Наабал совратили Сджет на шпионскую деятельность, за что Гаалсиен надавали по шапке Сджетти, а те наложили санкционную епитимью в обраточку. Но честно говоря, скорее выглядит так, что это Сджет заставили выйти Наабал из своей пещеры. Так сказать, Наабал, конечно, голова, но Бене Гесе-Сджет - шея.
+
+```
+Бытие 3
+Тогда женщина увидела, что плод дерева был хорош в пищу и приятен на вид, и что дерево было желанно, как источник мудрости; и она взяла один из плодов и съела. Она дала плод и мужу, который был с ней, и он ел его.
+```
+
 ```
 Ты — Великая Мать,
 Ты была, когда ещё не было никого.
@@ -392,9 +469,9 @@ within you is light and time.
 You are Neith — she who was before the gods.
 ```
 
-Концепция наказания предполагает, что есть какой-то закон, за преступление которого оно полагается. Или хотя бы проступок, значащий, что есть некие негласные законы, неосознанные преступником. И это свидетельствует о том, что есть некий верховный судья, арбитр, который решает, что есть хорошо, что есть плохо, и, в целом, создаёт мораль. И чтобы суд работал, требуется некая вертикаль власти - ибо если закон может переназначить другой бог/судья, то оно просто не работает так, как надо. И вертикаль власти - это принцип доминантности и иерархичности, который больше присущ самцам, а вследствии - качество скорее мужских богов, нежели женских. И в этом смысле интересно, что при том, что общество кхаракидов скорее матриархально - в текстах гораздо больше упоминания того, что киит-са - это женщина, чем мужчина, главный бог у них - Саджуук, Он. А что там с богинями?
 
-### Артефакты - Цифры, Эмблема, Архангелы
+
+### Артефакты - Цифры, Эмблема, Архангелы, Млечный Путь
 #### Эмблема
 Но, кстати говоря, классический образ Ахуры Мазды, кольцо в крыльями, очень сильно что-то напоминает: словно Таиидане потеряли свой Фарр, а вот Кушане его приобрели…
 
