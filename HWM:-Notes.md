@@ -8,6 +8,32 @@ Fleet 12C I don't recall as a deliberate reach to those units specifically, but 
 <br> Our T2 roster being almost literal hw2 ships (mods of the wartime class but...) is kind of a giant nod. Some of the unit descriptions retroactively give names to Homeworld 2 craft.
 <br> Talros tried designing iterative Hiigaran ships to be drifting closer to hw3 designs, but in retrospect they beautifully define the Nimbus Hiigaran fleets.
 
+# MISC
+* **Norsehound:** <br>
+Megaliths as a scifi concept in video media was done only with Halo before but not to this scale.
+
+It's not scientifically possible (yet) for casual FTL drives, let alone ones that cross galaxies, but the gates let us do this and that's cool.
+
+Along with suggesting there was a powerful civilization that now fell and left behind wonderous artifacts of unclear purpose and amazing powers that we need to recover Indiana Jones style from robots following the orders of their long dead creators.
+
+I dunno about anyone else but that vibe seems incredibly cool to me.
+
+Which is why I embrace Homeworld 2's vision over Cataclysm. We've done the nanite horror zombie thing from the Flood and the zerg before, but incomprehensible ruins of unknown purpose and origin as a backdrop to our space game? That's novel.
+
+As much as I love the progenitors I do agree that we need more old powers to populate the galaxy and be the source of mystery (ghost ship, dawg etc)
+
+The Amassari and their ancestors the Hagthar were an attempt to solve this problem in hwm.
+
+Like one of the safest things 3 could have done is take the gates to other galaxies and leave it at that, because that idea in itself is novel in media scifi. I don't know of any other IP where galactic travel is a thing.
+
+And the notion of traveling those crumbling galactic roads to other places to see what's there restores that mystery of unknown space we had with hw1. It's a great idea.
+
+I'm also glad in hindsight that I didn't make Joanna a navigator because Homeworld mobile also dodged the sticky things about navigators and capabilities with relation to how Homeworld 3 handled them.
+
+Actually if you take HWM's bearing on it, navigators become obsilite after a period as the technology becomes more sophisticated. You don't need anyone's brain controlling systems.
+
+I can see why they focused on the navigators but ultimately the plot they did in 3 didn't do anything interesting with it. In the end I think Homeworld is far more than the characters it calls navigators, and that's something that could be left behind for better storytelling.
+
 # MAIN PLOT
 * **Norsehound:** <br>
 I do have thoughts on what the "main plot" could look like and where it could pick up after HWM ended. Joanna essentially gets promoted to become the commander of the expedition, and a few of the named characters that players were given could become major characters. I'd be looking forward to writing Ekekko the most though- imagine a cross between Hondo and Han from Star Wars, and you have Ekekko. Smooth-talking snarker.
