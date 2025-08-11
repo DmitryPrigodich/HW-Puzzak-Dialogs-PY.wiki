@@ -99,6 +99,9 @@ You belong to your father, the devil, and you want to carry out your father’s 
 (c) John 8:44
 ```
 
+ИЛИ НОЙ - УТНАПИШТИ - КОВЧЕГ - КХАРТОБА
+В этом смысле, бэкстори ХВ2 стало просто пересказом ХВ1, только с большим размахом и фоном.
+
 Определение Саджуука, как бога, "Чья Рука Формирует Всё Существующее" явно перекликается с авраамическими религиями, особенно в рамках пустынного радикализма Гаалсиен:
 ```
 Но ныне, Господи, Ты — Отец наш; мы — глина, а Ты — наш горшечник: все мы — дело руки Твоей.
@@ -116,7 +119,16 @@ But now, O Lord, thou art our father; we are the clay, and thou our potter; and 
 When your Lord said to the angels, ‘I am creating a human being from clay. When I have shaped him and breathed My spirit into him, bow down before him.’
 ```
 
-Хотя, конечно, самоформирование - это удел и других богов, вот, к примеру, гимн Птаху:
+Хотя, конечно, самоформирование - это удел и других богов, 
+```
+Ныне же я пред тобой сотворю,
+а ты назначишь им судьбы.
+Энки начал лепить форму — внутри и снаружи —
+голову, руки, части тела.
+https://monarhs.info/pervoistochniki/shumerskij-mif-o-sotvorenii-cheloveka.html
+```
+
+вот, к примеру, гимн Птаху:
 
 ```
 Нет отца, породившего тебя,
