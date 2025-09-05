@@ -32,5 +32,6 @@ Welcome to the HWM Scenarios!
 ЛИЧНЫЕ СТАТЬИ
  * [[HOMEWORLD: НАЗВАНИЯ КОРАБЛЕЙ]]
  * [[Homeworld: Религия Кушан]]
+ * [[Homeworld: Исторические отсылки]]
  * [[HWM: Notes]]
  * [[HWVR: Notes]]
