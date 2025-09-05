@@ -1,0 +1,10 @@
+# Homeworld: Исторические отсылки
+
+## Аггрегация Фреррн
+It's not official, it's just my head canon based on indirect hints, that, ofc, you can interpret in a different way than I do, because it's a kinda long thought, but from what I know:
+TDN Empire is being overwhelmed by VGR, is like China overwhelmed by Mongol horde (and their Uyghur predecessors) - there was early scrshot with Vaygr destroyer having Mongol-Chinese dragon logo on it; and we know that Makaan like Ghengis Khan underdog united tribes (orda/horde) in Ulus, somewhat of a state, originally meaning "aggregation", "people", "state".
+HGN resemblance to Israel, gives us reference of TDN Empire as Egypt, Babylon, Assyria, Persia, Helenic Empire, Rome etc. Out of this list we are interested in Persia, that had an ancient concept of them being Iran against nomadic Turans (funny, but we can count in Kushan to that list, and actually they been fleeing from other nomads, that China had been fighting to...). So, and those Persians also had a Farrn concept, somewhat like King's luck, that would go off the bad king - well, that happened to TDN Empire/Republic - and what happened to Persia, being overwhelmed by mr. Makedonski first (and to say, real Kushans were heavily influenced by Greeks), and then parthian nomads (look for details in wiki) - well, Norsehound's Kidara Sasan (Kidarits and Sasanids dynasties) come out there;
+If we look at the map, of course, TDN Empire was vast and large, but the core is somewhere there - near Vaygr, and for me it seems that their nomadic aggregate warriors pirated on outer Taiidan borders, and for what we know, exactly them overtaken Taiiidan state  weakened by Civil War and Beast War;
+And also names - FreRRN aGGRReGGate, Koruk-FaRR, GeheNNa, ThaDDis SaBBah, looks like hints for waRRiors of the fRRinGGe, that bRRinGG SaDDJuk to BeaRR 🙂
+
+Thus, Vaygr and Frerrn Aggregate combined get more depth - from out of the blue appearing enemies, they take a form of slowly growing menace in a century, could grow into Incarnates then 
