@@ -142,7 +142,7 @@ One of the few Turanic Raider bands to oppose the Taiidan Empire were the Illyri
 `c_fleet_021_hardvengeance`
 
 This bold scheme was used by one of the most notorious bounty hunters to come from Hiigara after the exiles' return: Iifrit Tambuur. Driven by rage at the loss of his people and beloved wife Dava at the hands of the Taiidan, this scheme marked several years of ruthless pursuit of Taiidan war criminals across the Outer Rim trade routes.
-
+<img width="512" height="256" alt="ShopEntryBackground_c_Fleet_021_hardVengeance_bg" src="https://github.com/user-attachments/assets/f9d0c129-e7df-4d4d-a47d-dc013f2e0d9e" />
 
 ## Delta Nixe
 `c_fleet_022_deltanixe`
